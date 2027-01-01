@@ -1,6 +1,6 @@
 {
  "user": "jw5812018",
- "generated_at": "2027-01-01T04:14:11Z",
+ "generated_at": "2027-01-01T04:49:29Z",
  "counts": {
   "total": 633,
   "fork": 493,
@@ -37,8 +37,8 @@
     "pentesting",
     "pentesting-tools"
    ],
-   "stars": 17588,
-   "forks_count": 3576,
+   "stars": 17589,
+   "forks_count": 3577,
    "fork": false,
    "archived": false,
    "private": false,
@@ -108,7 +108,7 @@
     "hellogithub",
     "python"
    ],
-   "stars": 199970,
+   "stars": 199976,
    "forks_count": 13649,
    "fork": false,
    "archived": false,
@@ -257,8 +257,8 @@
     "ansible",
     "python"
    ],
-   "stars": 72265,
-   "forks_count": 24345,
+   "stars": 72266,
+   "forks_count": 24346,
    "fork": false,
    "archived": false,
    "private": false,
@@ -425,8 +425,8 @@
     "system-prompt",
     "system-prompts"
    ],
-   "stars": 75766,
-   "forks_count": 12264,
+   "stars": 75767,
+   "forks_count": 12265,
    "fork": false,
    "archived": false,
    "private": false,
@@ -454,7 +454,7 @@
     "golang-library",
     "hacktoberfest"
    ],
-   "stars": 203234,
+   "stars": 203237,
    "forks_count": 13927,
    "fork": false,
    "archived": false,
@@ -485,7 +485,7 @@
     "self-hosted",
     "selfhosted"
    ],
-   "stars": 352013,
+   "stars": 352020,
    "forks_count": 16334,
    "fork": false,
    "archived": false,
@@ -528,8 +528,8 @@
     "sqlite",
     "typescript"
    ],
-   "stars": 61115,
-   "forks_count": 22049,
+   "stars": 61126,
+   "forks_count": 22054,
    "fork": false,
    "archived": false,
    "private": false,
@@ -620,15 +620,15 @@
     "pentest",
     "pentesting"
    ],
-   "stars": 33284,
-   "forks_count": 5880,
+   "stars": 33305,
+   "forks_count": 5884,
    "fork": false,
    "archived": false,
    "private": false,
    "default_branch": "main",
    "license": "Apache-2.0",
    "created_at": "2025-06-06T12:55:02Z",
-   "pushed_at": "2027-01-01T04:07:15Z",
+   "pushed_at": "2027-01-01T04:41:39Z",
    "kind": "starred",
    "upstream": null,
    "source": null,
@@ -664,7 +664,7 @@
     "threatintel"
    ],
    "stars": 11761,
-   "forks_count": 1149,
+   "forks_count": 1150,
    "fork": false,
    "archived": false,
    "private": false,
@@ -888,8 +888,8 @@
     "vless",
     "vless-ws-tls"
    ],
-   "stars": 51539,
-   "forks_count": 40163,
+   "stars": 51540,
+   "forks_count": 40166,
    "fork": true,
    "archived": false,
    "private": false,
@@ -917,7 +917,7 @@
     "tutorial-exercises",
     "tutorials"
    ],
-   "stars": 572665,
+   "stars": 572668,
    "forks_count": 53349,
    "fork": false,
    "archived": false,
@@ -947,7 +947,7 @@
     "generative-ui",
     "mcp"
    ],
-   "stars": 17202,
+   "stars": 17203,
    "forks_count": 2209,
    "fork": false,
    "archived": false,
@@ -955,7 +955,7 @@
    "default_branch": "main",
    "license": "MIT",
    "created_at": "2026-08-17T00:44:59Z",
-   "pushed_at": "2027-01-01T04:06:08Z",
+   "pushed_at": "2027-01-01T04:38:42Z",
    "kind": "starred",
    "upstream": null,
    "source": null,
@@ -1011,7 +1011,7 @@
     "voicestudio",
     "workflow"
    ],
-   "stars": 138913,
+   "stars": 138922,
    "forks_count": 15588,
    "fork": false,
    "archived": false,
@@ -1055,7 +1055,7 @@
     "token-saver"
    ],
    "stars": 33831,
-   "forks_count": 6608,
+   "forks_count": 6607,
    "fork": false,
    "archived": false,
    "private": false,
@@ -1117,8 +1117,8 @@
     "prompt-engineering",
     "yagni"
    ],
-   "stars": 223297,
-   "forks_count": 13333,
+   "stars": 223307,
+   "forks_count": 13334,
    "fork": false,
    "archived": false,
    "private": false,
@@ -1191,8 +1191,8 @@
     "trae",
     "windows-desktop"
    ],
-   "stars": 103867,
-   "forks_count": 3054,
+   "stars": 103882,
+   "forks_count": 3055,
    "fork": false,
    "archived": false,
    "private": false,
@@ -1343,8 +1343,8 @@
     "web-search",
     "webscraping"
    ],
-   "stars": 227475,
-   "forks_count": 11862,
+   "stars": 227492,
+   "forks_count": 11863,
    "fork": false,
    "archived": false,
    "private": false,
@@ -1432,8 +1432,8 @@
     "vibe-coding",
     "xiaomi"
    ],
-   "stars": 67966,
-   "forks_count": 9106,
+   "stars": 67969,
+   "forks_count": 9108,
    "fork": false,
    "archived": false,
    "private": false,
@@ -1475,7 +1475,7 @@
     "wireguard",
     "zero-trust"
    ],
-   "stars": 2525,
+   "stars": 2527,
    "forks_count": 405,
    "fork": false,
    "archived": false,
@@ -1483,7 +1483,7 @@
    "default_branch": "main",
    "license": "MIT",
    "created_at": "2026-07-30T02:47:06Z",
-   "pushed_at": "2026-12-31T05:37:13Z",
+   "pushed_at": "2027-01-01T04:09:14Z",
    "kind": "starred",
    "upstream": null,
    "source": null,
@@ -1505,7 +1505,7 @@
     "spec",
     "spec-driven"
    ],
-   "stars": 157793,
+   "stars": 157796,
    "forks_count": 14138,
    "fork": false,
    "archived": false,
@@ -1589,8 +1589,8 @@
     "puppeteer",
     "rust"
    ],
-   "stars": 47333,
-   "forks_count": 3904,
+   "stars": 47338,
+   "forks_count": 3905,
    "fork": false,
    "archived": false,
    "private": false,
@@ -1621,7 +1621,7 @@
     "reverse-engineering",
     "security"
    ],
-   "stars": 129786,
+   "stars": 129789,
    "forks_count": 11264,
    "fork": false,
    "archived": false,
@@ -1705,7 +1705,7 @@
     "video-generation",
     "workflow-automation"
    ],
-   "stars": 26038,
+   "stars": 26039,
    "forks_count": 4704,
    "fork": false,
    "archived": false,
@@ -1862,14 +1862,14 @@
    "default_branch": "main",
    "license": "Apache-2.0",
    "created_at": "2026-06-15T06:35:49Z",
-   "pushed_at": "2026-12-04T03:36:41Z",
+   "pushed_at": "2027-01-01T04:36:54Z",
    "kind": "fork",
    "upstream": "simonlin1212/a-stock-data",
    "source": "simonlin1212/a-stock-data",
    "sync": {
-    "status": "behind",
+    "status": "identical",
     "ahead_by": 0,
-    "behind_by": 19
+    "behind_by": 0
    },
    "upstream_default_branch": "main",
    "upstream_archived": false
@@ -1892,14 +1892,14 @@
    "default_branch": "main",
    "license": "NOASSERTION",
    "created_at": "2026-10-19T11:57:09Z",
-   "pushed_at": "2026-12-04T03:35:59Z",
+   "pushed_at": "2027-01-01T04:36:55Z",
    "kind": "fork",
    "upstream": "AdverserialAI/adverserial-confidential-kit",
    "source": "AdverserialAI/adverserial-confidential-kit",
    "sync": {
-    "status": "behind",
+    "status": "identical",
     "ahead_by": 0,
-    "behind_by": 7
+    "behind_by": 0
    },
    "upstream_default_branch": "main",
    "upstream_archived": false
@@ -1922,14 +1922,14 @@
    "default_branch": "main",
    "license": "MIT",
    "created_at": "2026-05-05T12:36:53Z",
-   "pushed_at": "2026-12-04T03:30:40Z",
+   "pushed_at": "2027-01-01T04:36:56Z",
    "kind": "fork",
    "upstream": "msitarzewski/agency-agents",
    "source": "msitarzewski/agency-agents",
    "sync": {
-    "status": "behind",
+    "status": "identical",
     "ahead_by": 0,
-    "behind_by": 48
+    "behind_by": 0
    },
    "upstream_default_branch": "main",
    "upstream_archived": false
@@ -1950,14 +1950,14 @@
    "default_branch": "main",
    "license": "Apache-2.0",
    "created_at": "2026-11-10T05:46:59Z",
-   "pushed_at": "2026-12-04T03:34:32Z",
+   "pushed_at": "2027-01-01T04:36:57Z",
    "kind": "fork",
    "upstream": "vercel-labs/agent-desktop",
    "source": "vercel-labs/agent-desktop",
    "sync": {
-    "status": "behind",
+    "status": "identical",
     "ahead_by": 0,
-    "behind_by": 148
+    "behind_by": 0
    },
    "upstream_default_branch": "main",
    "upstream_archived": false
@@ -1980,14 +1980,14 @@
    "default_branch": "main",
    "license": "MIT",
    "created_at": "2026-09-10T09:25:24Z",
-   "pushed_at": "2026-12-04T03:32:38Z",
+   "pushed_at": "2027-01-01T04:36:58Z",
    "kind": "fork",
    "upstream": "Panniantong/Agent-Reach",
    "source": "Panniantong/Agent-Reach",
    "sync": {
-    "status": "behind",
+    "status": "identical",
     "ahead_by": 0,
-    "behind_by": 60
+    "behind_by": 0
    },
    "upstream_default_branch": "main",
    "upstream_archived": false
@@ -2010,14 +2010,14 @@
    "default_branch": "main",
    "license": "Apache-2.0",
    "created_at": "2026-05-09T04:56:49Z",
-   "pushed_at": "2026-12-04T03:31:14Z",
+   "pushed_at": "2027-01-01T04:36:59Z",
    "kind": "fork",
    "upstream": "simular-ai/Agent-S",
    "source": "simular-ai/Agent-S",
    "sync": {
-    "status": "behind",
+    "status": "identical",
     "ahead_by": 0,
-    "behind_by": 181
+    "behind_by": 0
    },
    "upstream_default_branch": "main",
    "upstream_archived": false
@@ -2070,14 +2070,14 @@
    "default_branch": "main",
    "license": "GPL-3.0",
    "created_at": "2026-05-09T04:55:58Z",
-   "pushed_at": "2026-12-04T03:35:23Z",
+   "pushed_at": "2027-01-01T04:37:00Z",
    "kind": "fork",
    "upstream": "Fosowl/agenticSeek",
    "source": "Fosowl/agenticSeek",
    "sync": {
-    "status": "behind",
+    "status": "identical",
     "ahead_by": 0,
-    "behind_by": 32
+    "behind_by": 0
    },
    "upstream_default_branch": "main",
    "upstream_archived": false
@@ -2128,14 +2128,14 @@
    "default_branch": "main",
    "license": "MIT",
    "created_at": "2026-09-02T04:06:58Z",
-   "pushed_at": "2026-12-04T03:31:48Z",
+   "pushed_at": "2027-01-01T04:39:56Z",
    "kind": "fork",
    "upstream": "panxunying/ai-coding-welfare",
    "source": "panxunying/ai-coding-welfare",
    "sync": {
-    "status": "behind",
-    "ahead_by": 0,
-    "behind_by": 163
+    "status": "ahead",
+    "ahead_by": 1,
+    "behind_by": 0
    },
    "upstream_default_branch": "main",
    "upstream_archived": false
@@ -2218,14 +2218,14 @@
    "default_branch": "main",
    "license": "MIT",
    "created_at": "2026-10-20T12:45:48Z",
-   "pushed_at": "2026-10-19T13:47:28Z",
+   "pushed_at": "2027-01-01T04:37:02Z",
    "kind": "fork",
    "upstream": "garycaogan/gary-ai-live-avatar",
    "source": "garycaogan/gary-ai-live-avatar",
    "sync": {
-    "status": "behind",
+    "status": "identical",
     "ahead_by": 0,
-    "behind_by": 2
+    "behind_by": 0
    },
    "upstream_default_branch": "main",
    "upstream_archived": false
@@ -2248,14 +2248,14 @@
    "default_branch": "main",
    "license": "MIT",
    "created_at": "2026-10-25T13:32:47Z",
-   "pushed_at": "2026-12-04T03:28:10Z",
+   "pushed_at": "2027-01-01T04:37:03Z",
    "kind": "fork",
    "upstream": "akitaonrails/ai-memory",
    "source": "akitaonrails/ai-memory",
    "sync": {
-    "status": "behind",
+    "status": "identical",
     "ahead_by": 0,
-    "behind_by": 2074
+    "behind_by": 0
    },
    "upstream_default_branch": "main",
    "upstream_archived": false
@@ -2276,14 +2276,14 @@
    "default_branch": "main",
    "license": "MIT",
    "created_at": "2026-11-22T22:41:58Z",
-   "pushed_at": "2026-12-04T03:37:43Z",
+   "pushed_at": "2027-01-01T04:37:04Z",
    "kind": "fork",
    "upstream": "shijue-aid/aid-studio",
    "source": "shijue-aid/aid-studio",
    "sync": {
-    "status": "behind",
+    "status": "identical",
     "ahead_by": 0,
-    "behind_by": 8
+    "behind_by": 0
    },
    "upstream_default_branch": "main",
    "upstream_archived": false
@@ -2336,14 +2336,14 @@
    "default_branch": "main",
    "license": "MIT",
    "created_at": "2026-10-03T13:34:06Z",
-   "pushed_at": "2026-12-04T03:30:33Z",
+   "pushed_at": "2027-01-01T04:37:05Z",
    "kind": "fork",
    "upstream": "KKKKhazix/AIHOT",
    "source": "KKKKhazix/AIHOT",
    "sync": {
-    "status": "behind",
+    "status": "identical",
     "ahead_by": 0,
-    "behind_by": 195
+    "behind_by": 0
    },
    "upstream_default_branch": "main",
    "upstream_archived": false
@@ -2396,14 +2396,14 @@
    "default_branch": "main",
    "license": "MIT",
    "created_at": "2026-10-30T12:26:54Z",
-   "pushed_at": "2026-12-04T03:38:28Z",
+   "pushed_at": "2027-01-01T04:37:06Z",
    "kind": "fork",
    "upstream": "Prohao42/aimy-skill",
    "source": "Prohao42/aimy-skill",
    "sync": {
-    "status": "behind",
+    "status": "identical",
     "ahead_by": 0,
-    "behind_by": 11
+    "behind_by": 0
    },
    "upstream_default_branch": "main",
    "upstream_archived": false
@@ -2424,14 +2424,14 @@
    "default_branch": "main",
    "license": "MIT",
    "created_at": "2026-11-03T11:40:03Z",
-   "pushed_at": "2026-12-04T03:37:01Z",
+   "pushed_at": "2027-01-01T04:37:07Z",
    "kind": "fork",
    "upstream": "martin-olivier/airgorah",
    "source": "martin-olivier/airgorah",
    "sync": {
-    "status": "behind",
+    "status": "identical",
     "ahead_by": 0,
-    "behind_by": 5
+    "behind_by": 0
    },
    "upstream_default_branch": "main",
    "upstream_archived": false
@@ -2454,14 +2454,14 @@
    "default_branch": "main",
    "license": "Apache-2.0",
    "created_at": "2026-10-17T03:22:52Z",
-   "pushed_at": "2026-12-04T03:33:50Z",
+   "pushed_at": "2027-01-01T04:37:08Z",
    "kind": "fork",
    "upstream": "lyogavin/airllm",
    "source": "lyogavin/airllm",
    "sync": {
-    "status": "behind",
+    "status": "identical",
     "ahead_by": 0,
-    "behind_by": 28
+    "behind_by": 0
    },
    "upstream_default_branch": "main",
    "upstream_archived": false
@@ -2484,14 +2484,14 @@
    "default_branch": "main",
    "license": "MIT",
    "created_at": "2026-09-02T08:05:12Z",
-   "pushed_at": "2026-12-04T03:30:18Z",
+   "pushed_at": "2027-01-01T04:38:29Z",
    "kind": "fork",
    "upstream": "akfamily/akquant",
    "source": "akfamily/akquant",
    "sync": {
-    "status": "behind",
+    "status": "identical",
     "ahead_by": 0,
-    "behind_by": 261
+    "behind_by": 0
    },
    "upstream_default_branch": "main",
    "upstream_archived": false
@@ -2664,14 +2664,14 @@
    "default_branch": "devel",
    "license": "GPL-3.0",
    "created_at": "2026-08-31T09:27:35Z",
-   "pushed_at": "2026-12-04T03:34:17Z",
+   "pushed_at": "2027-01-01T04:37:10Z",
    "kind": "fork",
    "upstream": "ansible/ansible",
    "source": "ansible/ansible",
    "sync": {
-    "status": "behind",
+    "status": "identical",
     "ahead_by": 0,
-    "behind_by": 17
+    "behind_by": 0
    },
    "upstream_default_branch": "devel",
    "upstream_archived": false
@@ -2722,14 +2722,14 @@
    "default_branch": "main",
    "license": "AGPL-3.0",
    "created_at": "2026-11-10T14:16:10Z",
-   "pushed_at": "2026-12-04T03:37:26Z",
+   "pushed_at": "2027-01-01T04:37:11Z",
    "kind": "fork",
    "upstream": "AntiFox-AI/antifox",
    "source": "AntiFox-AI/antifox",
    "sync": {
-    "status": "behind",
+    "status": "identical",
     "ahead_by": 0,
-    "behind_by": 14
+    "behind_by": 0
    },
    "upstream_default_branch": "main",
    "upstream_archived": false
@@ -2780,14 +2780,14 @@
    "default_branch": "main",
    "license": "NOASSERTION",
    "created_at": "2026-07-25T12:19:10Z",
-   "pushed_at": "2026-12-04T03:29:19Z",
+   "pushed_at": "2027-01-01T04:37:12Z",
    "kind": "fork",
    "upstream": "lbjlaq/Antigravity-Manager",
    "source": "lbjlaq/Antigravity-Manager",
    "sync": {
-    "status": "behind",
+    "status": "identical",
     "ahead_by": 0,
-    "behind_by": 210
+    "behind_by": 0
    },
    "upstream_default_branch": "main",
    "upstream_archived": false
@@ -2810,14 +2810,14 @@
    "default_branch": "main",
    "license": "Apache-2.0",
    "created_at": "2026-07-15T04:00:37Z",
-   "pushed_at": "2026-12-04T03:39:07Z",
+   "pushed_at": "2027-01-01T04:37:14Z",
    "kind": "fork",
    "upstream": "anysearch-ai/anysearch-skill",
    "source": "anysearch-ai/anysearch-skill",
    "sync": {
-    "status": "behind",
+    "status": "identical",
     "ahead_by": 0,
-    "behind_by": 7
+    "behind_by": 0
    },
    "upstream_default_branch": "main",
    "upstream_archived": false
@@ -2869,14 +2869,14 @@
    "default_branch": "main",
    "license": "Apache-2.0",
    "created_at": "2026-10-13T13:50:14Z",
-   "pushed_at": "2026-12-04T03:38:08Z",
+   "pushed_at": "2027-01-01T04:37:15Z",
    "kind": "fork",
    "upstream": "iBotPeaches/Apktool",
    "source": "iBotPeaches/Apktool",
    "sync": {
-    "status": "behind",
+    "status": "identical",
     "ahead_by": 0,
-    "behind_by": 13
+    "behind_by": 0
    },
    "upstream_default_branch": "main",
    "upstream_archived": false
@@ -2959,14 +2959,14 @@
    "default_branch": "main",
    "license": "Apache-2.0",
    "created_at": "2026-10-13T13:01:54Z",
-   "pushed_at": "2026-12-04T03:35:17Z",
+   "pushed_at": "2027-01-01T04:37:15Z",
    "kind": "fork",
    "upstream": "storytold/artcraft",
    "source": "storytold/artcraft",
    "sync": {
-    "status": "behind",
+    "status": "identical",
     "ahead_by": 0,
-    "behind_by": 23
+    "behind_by": 0
    },
    "upstream_default_branch": "main",
    "upstream_archived": false
@@ -3048,14 +3048,14 @@
    "default_branch": "main",
    "license": "AGPL-3.0",
    "created_at": "2026-11-02T03:09:43Z",
-   "pushed_at": "2026-12-04T03:33:29Z",
+   "pushed_at": "2027-01-01T04:37:17Z",
    "kind": "fork",
    "upstream": "RuoJi6/ARTEX",
    "source": "RuoJi6/ARTEX",
    "sync": {
-    "status": "behind",
+    "status": "identical",
     "ahead_by": 0,
-    "behind_by": 104
+    "behind_by": 0
    },
    "upstream_default_branch": "main",
    "upstream_archived": false
@@ -3137,14 +3137,14 @@
    "default_branch": "main",
    "license": "AGPL-3.0",
    "created_at": "2026-10-29T13:05:05Z",
-   "pushed_at": "2026-12-04T03:28:54Z",
+   "pushed_at": "2027-01-01T04:37:18Z",
    "kind": "fork",
    "upstream": "BaaRai/ARTEX",
    "source": "BaaRai/ARTEX",
    "sync": {
-    "status": "behind",
+    "status": "identical",
     "ahead_by": 0,
-    "behind_by": 1841
+    "behind_by": 0
    },
    "upstream_default_branch": "main",
    "upstream_archived": false
@@ -3167,14 +3167,14 @@
    "default_branch": "main",
    "license": "Apache-2.0",
    "created_at": "2026-10-13T14:27:19Z",
-   "pushed_at": "2026-12-04T03:31:26Z",
+   "pushed_at": "2027-01-01T04:37:19Z",
    "kind": "fork",
    "upstream": "Calcium-Ion/AstrLink",
    "source": "Calcium-Ion/AstrLink",
    "sync": {
-    "status": "behind",
+    "status": "identical",
     "ahead_by": 0,
-    "behind_by": 127
+    "behind_by": 0
    },
    "upstream_default_branch": "main",
    "upstream_archived": false
@@ -3197,14 +3197,14 @@
    "default_branch": "master",
    "license": "NOASSERTION",
    "created_at": "2026-03-29T14:09:24Z",
-   "pushed_at": "2026-12-04T03:28:46Z",
+   "pushed_at": "2027-01-01T04:37:20Z",
    "kind": "fork",
    "upstream": "Significant-Gravitas/AutoGPT",
    "source": "Significant-Gravitas/AutoGPT",
    "sync": {
-    "status": "behind",
+    "status": "identical",
     "ahead_by": 0,
-    "behind_by": 898
+    "behind_by": 0
    },
    "upstream_default_branch": "master",
    "upstream_archived": false
@@ -3227,14 +3227,14 @@
    "default_branch": "main",
    "license": "NOASSERTION",
    "created_at": "2026-10-16T12:49:36Z",
-   "pushed_at": "2026-09-25T09:21:49Z",
+   "pushed_at": "2027-01-01T04:37:21Z",
    "kind": "fork",
    "upstream": "avaturn-live/avtr-1",
    "source": "avaturn-live/avtr-1",
    "sync": {
-    "status": "behind",
+    "status": "identical",
     "ahead_by": 0,
-    "behind_by": 2
+    "behind_by": 0
    },
    "upstream_default_branch": "main",
    "upstream_archived": false
@@ -3287,14 +3287,14 @@
    "default_branch": "main",
    "license": "MIT",
    "created_at": "2026-09-14T07:13:55Z",
-   "pushed_at": "2026-12-04T03:30:20Z",
+   "pushed_at": "2027-01-01T04:37:22Z",
    "kind": "fork",
    "upstream": "VoltAgent/claude-code-skills",
    "source": "VoltAgent/claude-code-skills",
    "sync": {
-    "status": "behind",
+    "status": "identical",
     "ahead_by": 0,
-    "behind_by": 525
+    "behind_by": 0
    },
    "upstream_default_branch": "main",
    "upstream_archived": false
@@ -3317,14 +3317,14 @@
    "default_branch": "main",
    "license": "NOASSERTION",
    "created_at": "2026-04-03T08:15:58Z",
-   "pushed_at": "2026-08-22T04:42:04Z",
+   "pushed_at": "2027-01-01T04:37:23Z",
    "kind": "fork",
    "upstream": "e2b-dev/awesome-ai-agents",
    "source": "e2b-dev/awesome-ai-agents",
    "sync": {
-    "status": "behind",
+    "status": "identical",
     "ahead_by": 0,
-    "behind_by": 3
+    "behind_by": 0
    },
    "upstream_default_branch": "main",
    "upstream_archived": false
@@ -3347,14 +3347,14 @@
    "default_branch": "main",
    "license": "MIT",
    "created_at": "2026-09-09T02:51:05Z",
-   "pushed_at": "2026-12-04T03:36:57Z",
+   "pushed_at": "2027-01-01T04:37:24Z",
    "kind": "fork",
    "upstream": "VoltAgent/awesome-claude-code-subagents",
    "source": "VoltAgent/awesome-claude-code-subagents",
    "sync": {
-    "status": "behind",
+    "status": "identical",
     "ahead_by": 0,
-    "behind_by": 69
+    "behind_by": 0
    },
    "upstream_default_branch": "main",
    "upstream_archived": false
@@ -3405,14 +3405,14 @@
    "default_branch": "master",
    "license": "CC0-1.0",
    "created_at": "2026-05-11T07:07:16Z",
-   "pushed_at": "2026-07-26T05:23:32Z",
+   "pushed_at": "2027-01-01T04:37:25Z",
    "kind": "fork",
    "upstream": "Hack-with-Github/Awesome-Hacking",
    "source": "Hack-with-Github/Awesome-Hacking",
    "sync": {
-    "status": "behind",
+    "status": "identical",
     "ahead_by": 0,
-    "behind_by": 1
+    "behind_by": 0
    },
    "upstream_default_branch": "master",
    "upstream_archived": false
@@ -3435,14 +3435,14 @@
    "default_branch": "master",
    "license": "CC0-1.0",
    "created_at": "2026-07-01T03:00:57Z",
-   "pushed_at": "2026-12-04T03:29:15Z",
+   "pushed_at": "2027-01-01T04:37:25Z",
    "kind": "fork",
    "upstream": "jaywcjlove/awesome-mac",
    "source": "jaywcjlove/awesome-mac",
    "sync": {
-    "status": "behind",
+    "status": "identical",
     "ahead_by": 0,
-    "behind_by": 601
+    "behind_by": 0
    },
    "upstream_default_branch": "master",
    "upstream_archived": false
@@ -3465,14 +3465,14 @@
    "default_branch": "main",
    "license": "MIT",
    "created_at": "2026-05-11T07:19:39Z",
-   "pushed_at": "2026-12-04T03:34:13Z",
+   "pushed_at": "2027-01-01T04:37:26Z",
    "kind": "fork",
    "upstream": "VoltAgent/awesome-openclaw-skills",
    "source": "VoltAgent/awesome-openclaw-skills",
    "sync": {
-    "status": "behind",
+    "status": "identical",
     "ahead_by": 0,
-    "behind_by": 46
+    "behind_by": 0
    },
    "upstream_default_branch": "main",
    "upstream_archived": false
@@ -3555,14 +3555,14 @@
    "default_branch": "master",
    "license": "NOASSERTION",
    "created_at": "2026-05-11T07:00:35Z",
-   "pushed_at": "2026-12-04T03:30:08Z",
+   "pushed_at": "2027-01-01T04:37:27Z",
    "kind": "fork",
    "upstream": "vinta/awesome-python",
    "source": "vinta/awesome-python",
    "sync": {
-    "status": "behind",
+    "status": "identical",
     "ahead_by": 0,
-    "behind_by": 272
+    "behind_by": 0
    },
    "upstream_default_branch": "master",
    "upstream_archived": false
@@ -3585,14 +3585,14 @@
    "default_branch": "master",
    "license": "NOASSERTION",
    "created_at": "2026-05-11T07:02:21Z",
-   "pushed_at": "2026-12-04T03:35:39Z",
+   "pushed_at": "2027-01-01T04:37:28Z",
    "kind": "fork",
    "upstream": "awesome-selfhosted/awesome-selfhosted",
    "source": "awesome-selfhosted/awesome-selfhosted",
    "sync": {
-    "status": "behind",
+    "status": "identical",
     "ahead_by": 0,
-    "behind_by": 26
+    "behind_by": 0
    },
    "upstream_default_branch": "master",
    "upstream_archived": false
@@ -3675,14 +3675,14 @@
    "default_branch": "stable",
    "license": "AGPL-3.0",
    "created_at": "2026-10-22T12:15:29Z",
-   "pushed_at": "2026-12-04T03:31:07Z",
+   "pushed_at": "2027-01-01T04:37:29Z",
    "kind": "fork",
    "upstream": "blacklanternsecurity/bbot",
    "source": "blacklanternsecurity/bbot",
    "sync": {
-    "status": "behind",
+    "status": "identical",
     "ahead_by": 0,
-    "behind_by": 263
+    "behind_by": 0
    },
    "upstream_default_branch": "stable",
    "upstream_archived": false
@@ -3733,14 +3733,14 @@
    "default_branch": "main",
    "license": "MIT",
    "created_at": "2026-11-16T14:21:13Z",
-   "pushed_at": "2026-11-06T08:42:41Z",
+   "pushed_at": "2027-01-01T04:37:30Z",
    "kind": "fork",
    "upstream": "arjun988/blender-skills",
    "source": "arjun988/blender-skills",
    "sync": {
-    "status": "behind",
+    "status": "identical",
     "ahead_by": 0,
-    "behind_by": 21
+    "behind_by": 0
    },
    "upstream_default_branch": "main",
    "upstream_archived": false
@@ -3781,7 +3781,7 @@
    "owner": "jw5812018",
    "html_url": "https://github.com/jw5812018/BlueTeam-Tools",
    "description": "蓝队与应急响应方向的工具和技术合集。",
-   "language": null,
+   "language": "Python",
    "topics": [
     "penetration-testing"
    ],
@@ -3793,14 +3793,14 @@
    "default_branch": "main",
    "license": null,
    "created_at": "2026-06-05T03:01:52Z",
-   "pushed_at": "2026-08-23T17:50:04Z",
+   "pushed_at": "2027-01-01T04:37:32Z",
    "kind": "fork",
    "upstream": "A-poc/BlueTeam-Tools",
    "source": "A-poc/BlueTeam-Tools",
    "sync": {
-    "status": "behind",
+    "status": "identical",
     "ahead_by": 0,
-    "behind_by": 7
+    "behind_by": 0
    },
    "upstream_default_branch": "main",
    "upstream_archived": false
@@ -3852,14 +3852,14 @@
    "default_branch": "main",
    "license": "AGPL-3.0",
    "created_at": "2026-09-16T12:17:10Z",
-   "pushed_at": "2026-12-04T03:32:56Z",
+   "pushed_at": "2027-01-01T04:37:33Z",
    "kind": "fork",
    "upstream": "Homebrew/BrewUI",
    "source": "Homebrew/BrewUI",
    "sync": {
-    "status": "behind",
+    "status": "identical",
     "ahead_by": 0,
-    "behind_by": 106
+    "behind_by": 0
    },
    "upstream_default_branch": "main",
    "upstream_archived": false
@@ -3882,14 +3882,14 @@
    "default_branch": "main",
    "license": "AGPL-3.0",
    "created_at": "2026-11-01T00:11:28Z",
-   "pushed_at": "2026-12-04T03:29:03Z",
+   "pushed_at": "2027-01-01T04:37:34Z",
    "kind": "fork",
    "upstream": "lightpanda-io/browser",
    "source": "lightpanda-io/browser",
    "sync": {
-    "status": "behind",
+    "status": "identical",
     "ahead_by": 0,
-    "behind_by": 1201
+    "behind_by": 0
    },
    "upstream_default_branch": "main",
    "upstream_archived": false
@@ -3900,7 +3900,7 @@
    "owner": "jw5812018",
    "html_url": "https://github.com/jw5812018/bug-bounty-hunting-prompts",
    "description": "一套结构化、证据优先的 Web 漏洞赏金狩猎提示词合集，从私有实战流程里抽出来的意图模板（不含原作者的代理、浏览器集群和凭据体系）。",
-   "language": null,
+   "language": "Shell",
    "topics": [
     "agent-skills"
    ],
@@ -3912,14 +3912,14 @@
    "default_branch": "main",
    "license": "MIT",
    "created_at": "2026-10-12T05:21:06Z",
-   "pushed_at": "2026-10-03T06:57:03Z",
+   "pushed_at": "2027-01-01T04:37:35Z",
    "kind": "fork",
    "upstream": "mdpsec/bug-bounty-hunting-prompts",
    "source": "mdpsec/bug-bounty-hunting-prompts",
    "sync": {
-    "status": "behind",
+    "status": "identical",
     "ahead_by": 0,
-    "behind_by": 3
+    "behind_by": 0
    },
    "upstream_default_branch": "main",
    "upstream_archived": false
@@ -3942,14 +3942,14 @@
    "default_branch": "master",
    "license": null,
    "created_at": "2025-11-19T00:12:14Z",
-   "pushed_at": "2026-12-04T03:35:32Z",
+   "pushed_at": "2027-01-01T04:37:36Z",
    "kind": "fork",
    "upstream": "codecrafters-io/build-your-own-x",
    "source": "codecrafters-io/build-your-own-x",
    "sync": {
-    "status": "behind",
+    "status": "identical",
     "ahead_by": 0,
-    "behind_by": 8
+    "behind_by": 0
    },
    "upstream_default_branch": "master",
    "upstream_archived": false
@@ -4119,14 +4119,14 @@
    "default_branch": "main",
    "license": "MIT",
    "created_at": "2026-11-09T13:23:10Z",
-   "pushed_at": "2026-10-02T03:17:52Z",
+   "pushed_at": "2027-01-01T04:37:37Z",
    "kind": "fork",
    "upstream": "kangarooking/cangjie-skill",
    "source": "kangarooking/cangjie-skill",
    "sync": {
-    "status": "behind",
+    "status": "identical",
     "ahead_by": 0,
-    "behind_by": 1
+    "behind_by": 0
    },
    "upstream_default_branch": "main",
    "upstream_archived": false
@@ -4149,14 +4149,14 @@
    "default_branch": "main",
    "license": null,
    "created_at": "2026-05-23T17:23:49Z",
-   "pushed_at": "2026-12-04T03:29:35Z",
+   "pushed_at": "2027-01-01T04:37:38Z",
    "kind": "fork",
    "upstream": "chenhg5/cc-connect",
    "source": "chenhg5/cc-connect",
    "sync": {
-    "status": "behind",
+    "status": "identical",
     "ahead_by": 0,
-    "behind_by": 246
+    "behind_by": 0
    },
    "upstream_default_branch": "main",
    "upstream_archived": false
@@ -4179,14 +4179,14 @@
    "default_branch": "main",
    "license": "NOASSERTION",
    "created_at": "2026-05-14T04:04:20Z",
-   "pushed_at": "2026-12-04T03:30:06Z",
+   "pushed_at": "2027-01-01T04:37:39Z",
    "kind": "fork",
    "upstream": "NanmiCoder/cc-haha",
    "source": "NanmiCoder/cc-haha",
    "sync": {
-    "status": "behind",
+    "status": "identical",
     "ahead_by": 0,
-    "behind_by": 160
+    "behind_by": 0
    },
    "upstream_default_branch": "main",
    "upstream_archived": false
@@ -4209,14 +4209,14 @@
    "default_branch": "main",
    "license": "MIT",
    "created_at": "2026-08-03T16:15:47Z",
-   "pushed_at": "2026-12-04T03:28:38Z",
+   "pushed_at": "2027-01-01T04:37:40Z",
    "kind": "fork",
    "upstream": "farion1231/cc-switch",
    "source": "farion1231/cc-switch",
    "sync": {
-    "status": "behind",
+    "status": "identical",
     "ahead_by": 0,
-    "behind_by": 659
+    "behind_by": 0
    },
    "upstream_default_branch": "main",
    "upstream_archived": false
@@ -4269,14 +4269,14 @@
    "default_branch": "main",
    "license": null,
    "created_at": "2026-06-02T07:49:07Z",
-   "pushed_at": "2026-08-29T11:19:05Z",
+   "pushed_at": "2027-01-01T04:37:41Z",
    "kind": "fork",
    "upstream": "WangYihang/pii2pw",
    "source": "WangYihang/pii2pw",
    "sync": {
-    "status": "behind",
+    "status": "identical",
     "ahead_by": 0,
-    "behind_by": 4
+    "behind_by": 0
    },
    "upstream_default_branch": "main",
    "upstream_archived": false
@@ -4329,14 +4329,14 @@
    "default_branch": "master",
    "license": "MIT",
    "created_at": "2026-10-15T05:07:26Z",
-   "pushed_at": "2026-12-04T03:35:10Z",
+   "pushed_at": "2027-01-01T04:37:42Z",
    "kind": "fork",
    "upstream": "PenglongHuang/chinese-novelist-skill",
    "source": "PenglongHuang/chinese-novelist-skill",
    "sync": {
-    "status": "behind",
+    "status": "identical",
     "ahead_by": 0,
-    "behind_by": 12
+    "behind_by": 0
    },
    "upstream_default_branch": "master",
    "upstream_archived": false
@@ -4385,14 +4385,14 @@
    "default_branch": "main",
    "license": "MIT",
    "created_at": "2026-11-21T01:04:38Z",
-   "pushed_at": "2026-12-04T03:33:32Z",
+   "pushed_at": "2027-01-01T04:37:43Z",
    "kind": "fork",
    "upstream": "Leonxlnx/cinetic",
    "source": "Leonxlnx/cinetic",
    "sync": {
-    "status": "behind",
+    "status": "identical",
     "ahead_by": 0,
-    "behind_by": 30
+    "behind_by": 0
    },
    "upstream_default_branch": "main",
    "upstream_archived": false
@@ -4415,14 +4415,14 @@
    "default_branch": "main",
    "license": "AGPL-3.0",
    "created_at": "2026-04-21T22:22:21Z",
-   "pushed_at": "2026-12-04T03:38:57Z",
+   "pushed_at": "2027-01-01T04:37:44Z",
    "kind": "fork",
    "upstream": "elder-plinius/CL4R1T4S",
    "source": "elder-plinius/CL4R1T4S",
    "sync": {
-    "status": "behind",
+    "status": "identical",
     "ahead_by": 0,
-    "behind_by": 1
+    "behind_by": 0
    },
    "upstream_default_branch": "main",
    "upstream_archived": false
@@ -4445,14 +4445,14 @@
    "default_branch": "main",
    "license": "MIT",
    "created_at": "2026-10-11T11:02:35Z",
-   "pushed_at": "2026-12-04T03:32:01Z",
+   "pushed_at": "2027-01-01T04:37:45Z",
    "kind": "fork",
    "upstream": "elementalsouls/Claude-BugHunter",
    "source": "elementalsouls/Claude-BugHunter",
    "sync": {
-    "status": "behind",
+    "status": "identical",
     "ahead_by": 0,
-    "behind_by": 79
+    "behind_by": 0
    },
    "upstream_default_branch": "main",
    "upstream_archived": false
@@ -4473,14 +4473,14 @@
    "default_branch": "main",
    "license": "MIT",
    "created_at": "2026-11-11T13:10:35Z",
-   "pushed_at": "2026-12-04T03:28:43Z",
+   "pushed_at": "2027-01-01T04:37:46Z",
    "kind": "fork",
    "upstream": "Lee-xeo/Claude-Cage",
    "source": "Lee-xeo/Claude-Cage",
    "sync": {
-    "status": "behind",
+    "status": "identical",
     "ahead_by": 0,
-    "behind_by": 1148
+    "behind_by": 0
    },
    "upstream_default_branch": "main",
    "upstream_archived": false
@@ -4503,14 +4503,14 @@
    "default_branch": "main",
    "license": null,
    "created_at": "2026-06-18T23:57:58Z",
-   "pushed_at": "2026-12-04T03:34:46Z",
+   "pushed_at": "2027-01-01T04:37:47Z",
    "kind": "fork",
    "upstream": "claude-code-best/claude-code",
    "source": "claude-code-best/claude-code",
    "sync": {
-    "status": "behind",
+    "status": "identical",
     "ahead_by": 0,
-    "behind_by": 3
+    "behind_by": 0
    },
    "upstream_default_branch": "main",
    "upstream_archived": false
@@ -4533,14 +4533,14 @@
    "default_branch": "main",
    "license": "MIT",
    "created_at": "2026-04-01T00:42:43Z",
-   "pushed_at": "2026-12-04T03:35:37Z",
+   "pushed_at": "2027-01-01T04:37:48Z",
    "kind": "fork",
    "upstream": "luongnv89/claude-howto",
    "source": "luongnv89/claude-howto",
    "sync": {
-    "status": "behind",
+    "status": "identical",
     "ahead_by": 0,
-    "behind_by": 14
+    "behind_by": 0
    },
    "upstream_default_branch": "main",
    "upstream_archived": false
@@ -4593,14 +4593,14 @@
    "default_branch": "main",
    "license": "Apache-2.0",
    "created_at": "2026-05-29T10:23:44Z",
-   "pushed_at": "2026-12-04T03:30:11Z",
+   "pushed_at": "2027-01-01T04:37:49Z",
    "kind": "fork",
    "upstream": "anthropics/claude-plugins-official",
    "source": "anthropics/claude-plugins-official",
    "sync": {
-    "status": "behind",
+    "status": "identical",
     "ahead_by": 0,
-    "behind_by": 179
+    "behind_by": 0
    },
    "upstream_default_branch": "main",
    "upstream_archived": false
@@ -4683,14 +4683,14 @@
    "default_branch": "main",
    "license": "GPL-3.0",
    "created_at": "2026-10-15T05:03:09Z",
-   "pushed_at": "2026-12-04T03:35:54Z",
+   "pushed_at": "2027-01-01T04:37:50Z",
    "kind": "fork",
    "upstream": "roryclear/clearcam",
    "source": "roryclear/clearcam",
    "sync": {
-    "status": "behind",
+    "status": "identical",
     "ahead_by": 0,
-    "behind_by": 13
+    "behind_by": 0
    },
    "upstream_default_branch": "main",
    "upstream_archived": false
@@ -4713,14 +4713,14 @@
    "default_branch": "main",
    "license": "Apache-2.0",
    "created_at": "2026-09-19T07:47:26Z",
-   "pushed_at": "2026-12-04T03:31:24Z",
+   "pushed_at": "2027-01-01T04:37:51Z",
    "kind": "fork",
    "upstream": "cline/cline",
    "source": "cline/cline",
    "sync": {
-    "status": "behind",
+    "status": "identical",
     "ahead_by": 0,
-    "behind_by": 21
+    "behind_by": 0
    },
    "upstream_default_branch": "main",
    "upstream_archived": false
@@ -4743,14 +4743,14 @@
    "default_branch": "main",
    "license": "GPL-3.0",
    "created_at": "2026-07-07T03:07:08Z",
-   "pushed_at": "2026-12-04T03:38:21Z",
+   "pushed_at": "2027-01-01T04:37:52Z",
    "kind": "fork",
    "upstream": "027xiguapi/code-box",
    "source": "027xiguapi/code-box",
    "sync": {
-    "status": "behind",
+    "status": "identical",
     "ahead_by": 0,
-    "behind_by": 1
+    "behind_by": 0
    },
    "upstream_default_branch": "main",
    "upstream_archived": false
@@ -4803,14 +4803,14 @@
    "default_branch": "main",
    "license": "Apache-2.0",
    "created_at": "2026-09-13T02:08:57Z",
-   "pushed_at": "2026-12-04T03:28:07Z",
+   "pushed_at": "2027-01-01T04:37:53Z",
    "kind": "fork",
    "upstream": "openai/codex",
    "source": "openai/codex",
    "sync": {
-    "status": "behind",
+    "status": "identical",
     "ahead_by": 0,
-    "behind_by": 1192
+    "behind_by": 0
    },
    "upstream_default_branch": "main",
    "upstream_archived": false
@@ -4833,14 +4833,14 @@
    "default_branch": "main",
    "license": "MIT",
    "created_at": "2026-09-18T14:38:46Z",
-   "pushed_at": "2026-12-04T03:33:05Z",
+   "pushed_at": "2027-01-01T04:37:54Z",
    "kind": "fork",
    "upstream": "miuuyy/codex-chatgpt-web",
    "source": "miuuyy/codex-chatgpt-web",
    "sync": {
-    "status": "behind",
+    "status": "identical",
     "ahead_by": 0,
-    "behind_by": 6
+    "behind_by": 0
    },
    "upstream_default_branch": "main",
    "upstream_archived": false
@@ -4861,14 +4861,14 @@
    "default_branch": "main",
    "license": "MIT",
    "created_at": "2026-11-14T12:51:01Z",
-   "pushed_at": "2026-12-04T03:37:59Z",
+   "pushed_at": "2027-01-01T04:37:55Z",
    "kind": "fork",
    "upstream": "yynxxxxx/Codex-X",
    "source": "yynxxxxx/Codex-X",
    "sync": {
-    "status": "behind",
+    "status": "identical",
     "ahead_by": 0,
-    "behind_by": 41
+    "behind_by": 0
    },
    "upstream_default_branch": "main",
    "upstream_archived": false
@@ -4948,14 +4948,14 @@
    "default_branch": "main",
    "license": "Apache-2.0",
    "created_at": "2026-09-18T14:52:31Z",
-   "pushed_at": "2026-12-04T03:27:49Z",
+   "pushed_at": "2027-01-01T04:37:56Z",
    "kind": "fork",
    "upstream": "JustVugg/colibri",
    "source": "JustVugg/colibri",
    "sync": {
-    "status": "behind",
+    "status": "identical",
     "ahead_by": 0,
-    "behind_by": 1094
+    "behind_by": 0
    },
    "upstream_default_branch": "main",
    "upstream_archived": false
@@ -5034,14 +5034,14 @@
    "default_branch": "main",
    "license": "GPL-3.0",
    "created_at": "2026-12-23T09:54:25Z",
-   "pushed_at": "2026-12-21T03:58:15Z",
+   "pushed_at": "2027-01-01T04:37:56Z",
    "kind": "fork",
    "upstream": "jtydhr88/ComfyReel",
    "source": "jtydhr88/ComfyReel",
    "sync": {
-    "status": "behind",
+    "status": "identical",
     "ahead_by": 0,
-    "behind_by": 7
+    "behind_by": 0
    },
    "upstream_default_branch": "main",
    "upstream_archived": false
@@ -5062,14 +5062,14 @@
    "default_branch": "main",
    "license": "GPL-3.0",
    "created_at": "2026-12-22T12:02:09Z",
-   "pushed_at": "2026-12-22T10:17:27Z",
+   "pushed_at": "2027-01-01T04:37:58Z",
    "kind": "fork",
    "upstream": "banzhangcaptain/ComfyUI-Banzhang-All",
    "source": "banzhangcaptain/ComfyUI-Banzhang-All",
    "sync": {
-    "status": "behind",
+    "status": "identical",
     "ahead_by": 0,
-    "behind_by": 20
+    "behind_by": 0
    },
    "upstream_default_branch": "main",
    "upstream_archived": false
@@ -5180,14 +5180,14 @@
    "default_branch": "main",
    "license": "MIT",
    "created_at": "2026-09-20T14:09:45Z",
-   "pushed_at": "2026-12-04T03:29:39Z",
+   "pushed_at": "2027-01-01T04:37:59Z",
    "kind": "fork",
    "upstream": "robbietilton/Compositor",
    "source": "robbietilton/Compositor",
    "sync": {
-    "status": "behind",
+    "status": "identical",
     "ahead_by": 0,
-    "behind_by": 103
+    "behind_by": 0
    },
    "upstream_default_branch": "main",
    "upstream_archived": false
@@ -5208,14 +5208,14 @@
    "default_branch": "main",
    "license": "AGPL-3.0",
    "created_at": "2026-11-26T05:18:45Z",
-   "pushed_at": "2026-12-04T03:33:17Z",
+   "pushed_at": "2027-01-01T04:37:59Z",
    "kind": "fork",
    "upstream": "jub0t/Concat",
    "source": "jub0t/Concat",
    "sync": {
-    "status": "behind",
+    "status": "identical",
     "ahead_by": 0,
-    "behind_by": 122
+    "behind_by": 0
    },
    "upstream_default_branch": "main",
    "upstream_archived": false
@@ -5268,14 +5268,14 @@
    "default_branch": "main",
    "license": "Apache-2.0",
    "created_at": "2026-10-13T15:00:18Z",
-   "pushed_at": "2026-12-04T03:31:42Z",
+   "pushed_at": "2027-01-01T04:38:00Z",
    "kind": "fork",
    "upstream": "cosmo-wander-ai/cosmo-edge",
    "source": "cosmo-wander-ai/cosmo-edge",
    "sync": {
-    "status": "behind",
+    "status": "identical",
     "ahead_by": 0,
-    "behind_by": 106
+    "behind_by": 0
    },
    "upstream_default_branch": "main",
    "upstream_archived": false
@@ -5298,14 +5298,14 @@
    "default_branch": "main",
    "license": "Apache-2.0",
    "created_at": "2026-05-27T07:56:50Z",
-   "pushed_at": "2026-12-04T03:35:49Z",
+   "pushed_at": "2027-01-01T04:38:01Z",
    "kind": "fork",
    "upstream": "javashub/CourseArragement",
    "source": "javashub/CourseArragement",
    "sync": {
-    "status": "behind",
+    "status": "identical",
     "ahead_by": 0,
-    "behind_by": 5
+    "behind_by": 0
    },
    "upstream_default_branch": "main",
    "upstream_archived": false
@@ -5388,14 +5388,14 @@
    "default_branch": "main",
    "license": "Apache-2.0",
    "created_at": "2026-11-02T12:31:06Z",
-   "pushed_at": "2026-12-04T03:28:22Z",
+   "pushed_at": "2027-01-01T04:38:02Z",
    "kind": "fork",
    "upstream": "storytold/craft-anything",
    "source": "storytold/craft-anything",
    "sync": {
-    "status": "behind",
+    "status": "identical",
     "ahead_by": 0,
-    "behind_by": 554
+    "behind_by": 0
    },
    "upstream_default_branch": "main",
    "upstream_archived": false
@@ -5418,14 +5418,14 @@
    "default_branch": "main",
    "license": "Apache-2.0",
    "created_at": "2026-09-20T13:57:21Z",
-   "pushed_at": "2026-12-04T03:31:35Z",
+   "pushed_at": "2027-01-01T04:38:03Z",
    "kind": "fork",
    "upstream": "unclecode/crawl4ai",
    "source": "unclecode/crawl4ai",
    "sync": {
-    "status": "behind",
+    "status": "identical",
     "ahead_by": 0,
-    "behind_by": 104
+    "behind_by": 0
    },
    "upstream_default_branch": "main",
    "upstream_archived": false
@@ -5448,14 +5448,14 @@
    "default_branch": "main",
    "license": "NOASSERTION",
    "created_at": "2026-10-21T12:22:28Z",
-   "pushed_at": "2026-12-04T03:33:14Z",
+   "pushed_at": "2027-01-01T04:38:04Z",
    "kind": "fork",
    "upstream": "3441293738/creatorhub",
    "source": "3441293738/creatorhub",
    "sync": {
-    "status": "behind",
+    "status": "identical",
     "ahead_by": 0,
-    "behind_by": 76
+    "behind_by": 0
    },
    "upstream_default_branch": "main",
    "upstream_archived": false
@@ -5478,14 +5478,14 @@
    "default_branch": "main",
    "license": "MIT",
    "created_at": "2025-11-15T00:03:11Z",
-   "pushed_at": "2026-12-04T03:30:47Z",
+   "pushed_at": "2027-01-01T04:38:05Z",
    "kind": "fork",
    "upstream": "crewAIInc/crewAI",
    "source": "crewAIInc/crewAI",
    "sync": {
-    "status": "behind",
+    "status": "identical",
     "ahead_by": 0,
-    "behind_by": 178
+    "behind_by": 0
    },
    "upstream_default_branch": "main",
    "upstream_archived": false
@@ -5508,14 +5508,14 @@
    "default_branch": "dev",
    "license": "NOASSERTION",
    "created_at": "2026-10-15T12:38:45Z",
-   "pushed_at": "2026-12-04T03:28:20Z",
+   "pushed_at": "2027-01-01T04:38:06Z",
    "kind": "fork",
    "upstream": "harvard-edge/cs249r_book",
    "source": "harvard-edge/cs249r_book",
    "sync": {
-    "status": "behind",
+    "status": "identical",
     "ahead_by": 0,
-    "behind_by": 2134
+    "behind_by": 0
    },
    "upstream_default_branch": "dev",
    "upstream_archived": false
@@ -5566,14 +5566,14 @@
    "default_branch": "main",
    "license": "NOASSERTION",
    "created_at": "2026-09-24T05:11:55Z",
-   "pushed_at": "2026-12-04T03:33:54Z",
+   "pushed_at": "2027-01-01T04:38:07Z",
    "kind": "fork",
    "upstream": "nvidia-isaac/cuVSLAM",
    "source": "nvidia-isaac/cuVSLAM",
    "sync": {
-    "status": "behind",
+    "status": "identical",
     "ahead_by": 0,
-    "behind_by": 18
+    "behind_by": 0
    },
    "upstream_default_branch": "main",
    "upstream_archived": false
@@ -5626,14 +5626,14 @@
    "default_branch": "main",
    "license": "AGPL-3.0",
    "created_at": "2026-10-07T08:42:24Z",
-   "pushed_at": "2026-12-04T03:33:12Z",
+   "pushed_at": "2027-01-01T04:38:08Z",
    "kind": "fork",
    "upstream": "CarterPerez-dev/Cybersecurity-Projects",
    "source": "CarterPerez-dev/Cybersecurity-Projects",
    "sync": {
-    "status": "behind",
+    "status": "identical",
     "ahead_by": 0,
-    "behind_by": 367
+    "behind_by": 0
    },
    "upstream_default_branch": "main",
    "upstream_archived": false
@@ -5656,14 +5656,14 @@
    "default_branch": "main",
    "license": "AGPL-3.0",
    "created_at": "2026-09-03T06:48:58Z",
-   "pushed_at": "2026-12-04T03:28:13Z",
+   "pushed_at": "2027-01-01T04:38:09Z",
    "kind": "fork",
    "upstream": "CyberStrikeus/CyberStrike",
    "source": "CyberStrikeus/CyberStrike",
    "sync": {
-    "status": "behind",
+    "status": "identical",
     "ahead_by": 0,
-    "behind_by": 23
+    "behind_by": 0
    },
    "upstream_default_branch": "main",
    "upstream_archived": false
@@ -5832,14 +5832,14 @@
    "default_branch": "main",
    "license": "Apache-2.0",
    "created_at": "2026-12-26T01:19:54Z",
-   "pushed_at": "2026-12-26T00:41:33Z",
+   "pushed_at": "2027-01-01T04:38:10Z",
    "kind": "fork",
    "upstream": "BitterSecurity/Decepticon",
    "source": "BitterSecurity/Decepticon",
    "sync": {
-    "status": "behind",
+    "status": "identical",
     "ahead_by": 0,
-    "behind_by": 604
+    "behind_by": 0
    },
    "upstream_default_branch": "main",
    "upstream_archived": false
@@ -5862,14 +5862,14 @@
    "default_branch": "main",
    "license": "AGPL-3.0",
    "created_at": "2026-04-19T03:57:58Z",
-   "pushed_at": "2026-12-04T03:37:10Z",
+   "pushed_at": "2027-01-01T04:38:11Z",
    "kind": "fork",
    "upstream": "hacksider/Deep-Live-Cam",
    "source": "hacksider/Deep-Live-Cam",
    "sync": {
-    "status": "behind",
+    "status": "identical",
     "ahead_by": 0,
-    "behind_by": 22
+    "behind_by": 0
    },
    "upstream_default_branch": "main",
    "upstream_archived": false
@@ -5922,14 +5922,14 @@
    "default_branch": "main",
    "license": "MIT",
    "created_at": "2026-06-03T01:40:49Z",
-   "pushed_at": "2026-12-04T03:32:29Z",
+   "pushed_at": "2027-01-01T04:38:12Z",
    "kind": "fork",
    "upstream": "lessweb/deepcode-cli",
    "source": "lessweb/deepcode-cli",
    "sync": {
-    "status": "behind",
+    "status": "identical",
     "ahead_by": 0,
-    "behind_by": 76
+    "behind_by": 0
    },
    "upstream_default_branch": "main",
    "upstream_archived": false
@@ -5952,14 +5952,14 @@
    "default_branch": "main",
    "license": "MIT",
    "created_at": "2026-05-05T12:28:25Z",
-   "pushed_at": "2026-09-30T06:42:06Z",
+   "pushed_at": "2027-01-01T04:38:13Z",
    "kind": "fork",
    "upstream": "codewhale-hq/Codewhale",
    "source": "codewhale-hq/Codewhale",
    "sync": {
-    "status": "behind",
+    "status": "identical",
     "ahead_by": 0,
-    "behind_by": 6445
+    "behind_by": 0
    },
    "upstream_default_branch": "main",
    "upstream_archived": false
@@ -5982,14 +5982,14 @@
    "default_branch": "master",
    "license": "MIT",
    "created_at": "2026-09-17T12:33:58Z",
-   "pushed_at": "2026-12-04T03:33:34Z",
+   "pushed_at": "2027-01-01T04:38:14Z",
    "kind": "fork",
    "upstream": "amElnagdy/delegate-skills",
    "source": "amElnagdy/delegate-skills",
    "sync": {
-    "status": "behind",
+    "status": "identical",
     "ahead_by": 0,
-    "behind_by": 39
+    "behind_by": 0
    },
    "upstream_default_branch": "master",
    "upstream_archived": false
@@ -6040,14 +6040,14 @@
    "default_branch": "main",
    "license": "MIT",
    "created_at": "2026-11-07T14:01:22Z",
-   "pushed_at": "2026-12-04T03:33:26Z",
+   "pushed_at": "2027-01-01T04:38:15Z",
    "kind": "fork",
    "upstream": "sqfcyily/deva",
    "source": "sqfcyily/deva",
    "sync": {
-    "status": "behind",
+    "status": "identical",
     "ahead_by": 0,
-    "behind_by": 51
+    "behind_by": 0
    },
    "upstream_default_branch": "main",
    "upstream_archived": false
@@ -6088,7 +6088,7 @@
    "owner": "jw5812018",
    "html_url": "https://github.com/jw5812018/DirectorSKILL",
    "description": "Claude Code skill for AI filmmaking — shot lists, keyframe & video prompts, with 10 director-style overlays (Spielberg, Kubrick, Wong Kar-wai, Nolan...).",
-   "language": null,
+   "language": "Python",
    "topics": [],
    "stars": 0,
    "forks_count": 0,
@@ -6098,14 +6098,14 @@
    "default_branch": "main",
    "license": "MIT",
    "created_at": "2026-11-20T16:08:25Z",
-   "pushed_at": "2026-08-31T19:25:21Z",
+   "pushed_at": "2027-01-01T04:38:16Z",
    "kind": "fork",
    "upstream": "wuwangzhang1216/DirectorSKILL",
    "source": "wuwangzhang1216/DirectorSKILL",
    "sync": {
-    "status": "behind",
+    "status": "identical",
     "ahead_by": 0,
-    "behind_by": 3
+    "behind_by": 0
    },
    "upstream_default_branch": "main",
    "upstream_archived": false
@@ -6126,14 +6126,14 @@
    "default_branch": "master",
    "license": "GPL-2.0",
    "created_at": "2026-11-10T05:46:06Z",
-   "pushed_at": "2026-12-04T03:38:01Z",
+   "pushed_at": "2027-01-01T04:38:17Z",
    "kind": "fork",
    "upstream": "mitschud/DirtyFrag",
    "source": "diabl0w/DFRoot",
    "sync": {
-    "status": "behind",
+    "status": "identical",
     "ahead_by": 0,
-    "behind_by": 17
+    "behind_by": 0
    },
    "upstream_default_branch": "master",
    "upstream_archived": false
@@ -6186,14 +6186,14 @@
    "default_branch": "main",
    "license": "MIT",
    "created_at": "2026-10-13T14:44:11Z",
-   "pushed_at": "2026-10-13T06:29:56Z",
+   "pushed_at": "2027-01-01T04:38:18Z",
    "kind": "fork",
    "upstream": "Downvid/downvid",
    "source": "Downvid/downvid",
    "sync": {
-    "status": "behind",
+    "status": "identical",
     "ahead_by": 0,
-    "behind_by": 388
+    "behind_by": 0
    },
    "upstream_default_branch": "main",
    "upstream_archived": false
@@ -6272,14 +6272,14 @@
    "default_branch": "main",
    "license": "BSD-3-Clause",
    "created_at": "2026-11-08T15:24:58Z",
-   "pushed_at": "2026-12-04T03:31:17Z",
+   "pushed_at": "2027-01-01T04:38:19Z",
    "kind": "fork",
    "upstream": "sixtysevenlf/dsh-blender-plugin",
    "source": "sixtysevenlf/dsh-blender-plugin",
    "sync": {
-    "status": "behind",
+    "status": "identical",
     "ahead_by": 0,
-    "behind_by": 300
+    "behind_by": 0
    },
    "upstream_default_branch": "main",
    "upstream_archived": false
@@ -6300,14 +6300,14 @@
    "default_branch": "main",
    "license": "NOASSERTION",
    "created_at": "2026-12-17T03:43:34Z",
-   "pushed_at": "2026-12-16T17:55:18Z",
+   "pushed_at": "2027-01-01T04:38:20Z",
    "kind": "fork",
    "upstream": "Minglink/dsh-infinite-gen-n",
    "source": "Minglink/dsh-infinite-gen-n",
    "sync": {
-    "status": "behind",
+    "status": "identical",
     "ahead_by": 0,
-    "behind_by": 116
+    "behind_by": 0
    },
    "upstream_default_branch": "main",
    "upstream_archived": false
@@ -6328,14 +6328,14 @@
    "default_branch": "master",
    "license": "NOASSERTION",
    "created_at": "2026-11-03T14:39:11Z",
-   "pushed_at": "2026-12-04T03:36:36Z",
+   "pushed_at": "2027-01-01T04:38:20Z",
    "kind": "fork",
    "upstream": "Minglink/dsh-jailbreak-workflow",
    "source": "Minglink/dsh-jailbreak-workflow",
    "sync": {
-    "status": "behind",
+    "status": "identical",
     "ahead_by": 0,
-    "behind_by": 37
+    "behind_by": 0
    },
    "upstream_default_branch": "master",
    "upstream_archived": false
@@ -6356,14 +6356,14 @@
    "default_branch": "main",
    "license": "MIT",
    "created_at": "2026-11-23T09:12:43Z",
-   "pushed_at": "2026-11-18T14:29:36Z",
+   "pushed_at": "2027-01-01T04:38:21Z",
    "kind": "fork",
    "upstream": "woniuniuniu/dsh-media-desk",
    "source": "woniuniuniu/dsh-media-desk",
    "sync": {
-    "status": "behind",
+    "status": "identical",
     "ahead_by": 0,
-    "behind_by": 49
+    "behind_by": 0
    },
    "upstream_default_branch": "main",
    "upstream_archived": false
@@ -6386,14 +6386,14 @@
    "default_branch": "main",
    "license": "NOASSERTION",
    "created_at": "2026-10-12T13:01:09Z",
-   "pushed_at": "2026-12-04T03:29:52Z",
+   "pushed_at": "2027-01-01T04:38:23Z",
    "kind": "fork",
    "upstream": "Ebony-Vinyl/dsh-our-free-model",
    "source": "Ebony-Vinyl/dsh-our-free-model",
    "sync": {
-    "status": "behind",
+    "status": "identical",
     "ahead_by": 0,
-    "behind_by": 1305
+    "behind_by": 0
    },
    "upstream_default_branch": "main",
    "upstream_archived": false
@@ -6414,14 +6414,14 @@
    "default_branch": "master",
    "license": "MIT",
    "created_at": "2026-11-08T23:54:15Z",
-   "pushed_at": "2026-11-08T23:41:25Z",
+   "pushed_at": "2027-01-01T04:38:24Z",
    "kind": "fork",
    "upstream": "kingcharleslzy-ai/dsh-purge",
    "source": "kingcharleslzy-ai/dsh-purge",
    "sync": {
-    "status": "behind",
+    "status": "identical",
     "ahead_by": 0,
-    "behind_by": 675
+    "behind_by": 0
    },
    "upstream_default_branch": "master",
    "upstream_archived": false
@@ -6591,14 +6591,14 @@
    "default_branch": "master",
    "license": "MIT",
    "created_at": "2026-11-03T14:40:42Z",
-   "pushed_at": "2026-12-04T03:37:45Z",
+   "pushed_at": "2027-01-01T04:38:25Z",
    "kind": "fork",
    "upstream": "Minglink/dsh-workflows",
    "source": "Minglink/dsh-workflows",
    "sync": {
-    "status": "behind",
+    "status": "identical",
     "ahead_by": 0,
-    "behind_by": 26
+    "behind_by": 0
    },
    "upstream_default_branch": "master",
    "upstream_archived": false
@@ -6651,14 +6651,14 @@
    "default_branch": "main",
    "license": null,
    "created_at": "2026-05-11T06:52:06Z",
-   "pushed_at": "2026-12-04T03:37:15Z",
+   "pushed_at": "2027-01-01T04:38:26Z",
    "kind": "fork",
    "upstream": "datawhalechina/easy-vibe",
    "source": "datawhalechina/easy-vibe",
    "sync": {
-    "status": "behind",
+    "status": "identical",
     "ahead_by": 0,
-    "behind_by": 1
+    "behind_by": 0
    },
    "upstream_default_branch": "main",
    "upstream_archived": false
@@ -6681,14 +6681,14 @@
    "default_branch": "main",
    "license": "Apache-2.0",
    "created_at": "2026-09-14T08:52:01Z",
-   "pushed_at": "2026-09-28T05:57:43Z",
+   "pushed_at": "2027-01-01T04:38:27Z",
    "kind": "fork",
    "upstream": "Henglie/EBCrypto",
    "source": "Henglie/EBCrypto",
    "sync": {
-    "status": "behind",
+    "status": "identical",
     "ahead_by": 0,
-    "behind_by": 132
+    "behind_by": 0
    },
    "upstream_default_branch": "main",
    "upstream_archived": false
@@ -6739,14 +6739,14 @@
    "default_branch": "main",
    "license": "MIT",
    "created_at": "2026-11-25T10:18:12Z",
-   "pushed_at": "2026-12-04T03:32:42Z",
+   "pushed_at": "2027-01-01T04:38:28Z",
    "kind": "fork",
    "upstream": "robbietilton/Editroom",
    "source": "robbietilton/Editroom",
    "sync": {
-    "status": "behind",
+    "status": "identical",
     "ahead_by": 0,
-    "behind_by": 165
+    "behind_by": 0
    },
    "upstream_default_branch": "main",
    "upstream_archived": false
@@ -6767,14 +6767,14 @@
    "default_branch": "main",
    "license": "Apache-2.0",
    "created_at": "2026-11-20T15:38:08Z",
-   "pushed_at": "2026-12-04T03:31:21Z",
+   "pushed_at": "2027-01-01T04:38:29Z",
    "kind": "fork",
    "upstream": "storytold/effectcraft",
    "source": "storytold/effectcraft",
    "sync": {
-    "status": "behind",
+    "status": "identical",
     "ahead_by": 0,
-    "behind_by": 2811
+    "behind_by": 0
    },
    "upstream_default_branch": "main",
    "upstream_archived": false
@@ -6797,14 +6797,14 @@
    "default_branch": "main",
    "license": "MIT",
    "created_at": "2026-10-21T14:56:21Z",
-   "pushed_at": "2026-12-04T03:32:03Z",
+   "pushed_at": "2027-01-01T04:38:30Z",
    "kind": "fork",
    "upstream": "citrolabs/ego-lite",
    "source": "citrolabs/ego-lite",
    "sync": {
-    "status": "behind",
+    "status": "identical",
     "ahead_by": 0,
-    "behind_by": 120
+    "behind_by": 0
    },
    "upstream_default_branch": "main",
    "upstream_archived": false
@@ -6825,16 +6825,16 @@
    "archived": false,
    "private": false,
    "default_branch": "main",
-   "license": "NOASSERTION",
+   "license": "MIT",
    "created_at": "2026-09-22T14:16:23Z",
-   "pushed_at": "2026-12-04T03:30:45Z",
+   "pushed_at": "2027-01-01T04:38:30Z",
    "kind": "fork",
    "upstream": "EKKOLearnAI/ekko-studio",
    "source": "EKKOLearnAI/ekko-studio",
    "sync": {
-    "status": "behind",
+    "status": "identical",
     "ahead_by": 0,
-    "behind_by": 111
+    "behind_by": 0
    },
    "upstream_default_branch": "main",
    "upstream_archived": false
@@ -6857,14 +6857,14 @@
    "default_branch": "main",
    "license": "Apache-2.0",
    "created_at": "2026-10-15T08:06:46Z",
-   "pushed_at": "2026-12-04T03:33:38Z",
+   "pushed_at": "2027-01-01T04:38:31Z",
    "kind": "fork",
    "upstream": "Zfinix/eleven",
    "source": "Zfinix/eleven",
    "sync": {
-    "status": "behind",
+    "status": "identical",
     "ahead_by": 0,
-    "behind_by": 12
+    "behind_by": 0
    },
    "upstream_default_branch": "main",
    "upstream_archived": false
@@ -6917,14 +6917,14 @@
    "default_branch": "main",
    "license": "MIT",
    "created_at": "2026-10-13T14:21:38Z",
-   "pushed_at": "2026-12-04T03:30:52Z",
+   "pushed_at": "2027-01-01T04:38:32Z",
    "kind": "fork",
    "upstream": "onehumanbeing/esp32-iphone-agent",
    "source": "onehumanbeing/esp32-iphone-agent",
    "sync": {
-    "status": "behind",
+    "status": "identical",
     "ahead_by": 0,
-    "behind_by": 184
+    "behind_by": 0
    },
    "upstream_default_branch": "main",
    "upstream_archived": false
@@ -6947,14 +6947,14 @@
    "default_branch": "main",
    "license": "MIT",
    "created_at": "2026-03-30T23:15:49Z",
-   "pushed_at": "2026-12-04T03:28:29Z",
+   "pushed_at": "2027-01-01T04:38:33Z",
    "kind": "fork",
    "upstream": "affaan-m/ECC",
    "source": "affaan-m/ECC",
    "sync": {
-    "status": "behind",
+    "status": "identical",
     "ahead_by": 0,
-    "behind_by": 929
+    "behind_by": 0
    },
    "upstream_default_branch": "main",
    "upstream_archived": false
@@ -7007,14 +7007,14 @@
    "default_branch": "main",
    "license": "MIT",
    "created_at": "2026-10-28T13:21:51Z",
-   "pushed_at": "2026-12-04T03:33:41Z",
+   "pushed_at": "2027-01-01T04:38:34Z",
    "kind": "fork",
    "upstream": "dbx0/executioner",
    "source": "dbx0/executioner",
    "sync": {
-    "status": "behind",
+    "status": "identical",
     "ahead_by": 0,
-    "behind_by": 4
+    "behind_by": 0
    },
    "upstream_default_branch": "main",
    "upstream_archived": false
@@ -7037,14 +7037,14 @@
    "default_branch": "master",
    "license": "NOASSERTION",
    "created_at": "2025-08-30T00:57:37Z",
-   "pushed_at": "2026-09-30T14:51:06Z",
+   "pushed_at": "2027-01-01T04:38:35Z",
    "kind": "fork",
    "upstream": "facefusion/facefusion",
    "source": "facefusion/facefusion",
    "sync": {
-    "status": "behind",
+    "status": "identical",
     "ahead_by": 0,
-    "behind_by": 4
+    "behind_by": 0
    },
    "upstream_default_branch": "master",
    "upstream_archived": false
@@ -7157,14 +7157,14 @@
    "default_branch": "main",
    "license": "Apache-2.0",
    "created_at": "2026-09-02T03:45:16Z",
-   "pushed_at": "2026-12-04T03:32:16Z",
+   "pushed_at": "2027-01-01T04:38:36Z",
    "kind": "fork",
    "upstream": "hao-ai-lab/FastVideo",
    "source": "hao-ai-lab/FastVideo",
    "sync": {
-    "status": "behind",
+    "status": "identical",
     "ahead_by": 0,
-    "behind_by": 20
+    "behind_by": 0
    },
    "upstream_default_branch": "main",
    "upstream_archived": false
@@ -7247,14 +7247,14 @@
    "default_branch": "main",
    "license": "AGPL-3.0",
    "created_at": "2026-03-29T14:14:50Z",
-   "pushed_at": "2026-12-04T03:30:04Z",
+   "pushed_at": "2027-01-01T04:38:37Z",
    "kind": "fork",
    "upstream": "firecrawl/firecrawl",
    "source": "firecrawl/firecrawl",
    "sync": {
-    "status": "behind",
+    "status": "identical",
     "ahead_by": 0,
-    "behind_by": 135
+    "behind_by": 0
    },
    "upstream_default_branch": "main",
    "upstream_archived": false
@@ -7277,14 +7277,14 @@
    "default_branch": "main",
    "license": "GPL-3.0",
    "created_at": "2026-09-22T14:28:06Z",
-   "pushed_at": "2026-09-19T17:43:38Z",
+   "pushed_at": "2027-01-01T04:38:38Z",
    "kind": "fork",
    "upstream": "concord-net/FlClash",
    "source": "concord-net/FlClash",
    "sync": {
-    "status": "behind",
+    "status": "identical",
     "ahead_by": 0,
-    "behind_by": 633
+    "behind_by": 0
    },
    "upstream_default_branch": "main",
    "upstream_archived": false
@@ -7365,14 +7365,14 @@
    "default_branch": "master",
    "license": null,
    "created_at": "2026-11-02T15:12:39Z",
-   "pushed_at": "2026-12-04T03:35:46Z",
+   "pushed_at": "2027-01-01T04:38:40Z",
    "kind": "fork",
    "upstream": "hoochanlon/fq-book",
    "source": "hoochanlon/fq-book",
    "sync": {
-    "status": "behind",
+    "status": "identical",
     "ahead_by": 0,
-    "behind_by": 4
+    "behind_by": 0
    },
    "upstream_default_branch": "master",
    "upstream_archived": false
@@ -7393,14 +7393,14 @@
    "default_branch": "main",
    "license": null,
    "created_at": "2026-12-27T00:28:52Z",
-   "pushed_at": "2026-12-13T14:56:53Z",
+   "pushed_at": "2027-01-01T04:38:41Z",
    "kind": "fork",
    "upstream": "lhlGitHub/frame-atlas",
    "source": "lhlGitHub/frame-atlas",
    "sync": {
-    "status": "behind",
+    "status": "identical",
     "ahead_by": 0,
-    "behind_by": 3
+    "behind_by": 0
    },
    "starred": true,
    "upstream_default_branch": "main",
@@ -7424,14 +7424,14 @@
    "default_branch": "master",
    "license": null,
    "created_at": "2026-09-23T14:19:15Z",
-   "pushed_at": "2026-12-04T03:30:38Z",
+   "pushed_at": "2027-01-01T04:38:42Z",
    "kind": "fork",
    "upstream": "ripienaar/free-for-dev",
    "source": "ripienaar/free-for-dev",
    "sync": {
-    "status": "behind",
+    "status": "identical",
     "ahead_by": 0,
-    "behind_by": 169
+    "behind_by": 0
    },
    "upstream_default_branch": "master",
    "upstream_archived": false
@@ -7482,14 +7482,14 @@
    "default_branch": "main",
    "license": "MIT",
    "created_at": "2026-11-17T09:42:41Z",
-   "pushed_at": "2026-12-04T03:34:19Z",
+   "pushed_at": "2027-01-01T04:38:43Z",
    "kind": "fork",
    "upstream": "ZiChuanLan/Resource-radar",
    "source": "ZiChuanLan/Resource-radar",
    "sync": {
-    "status": "behind",
+    "status": "identical",
     "ahead_by": 0,
-    "behind_by": 213
+    "behind_by": 0
    },
    "upstream_default_branch": "main",
    "upstream_archived": false
@@ -7512,14 +7512,14 @@
    "default_branch": "main",
    "license": "MIT",
    "created_at": "2026-09-12T11:06:02Z",
-   "pushed_at": "2026-12-04T03:30:55Z",
+   "pushed_at": "2027-01-01T04:38:44Z",
    "kind": "fork",
    "upstream": "tashfeenahmed/freellmapi",
    "source": "tashfeenahmed/freellmapi",
    "sync": {
-    "status": "behind",
+    "status": "identical",
     "ahead_by": 0,
-    "behind_by": 210
+    "behind_by": 0
    },
    "upstream_default_branch": "main",
    "upstream_archived": false
@@ -7542,14 +7542,14 @@
    "default_branch": "main",
    "license": "Apache-2.0",
    "created_at": "2026-10-03T12:45:03Z",
-   "pushed_at": "2026-12-04T03:28:24Z",
+   "pushed_at": "2027-01-01T04:38:45Z",
    "kind": "fork",
    "upstream": "FlashML-org/FreeVideo",
    "source": "FlashML-org/FreeVideo",
    "sync": {
-    "status": "behind",
+    "status": "identical",
     "ahead_by": 0,
-    "behind_by": 444
+    "behind_by": 0
    },
    "upstream_default_branch": "main",
    "upstream_archived": false
@@ -7600,14 +7600,14 @@
    "default_branch": "main",
    "license": "MIT",
    "created_at": "2026-11-20T15:54:46Z",
-   "pushed_at": "2026-12-04T03:34:03Z",
+   "pushed_at": "2027-01-01T04:38:46Z",
    "kind": "fork",
    "upstream": "FxEmbed/FxEmbed",
    "source": "FxEmbed/FxEmbed",
    "sync": {
-    "status": "behind",
+    "status": "identical",
     "ahead_by": 0,
-    "behind_by": 127
+    "behind_by": 0
    },
    "upstream_default_branch": "main",
    "upstream_archived": false
@@ -7660,14 +7660,14 @@
    "default_branch": "main",
    "license": "Apache-2.0",
    "created_at": "2026-09-10T15:25:06Z",
-   "pushed_at": "2026-12-04T03:31:09Z",
+   "pushed_at": "2027-01-01T04:38:47Z",
    "kind": "fork",
    "upstream": "NVIDIA/garak",
    "source": "NVIDIA/garak",
    "sync": {
-    "status": "behind",
+    "status": "identical",
     "ahead_by": 0,
-    "behind_by": 105
+    "behind_by": 0
    },
    "upstream_default_branch": "main",
    "upstream_archived": false
@@ -7688,14 +7688,14 @@
    "default_branch": "main",
    "license": "MIT",
    "created_at": "2026-12-27T06:30:49Z",
-   "pushed_at": "2026-12-24T13:32:58Z",
+   "pushed_at": "2027-01-01T04:38:48Z",
    "kind": "fork",
    "upstream": "mingzi206-gh/GemBridge",
    "source": "mingzi206-gh/GemBridge",
    "sync": {
-    "status": "behind",
+    "status": "identical",
     "ahead_by": 0,
-    "behind_by": 8
+    "behind_by": 0
    },
    "upstream_default_branch": "main",
    "upstream_archived": false
@@ -7718,14 +7718,14 @@
    "default_branch": "main",
    "license": "Apache-2.0",
    "created_at": "2026-03-29T14:17:43Z",
-   "pushed_at": "2026-12-04T03:31:58Z",
+   "pushed_at": "2027-01-01T04:38:48Z",
    "kind": "fork",
    "upstream": "google-gemini/gemini-cli",
    "source": "google-gemini/gemini-cli",
    "sync": {
-    "status": "behind",
+    "status": "identical",
     "ahead_by": 0,
-    "behind_by": 40
+    "behind_by": 0
    },
    "upstream_default_branch": "main",
    "upstream_archived": false
@@ -7804,14 +7804,14 @@
    "default_branch": "master",
    "license": "Apache-2.0",
    "created_at": "2026-09-15T21:42:51Z",
-   "pushed_at": "2026-12-04T03:29:49Z",
+   "pushed_at": "2027-01-01T04:38:49Z",
    "kind": "fork",
    "upstream": "NationalSecurityAgency/ghidra",
    "source": "NationalSecurityAgency/ghidra",
    "sync": {
-    "status": "behind",
+    "status": "identical",
     "ahead_by": 0,
-    "behind_by": 433
+    "behind_by": 0
    },
    "upstream_default_branch": "master",
    "upstream_archived": false
@@ -7834,14 +7834,14 @@
    "default_branch": "dev",
    "license": "Apache-2.0",
    "created_at": "2026-10-09T14:01:42Z",
-   "pushed_at": "2026-12-04T03:33:10Z",
+   "pushed_at": "2027-01-01T04:38:50Z",
    "kind": "fork",
    "upstream": "bethington/ghidra-mcp",
    "source": "bethington/ghidra-mcp",
    "sync": {
-    "status": "behind",
+    "status": "identical",
     "ahead_by": 0,
-    "behind_by": 62
+    "behind_by": 0
    },
    "upstream_default_branch": "dev",
    "upstream_archived": false
@@ -7864,14 +7864,14 @@
    "default_branch": "main",
    "license": "GPL-3.0",
    "created_at": "2026-10-13T13:44:39Z",
-   "pushed_at": "2026-12-04T03:30:35Z",
+   "pushed_at": "2027-01-01T04:38:51Z",
    "kind": "fork",
    "upstream": "XiaoYouChR/Ghost-Downloader-3",
    "source": "XiaoYouChR/Ghost-Downloader-3",
    "sync": {
-    "status": "behind",
+    "status": "identical",
     "ahead_by": 0,
-    "behind_by": 106
+    "behind_by": 0
    },
    "upstream_default_branch": "main",
    "upstream_archived": false
@@ -7924,14 +7924,14 @@
    "default_branch": "master",
    "license": null,
    "created_at": "2026-03-29T14:21:35Z",
-   "pushed_at": "2025-12-31T18:59:20Z",
+   "pushed_at": "2027-01-01T04:38:52Z",
    "kind": "fork",
    "upstream": "GitHubDaily/GitHubDaily",
    "source": "GitHubDaily/GitHubDaily",
    "sync": {
-    "status": "behind",
+    "status": "identical",
     "ahead_by": 0,
-    "behind_by": 1
+    "behind_by": 0
    },
    "upstream_default_branch": "master",
    "upstream_archived": false
@@ -7954,14 +7954,14 @@
    "default_branch": "main",
    "license": "MIT",
    "created_at": "2026-09-16T12:40:31Z",
-   "pushed_at": "2026-12-04T03:29:37Z",
+   "pushed_at": "2027-01-01T04:38:53Z",
    "kind": "fork",
    "upstream": "AmintaCCCP/GithubStarsManager",
    "source": "AmintaCCCP/GithubStarsManager",
    "sync": {
-    "status": "behind",
+    "status": "identical",
     "ahead_by": 0,
-    "behind_by": 577
+    "behind_by": 0
    },
    "upstream_default_branch": "main",
    "upstream_archived": false
@@ -7982,14 +7982,14 @@
    "default_branch": "main",
    "license": "Apache-2.0",
    "created_at": "2026-12-23T02:49:16Z",
-   "pushed_at": "2026-12-21T22:18:10Z",
+   "pushed_at": "2027-01-01T04:38:54Z",
    "kind": "fork",
    "upstream": "google/GNM",
    "source": "google/GNM",
    "sync": {
-    "status": "behind",
+    "status": "identical",
     "ahead_by": 0,
-    "behind_by": 1
+    "behind_by": 0
    },
    "upstream_default_branch": "main",
    "upstream_archived": false
@@ -8012,14 +8012,14 @@
    "default_branch": "main",
    "license": "NOASSERTION",
    "created_at": "2026-09-05T00:10:06Z",
-   "pushed_at": "2026-12-04T03:27:41Z",
+   "pushed_at": "2027-01-01T04:38:55Z",
    "kind": "fork",
    "upstream": "bilawalsidhu/gods-eye-view",
    "source": "bilawalsidhu/gods-eye-view",
    "sync": {
-    "status": "behind",
+    "status": "identical",
     "ahead_by": 0,
-    "behind_by": 3702
+    "behind_by": 0
    },
    "upstream_default_branch": "main",
    "upstream_archived": false
@@ -8156,14 +8156,14 @@
    "default_branch": "main",
    "license": "NOASSERTION",
    "created_at": "2026-08-11T04:13:50Z",
-   "pushed_at": "2026-12-04T03:36:59Z",
+   "pushed_at": "2027-01-01T04:38:56Z",
    "kind": "fork",
    "upstream": "chaseai-yt/council",
    "source": "chaseai-yt/council",
    "sync": {
-    "status": "behind",
+    "status": "identical",
     "ahead_by": 0,
-    "behind_by": 13
+    "behind_by": 0
    },
    "upstream_default_branch": "main",
    "upstream_archived": false
@@ -8216,14 +8216,14 @@
    "default_branch": "master",
    "license": "Apache-2.0",
    "created_at": "2026-10-26T12:00:14Z",
-   "pushed_at": "2026-12-04T03:37:29Z",
+   "pushed_at": "2027-01-01T04:38:57Z",
    "kind": "fork",
    "upstream": "goldmansachs/gs-quant",
    "source": "goldmansachs/gs-quant",
    "sync": {
-    "status": "behind",
+    "status": "identical",
     "ahead_by": 0,
-    "behind_by": 6
+    "behind_by": 0
    },
    "upstream_default_branch": "master",
    "upstream_archived": false
@@ -8274,14 +8274,14 @@
    "default_branch": "master",
    "license": "MIT",
    "created_at": "2026-05-28T14:16:32Z",
-   "pushed_at": "2026-12-04T03:37:56Z",
+   "pushed_at": "2027-01-01T04:38:58Z",
    "kind": "fork",
    "upstream": "Z4nzu/hackingtool",
    "source": "Z4nzu/hackingtool",
    "sync": {
-    "status": "behind",
+    "status": "identical",
     "ahead_by": 0,
-    "behind_by": 1
+    "behind_by": 0
    },
    "upstream_default_branch": "master",
    "upstream_archived": false
@@ -8394,14 +8394,14 @@
    "default_branch": "main",
    "license": "Apache-2.0",
    "created_at": "2026-06-25T05:06:39Z",
-   "pushed_at": "2026-12-04T03:29:24Z",
+   "pushed_at": "2027-01-01T04:38:59Z",
    "kind": "fork",
    "upstream": "headroomlabs-ai/headroom",
    "source": "headroomlabs-ai/headroom",
    "sync": {
-    "status": "behind",
+    "status": "identical",
     "ahead_by": 0,
-    "behind_by": 242
+    "behind_by": 0
    },
    "upstream_default_branch": "main",
    "upstream_archived": false
@@ -8424,14 +8424,14 @@
    "default_branch": "main",
    "license": "NOASSERTION",
    "created_at": "2026-05-11T06:50:24Z",
-   "pushed_at": "2026-12-04T03:36:26Z",
+   "pushed_at": "2027-01-01T04:39:00Z",
    "kind": "fork",
    "upstream": "datawhalechina/hello-agents",
    "source": "datawhalechina/hello-agents",
    "sync": {
-    "status": "behind",
+    "status": "identical",
     "ahead_by": 0,
-    "behind_by": 41
+    "behind_by": 0
    },
    "upstream_default_branch": "main",
    "upstream_archived": false
@@ -8454,14 +8454,14 @@
    "default_branch": "master",
    "license": null,
    "created_at": "2026-05-11T07:06:51Z",
-   "pushed_at": "2026-12-04T03:38:23Z",
+   "pushed_at": "2027-01-01T04:39:01Z",
    "kind": "fork",
    "upstream": "521xueweihan/HelloGitHub",
    "source": "521xueweihan/HelloGitHub",
    "sync": {
-    "status": "behind",
+    "status": "identical",
     "ahead_by": 0,
-    "behind_by": 1
+    "behind_by": 0
    },
    "upstream_default_branch": "master",
    "upstream_archived": false
@@ -8519,7 +8519,7 @@
    "sync": {
     "status": "diverged",
     "ahead_by": 1,
-    "behind_by": 77903
+    "behind_by": 77949
    },
    "upstream_default_branch": "main",
    "upstream_archived": false
@@ -8542,14 +8542,14 @@
    "default_branch": "main",
    "license": "MIT",
    "created_at": "2026-05-25T13:58:50Z",
-   "pushed_at": "2026-12-04T03:31:12Z",
+   "pushed_at": "2027-01-01T04:39:02Z",
    "kind": "fork",
    "upstream": "fathah/hermes-desktop",
    "source": "fathah/hermes-desktop",
    "sync": {
-    "status": "behind",
+    "status": "identical",
     "ahead_by": 0,
-    "behind_by": 46
+    "behind_by": 0
    },
    "upstream_default_branch": "main",
    "upstream_archived": false
@@ -8572,14 +8572,14 @@
    "default_branch": "main",
    "license": "MIT",
    "created_at": "2026-09-22T14:11:28Z",
-   "pushed_at": "2026-12-04T03:34:01Z",
+   "pushed_at": "2027-01-01T04:39:03Z",
    "kind": "fork",
    "upstream": "kerpopule/hermes-jev-skills",
    "source": "kerpopule/hermes-jev-skills",
    "sync": {
-    "status": "behind",
+    "status": "identical",
     "ahead_by": 0,
-    "behind_by": 41
+    "behind_by": 0
    },
    "upstream_default_branch": "main",
    "upstream_archived": false
@@ -8602,14 +8602,14 @@
    "default_branch": "main",
    "license": "MIT",
    "created_at": "2026-09-20T13:11:31Z",
-   "pushed_at": "2026-12-04T03:37:08Z",
+   "pushed_at": "2027-01-01T04:39:04Z",
    "kind": "fork",
    "upstream": "stephenschoettler/hermes-lcm",
    "source": "stephenschoettler/hermes-lcm",
    "sync": {
-    "status": "behind",
+    "status": "identical",
     "ahead_by": 0,
-    "behind_by": 21
+    "behind_by": 0
    },
    "upstream_default_branch": "main",
    "upstream_archived": false
@@ -8630,14 +8630,14 @@
    "default_branch": "main",
    "license": "MIT",
    "created_at": "2026-11-05T22:33:24Z",
-   "pushed_at": "2026-12-04T03:35:44Z",
+   "pushed_at": "2027-01-01T04:39:05Z",
    "kind": "fork",
    "upstream": "majorminorlabs/hermes-voice",
    "source": "majorminorlabs/hermes-voice",
    "sync": {
-    "status": "behind",
+    "status": "identical",
     "ahead_by": 0,
-    "behind_by": 10
+    "behind_by": 0
    },
    "upstream_default_branch": "main",
    "upstream_archived": false
@@ -8660,14 +8660,14 @@
    "default_branch": "master",
    "license": "MIT",
    "created_at": "2026-04-29T08:38:21Z",
-   "pushed_at": "2026-12-04T03:27:47Z",
+   "pushed_at": "2027-01-01T04:39:06Z",
    "kind": "fork",
    "upstream": "nesquena/hermes-webui",
    "source": "nesquena/hermes-webui",
    "sync": {
-    "status": "behind",
+    "status": "identical",
     "ahead_by": 0,
-    "behind_by": 246
+    "behind_by": 0
    },
    "upstream_default_branch": "master",
    "upstream_archived": false
@@ -8690,14 +8690,14 @@
    "default_branch": "main",
    "license": "Apache-2.0",
    "created_at": "2026-09-27T07:11:52Z",
-   "pushed_at": "2026-12-04T03:36:23Z",
+   "pushed_at": "2027-01-01T04:39:07Z",
    "kind": "fork",
    "upstream": "ABSllk/Hexestra",
    "source": "ABSllk/Hexestra",
    "sync": {
-    "status": "behind",
+    "status": "identical",
     "ahead_by": 0,
-    "behind_by": 3
+    "behind_by": 0
    },
    "upstream_default_branch": "main",
    "upstream_archived": false
@@ -8750,14 +8750,14 @@
    "default_branch": "main",
    "license": "MIT",
    "created_at": "2026-10-15T12:56:48Z",
-   "pushed_at": "2026-12-04T03:32:58Z",
+   "pushed_at": "2027-01-01T04:39:08Z",
    "kind": "fork",
    "upstream": "Thysrael/Horizon",
    "source": "Thysrael/Horizon",
    "sync": {
-    "status": "behind",
+    "status": "identical",
     "ahead_by": 0,
-    "behind_by": 302
+    "behind_by": 0
    },
    "upstream_default_branch": "main",
    "upstream_archived": false
@@ -8780,14 +8780,14 @@
    "default_branch": "master",
    "license": "Apache-2.0",
    "created_at": "2025-09-29T08:41:29Z",
-   "pushed_at": "2026-12-04T03:32:51Z",
+   "pushed_at": "2027-01-01T04:39:09Z",
    "kind": "fork",
    "upstream": "gohugoio/hugo",
    "source": "gohugoio/hugo",
    "sync": {
-    "status": "behind",
+    "status": "identical",
     "ahead_by": 0,
-    "behind_by": 162
+    "behind_by": 0
    },
    "upstream_default_branch": "master",
    "upstream_archived": false
@@ -8810,14 +8810,14 @@
    "default_branch": "master",
    "license": "NOASSERTION",
    "created_at": "2026-10-13T15:07:23Z",
-   "pushed_at": "2026-12-04T03:35:52Z",
+   "pushed_at": "2027-01-01T04:39:10Z",
    "kind": "fork",
    "upstream": "chatfire-AI/huobao-drama",
    "source": "chatfire-AI/huobao-drama",
    "sync": {
-    "status": "behind",
+    "status": "identical",
     "ahead_by": 0,
-    "behind_by": 8
+    "behind_by": 0
    },
    "upstream_default_branch": "master",
    "upstream_archived": false
@@ -8840,14 +8840,14 @@
    "default_branch": "main",
    "license": "Apache-2.0",
    "created_at": "2026-06-25T05:03:29Z",
-   "pushed_at": "2026-12-04T03:27:51Z",
+   "pushed_at": "2027-01-01T04:39:11Z",
    "kind": "fork",
    "upstream": "heygen-com/hyperframes",
    "source": "heygen-com/hyperframes",
    "sync": {
-    "status": "behind",
+    "status": "identical",
     "ahead_by": 0,
-    "behind_by": 1606
+    "behind_by": 0
    },
    "upstream_default_branch": "main",
    "upstream_archived": false
@@ -8870,14 +8870,14 @@
    "default_branch": "main",
    "license": "NOASSERTION",
    "created_at": "2026-10-11T12:34:06Z",
-   "pushed_at": "2026-12-04T03:36:19Z",
+   "pushed_at": "2027-01-01T04:39:13Z",
    "kind": "fork",
    "upstream": "hypit-ai/hypit",
    "source": "hypit-ai/hypit",
    "sync": {
-    "status": "behind",
+    "status": "identical",
     "ahead_by": 0,
-    "behind_by": 2
+    "behind_by": 0
    },
    "upstream_default_branch": "main",
    "upstream_archived": false
@@ -8928,14 +8928,14 @@
    "default_branch": "main",
    "license": "Apache-2.0",
    "created_at": "2026-11-21T01:12:49Z",
-   "pushed_at": "2026-12-04T03:32:47Z",
+   "pushed_at": "2027-01-01T04:39:13Z",
    "kind": "fork",
    "upstream": "Bingeljell/image-to-3dlab",
    "source": "Bingeljell/image-to-3dlab",
    "sync": {
-    "status": "behind",
+    "status": "identical",
     "ahead_by": 0,
-    "behind_by": 135
+    "behind_by": 0
    },
    "upstream_default_branch": "main",
    "upstream_archived": false
@@ -8956,14 +8956,14 @@
    "default_branch": "main",
    "license": null,
    "created_at": "2026-11-24T13:35:58Z",
-   "pushed_at": "2026-12-04T03:38:41Z",
+   "pushed_at": "2027-01-01T04:39:14Z",
    "kind": "fork",
    "upstream": "nima2qisi2/image2.6-playground-public",
    "source": "nima2qisi2/image2.6-playground-public",
    "sync": {
-    "status": "behind",
+    "status": "identical",
     "ahead_by": 0,
-    "behind_by": 3
+    "behind_by": 0
    },
    "upstream_default_branch": "main",
    "upstream_archived": false
@@ -8986,14 +8986,14 @@
    "default_branch": "main",
    "license": "Apache-2.0",
    "created_at": "2026-05-11T07:25:59Z",
-   "pushed_at": "2026-12-04T03:35:06Z",
+   "pushed_at": "2027-01-01T04:39:15Z",
    "kind": "fork",
    "upstream": "InsForge/InsForge",
    "source": "InsForge/InsForge",
    "sync": {
-    "status": "behind",
+    "status": "identical",
     "ahead_by": 0,
-    "behind_by": 9
+    "behind_by": 0
    },
    "upstream_default_branch": "main",
    "upstream_archived": false
@@ -9016,14 +9016,14 @@
    "default_branch": "main",
    "license": "MIT",
    "created_at": "2026-06-22T08:09:41Z",
-   "pushed_at": "2026-12-04T03:31:46Z",
+   "pushed_at": "2027-01-01T04:39:16Z",
    "kind": "fork",
    "upstream": "microsoft/intelligent-terminal",
    "source": "microsoft/intelligent-terminal",
    "sync": {
-    "status": "behind",
+    "status": "identical",
     "ahead_by": 0,
-    "behind_by": 64
+    "behind_by": 0
    },
    "upstream_default_branch": "main",
    "upstream_archived": false
@@ -9046,14 +9046,14 @@
    "default_branch": "main",
    "license": null,
    "created_at": "2026-09-28T12:09:33Z",
-   "pushed_at": "2026-12-04T03:32:45Z",
+   "pushed_at": "2027-01-01T04:39:18Z",
    "kind": "fork",
    "upstream": "togg53192-cmd/jailbreaks",
    "source": "togg53192-cmd/jailbreaks",
    "sync": {
-    "status": "behind",
+    "status": "identical",
     "ahead_by": 0,
-    "behind_by": 19
+    "behind_by": 0
    },
    "upstream_default_branch": "main",
    "upstream_archived": false
@@ -9136,14 +9136,14 @@
    "default_branch": "master",
    "license": "Apache-2.0",
    "created_at": "2025-12-13T05:33:27Z",
-   "pushed_at": "2026-12-04T03:30:26Z",
+   "pushed_at": "2027-01-01T04:39:19Z",
    "kind": "fork",
    "upstream": "jitsi/jitsi-meet",
    "source": "jitsi/jitsi-meet",
    "sync": {
-    "status": "behind",
+    "status": "identical",
     "ahead_by": 0,
-    "behind_by": 388
+    "behind_by": 0
    },
    "upstream_default_branch": "master",
    "upstream_archived": false
@@ -9166,14 +9166,14 @@
    "default_branch": "master",
    "license": "MIT",
    "created_at": "2026-05-25T06:48:48Z",
-   "pushed_at": "2026-12-04T03:29:59Z",
+   "pushed_at": "2027-01-01T04:39:20Z",
    "kind": "fork",
    "upstream": "juice-shop/juice-shop",
    "source": "juice-shop/juice-shop",
    "sync": {
-    "status": "behind",
+    "status": "identical",
     "ahead_by": 0,
-    "behind_by": 4
+    "behind_by": 0
    },
    "upstream_default_branch": "master",
    "upstream_archived": false
@@ -9221,14 +9221,14 @@
    "default_branch": "master",
    "license": "MIT",
    "created_at": "2026-08-14T06:38:15Z",
-   "pushed_at": "2026-12-04T03:39:31Z",
+   "pushed_at": "2027-01-01T04:39:21Z",
    "kind": "fork",
    "upstream": "alchaincyf/karpathy-skill",
    "source": "alchaincyf/karpathy-skill",
    "sync": {
-    "status": "behind",
+    "status": "identical",
     "ahead_by": 0,
-    "behind_by": 2
+    "behind_by": 0
    },
    "upstream_default_branch": "master",
    "upstream_archived": false
@@ -9281,14 +9281,14 @@
    "default_branch": "main",
    "license": "Apache-2.0",
    "created_at": "2026-10-07T11:28:57Z",
-   "pushed_at": "2026-12-04T03:33:45Z",
+   "pushed_at": "2027-01-01T04:39:22Z",
    "kind": "fork",
    "upstream": "anthropics/knowledge-work-plugins",
    "source": "anthropics/knowledge-work-plugins",
    "sync": {
-    "status": "behind",
+    "status": "identical",
     "ahead_by": 0,
-    "behind_by": 13
+    "behind_by": 0
    },
    "upstream_default_branch": "main",
    "upstream_archived": false
@@ -9341,14 +9341,14 @@
    "default_branch": "main",
    "license": "BSD-2-Clause",
    "created_at": "2026-10-13T14:26:13Z",
-   "pushed_at": "2026-09-24T08:47:01Z",
+   "pushed_at": "2027-01-01T04:39:23Z",
    "kind": "fork",
    "upstream": "Whispergate/Labyrinth",
    "source": "Whispergate/Labyrinth",
    "sync": {
-    "status": "behind",
+    "status": "identical",
     "ahead_by": 0,
-    "behind_by": 4
+    "behind_by": 0
    },
    "upstream_default_branch": "main",
    "upstream_archived": false
@@ -9371,14 +9371,14 @@
    "default_branch": "main",
    "license": "MIT",
    "created_at": "2026-08-23T14:05:54Z",
-   "pushed_at": "2026-12-04T03:37:04Z",
+   "pushed_at": "2027-01-01T04:39:24Z",
    "kind": "fork",
    "upstream": "cclank/lanshu-create-ai-presenter-video",
    "source": "cclank/lanshu-create-ai-presenter-video",
    "sync": {
-    "status": "behind",
+    "status": "identical",
     "ahead_by": 0,
-    "behind_by": 3
+    "behind_by": 0
    },
    "upstream_default_branch": "main",
    "upstream_archived": false
@@ -9401,14 +9401,14 @@
    "default_branch": "main",
    "license": "MIT",
    "created_at": "2026-09-01T09:28:40Z",
-   "pushed_at": "2026-12-04T03:30:28Z",
+   "pushed_at": "2027-01-01T04:39:25Z",
    "kind": "fork",
    "upstream": "mvanhorn/last30days-skill",
    "source": "mvanhorn/last30days-skill",
    "sync": {
-    "status": "behind",
+    "status": "identical",
     "ahead_by": 0,
-    "behind_by": 243
+    "behind_by": 0
    },
    "upstream_default_branch": "main",
    "upstream_archived": false
@@ -9431,14 +9431,14 @@
    "default_branch": "main",
    "license": "NOASSERTION",
    "created_at": "2026-09-01T09:29:32Z",
-   "pushed_at": "2026-12-04T03:35:42Z",
+   "pushed_at": "2027-01-01T04:39:26Z",
    "kind": "fork",
    "upstream": "Jesseovo/last30days-skill-cn",
    "source": "Jesseovo/last30days-skill-cn",
    "sync": {
-    "status": "behind",
+    "status": "identical",
     "ahead_by": 0,
-    "behind_by": 3
+    "behind_by": 0
    },
    "upstream_default_branch": "main",
    "upstream_archived": false
@@ -9521,14 +9521,14 @@
    "default_branch": "master",
    "license": "Apache-2.0",
    "created_at": "2026-11-01T02:54:32Z",
-   "pushed_at": "2026-10-22T04:05:39Z",
+   "pushed_at": "2027-01-01T04:39:27Z",
    "kind": "fork",
    "upstream": "zhuang3719/leizai-agent",
    "source": "zhuang3719/leizai-agent",
    "sync": {
-    "status": "behind",
+    "status": "identical",
     "ahead_by": 0,
-    "behind_by": 1
+    "behind_by": 0
    },
    "upstream_default_branch": "master",
    "upstream_archived": false
@@ -9639,14 +9639,14 @@
    "default_branch": "master",
    "license": "GPL-3.0",
    "created_at": "2026-10-21T15:39:54Z",
-   "pushed_at": "2026-09-26T08:02:50Z",
+   "pushed_at": "2027-01-01T04:39:28Z",
    "kind": "fork",
    "upstream": "nicocha30/ligolo-ng",
    "source": "nicocha30/ligolo-ng",
    "sync": {
-    "status": "behind",
+    "status": "identical",
     "ahead_by": 0,
-    "behind_by": 2
+    "behind_by": 0
    },
    "upstream_default_branch": "master",
    "upstream_archived": false
@@ -9727,14 +9727,14 @@
    "default_branch": "master",
    "license": "Apache-2.0",
    "created_at": "2026-10-18T02:07:05Z",
-   "pushed_at": "2026-12-04T03:32:07Z",
+   "pushed_at": "2027-01-01T04:39:29Z",
    "kind": "fork",
    "upstream": "livekit/livekit",
    "source": "livekit/livekit",
    "sync": {
-    "status": "behind",
+    "status": "identical",
     "ahead_by": 0,
-    "behind_by": 67
+    "behind_by": 0
    },
    "upstream_default_branch": "master",
    "upstream_archived": false
@@ -9787,14 +9787,14 @@
    "default_branch": "master",
    "license": "MIT",
    "created_at": "2026-05-29T13:25:54Z",
-   "pushed_at": "2026-12-04T03:28:36Z",
+   "pushed_at": "2027-01-01T04:39:30Z",
    "kind": "fork",
    "upstream": "ggml-org/llama.cpp",
    "source": "ggml-org/llama.cpp",
    "sync": {
-    "status": "behind",
+    "status": "identical",
     "ahead_by": 0,
-    "behind_by": 907
+    "behind_by": 0
    },
    "upstream_default_branch": "master",
    "upstream_archived": false
@@ -9847,14 +9847,14 @@
    "default_branch": "main",
    "license": "MIT",
    "created_at": "2026-05-06T01:12:17Z",
-   "pushed_at": "2026-12-04T03:31:56Z",
+   "pushed_at": "2027-01-01T04:39:31Z",
    "kind": "fork",
    "upstream": "AlexsJones/llmfit",
    "source": "AlexsJones/llmfit",
    "sync": {
-    "status": "behind",
+    "status": "identical",
     "ahead_by": 0,
-    "behind_by": 157
+    "behind_by": 0
    },
    "upstream_default_branch": "main",
    "upstream_archived": false
@@ -9877,14 +9877,14 @@
    "default_branch": "main",
    "license": "MIT",
    "created_at": "2026-10-19T12:05:08Z",
-   "pushed_at": "2026-12-04T03:29:56Z",
+   "pushed_at": "2027-01-01T04:39:32Z",
    "kind": "fork",
    "upstream": "LearningCircuit/local-deep-research",
    "source": "LearningCircuit/local-deep-research",
    "sync": {
-    "status": "behind",
+    "status": "identical",
     "ahead_by": 0,
-    "behind_by": 1221
+    "behind_by": 0
    },
    "upstream_default_branch": "main",
    "upstream_archived": false
@@ -9907,14 +9907,14 @@
    "default_branch": "master",
    "license": "MIT",
    "created_at": "2025-12-19T13:52:04Z",
-   "pushed_at": "2026-12-04T03:28:02Z",
+   "pushed_at": "2027-01-01T04:39:33Z",
    "kind": "fork",
    "upstream": "mudler/LocalAI",
    "source": "mudler/LocalAI",
    "sync": {
-    "status": "behind",
+    "status": "identical",
     "ahead_by": 0,
-    "behind_by": 1858
+    "behind_by": 0
    },
    "upstream_default_branch": "master",
    "upstream_archived": false
@@ -9937,14 +9937,14 @@
    "default_branch": "master",
    "license": "AGPL-3.0",
    "created_at": "2026-10-08T11:52:17Z",
-   "pushed_at": "2026-12-04T03:29:01Z",
+   "pushed_at": "2027-01-01T04:39:34Z",
    "kind": "fork",
    "upstream": "PurpleDoubleD/locally-uncensored",
    "source": "PurpleDoubleD/locally-uncensored",
    "sync": {
-    "status": "behind",
+    "status": "identical",
     "ahead_by": 0,
-    "behind_by": 184
+    "behind_by": 0
    },
    "upstream_default_branch": "master",
    "upstream_archived": false
@@ -9997,14 +9997,14 @@
    "default_branch": "main",
    "license": "MIT",
    "created_at": "2026-10-13T19:11:40Z",
-   "pushed_at": "2026-09-30T12:56:35Z",
+   "pushed_at": "2027-01-01T04:39:35Z",
    "kind": "fork",
    "upstream": "Patrick130306/loomy2api",
    "source": "Patrick130306/loomy2api",
    "sync": {
-    "status": "behind",
+    "status": "identical",
     "ahead_by": 0,
-    "behind_by": 6
+    "behind_by": 0
    },
    "upstream_default_branch": "main",
    "upstream_archived": false
@@ -10057,14 +10057,14 @@
    "default_branch": "main",
    "license": "AGPL-3.0",
    "created_at": "2026-10-13T13:32:11Z",
-   "pushed_at": "2026-12-04T03:39:22Z",
+   "pushed_at": "2027-01-01T04:39:36Z",
    "kind": "fork",
    "upstream": "SanMuzZzZz/LuaN1aoAgent",
    "source": "SanMuzZzZz/LuaN1aoAgent",
    "sync": {
-    "status": "behind",
+    "status": "identical",
     "ahead_by": 0,
-    "behind_by": 2
+    "behind_by": 0
    },
    "upstream_default_branch": "main",
    "upstream_archived": false
@@ -10145,14 +10145,14 @@
    "default_branch": "main",
    "license": "Apache-2.0",
    "created_at": "2026-09-23T14:06:27Z",
-   "pushed_at": "2026-12-04T03:28:15Z",
+   "pushed_at": "2027-01-01T04:39:37Z",
    "kind": "fork",
    "upstream": "magnitudedev/magnitude",
    "source": "magnitudedev/magnitude",
    "sync": {
-    "status": "behind",
+    "status": "identical",
     "ahead_by": 0,
-    "behind_by": 1257
+    "behind_by": 0
    },
    "upstream_default_branch": "main",
    "upstream_archived": false
@@ -10175,14 +10175,14 @@
    "default_branch": "main",
    "license": "MIT",
    "created_at": "2026-10-12T11:56:41Z",
-   "pushed_at": "2026-12-04T03:27:27Z",
+   "pushed_at": "2027-01-01T04:39:38Z",
    "kind": "fork",
    "upstream": "yetone/magpie",
    "source": "yetone/magpie",
    "sync": {
-    "status": "behind",
+    "status": "identical",
     "ahead_by": 0,
-    "behind_by": 4703
+    "behind_by": 0
    },
    "upstream_default_branch": "main",
    "upstream_archived": false
@@ -10233,14 +10233,14 @@
    "default_branch": "main",
    "license": "MIT",
    "created_at": "2026-05-07T04:44:47Z",
-   "pushed_at": "2026-12-04T03:36:16Z",
+   "pushed_at": "2027-01-01T04:39:39Z",
    "kind": "fork",
    "upstream": "microsoft/markitdown",
    "source": "microsoft/markitdown",
    "sync": {
-    "status": "behind",
+    "status": "identical",
     "ahead_by": 0,
-    "behind_by": 1
+    "behind_by": 0
    },
    "upstream_default_branch": "main",
    "upstream_archived": false
@@ -10263,14 +10263,14 @@
    "default_branch": "main",
    "license": "GPL-3.0",
    "created_at": "2026-10-08T09:12:07Z",
-   "pushed_at": "2026-10-02T18:25:01Z",
+   "pushed_at": "2027-01-01T04:39:40Z",
    "kind": "fork",
    "upstream": "danielgallen/mcp-server",
    "source": "danielgallen/mcp-server",
    "sync": {
-    "status": "behind",
+    "status": "identical",
     "ahead_by": 0,
-    "behind_by": 12
+    "behind_by": 0
    },
    "upstream_default_branch": "main",
    "upstream_archived": false
@@ -10293,14 +10293,14 @@
    "default_branch": "main",
    "license": "MIT",
    "created_at": "2026-09-23T14:28:30Z",
-   "pushed_at": "2026-12-04T03:31:28Z",
+   "pushed_at": "2027-01-01T04:39:41Z",
    "kind": "fork",
    "upstream": "sbroenne/mcp-server-excel",
    "source": "sbroenne/mcp-server-excel",
    "sync": {
-    "status": "behind",
+    "status": "identical",
     "ahead_by": 0,
-    "behind_by": 11
+    "behind_by": 0
    },
    "upstream_default_branch": "main",
    "upstream_archived": false
@@ -10323,14 +10323,14 @@
    "default_branch": "main",
    "license": "NOASSERTION",
    "created_at": "2026-10-22T05:33:15Z",
-   "pushed_at": "2026-12-04T03:38:32Z",
+   "pushed_at": "2027-01-01T04:39:42Z",
    "kind": "fork",
    "upstream": "geekjourneyx/md2wechat-skill",
    "source": "geekjourneyx/md2wechat-skill",
    "sync": {
-    "status": "behind",
+    "status": "identical",
     "ahead_by": 0,
-    "behind_by": 7
+    "behind_by": 0
    },
    "upstream_default_branch": "main",
    "upstream_archived": false
@@ -10351,14 +10351,14 @@
    "default_branch": "develop",
    "license": "MIT",
    "created_at": "2026-11-03T10:41:25Z",
-   "pushed_at": "2026-12-04T03:32:11Z",
+   "pushed_at": "2027-01-01T04:39:43Z",
    "kind": "fork",
    "upstream": "MemPalace/mempalace",
    "source": "MemPalace/mempalace",
    "sync": {
-    "status": "behind",
+    "status": "identical",
     "ahead_by": 0,
-    "behind_by": 351
+    "behind_by": 0
    },
    "upstream_default_branch": "develop",
    "upstream_archived": false
@@ -10381,14 +10381,14 @@
    "default_branch": "master",
    "license": "NOASSERTION",
    "created_at": "2026-04-08T02:12:48Z",
-   "pushed_at": "2026-12-04T03:29:22Z",
+   "pushed_at": "2027-01-01T04:39:44Z",
    "kind": "fork",
    "upstream": "rapid7/metasploit-framework",
    "source": "rapid7/metasploit-framework",
    "sync": {
-    "status": "behind",
+    "status": "identical",
     "ahead_by": 0,
-    "behind_by": 524
+    "behind_by": 0
    },
    "upstream_default_branch": "master",
    "upstream_archived": false
@@ -10469,14 +10469,14 @@
    "default_branch": "main",
    "license": "Apache-2.0",
    "created_at": "2026-11-02T15:11:23Z",
-   "pushed_at": "2026-12-04T03:28:49Z",
+   "pushed_at": "2027-01-01T04:39:45Z",
    "kind": "fork",
    "upstream": "wangzan101/Mika",
    "source": "wangzan101/Mika",
    "sync": {
     "status": "behind",
     "ahead_by": 0,
-    "behind_by": 827
+    "behind_by": 4
    },
    "upstream_default_branch": "main",
    "upstream_archived": false
@@ -10529,14 +10529,14 @@
    "default_branch": "master",
    "license": "NOASSERTION",
    "created_at": "2026-05-22T05:04:05Z",
-   "pushed_at": "2026-12-04T03:30:50Z",
+   "pushed_at": "2027-01-01T04:39:46Z",
    "kind": "fork",
    "upstream": "opendatalab/MinerU",
    "source": "opendatalab/MinerU",
    "sync": {
-    "status": "behind",
+    "status": "identical",
     "ahead_by": 0,
-    "behind_by": 316
+    "behind_by": 0
    },
    "upstream_default_branch": "master",
    "upstream_archived": false
@@ -10559,14 +10559,14 @@
    "default_branch": "main",
    "license": "MIT",
    "created_at": "2026-09-22T13:51:24Z",
-   "pushed_at": "2026-12-04T03:36:21Z",
+   "pushed_at": "2027-01-01T04:39:47Z",
    "kind": "fork",
    "upstream": "volotat/mini-AGI",
    "source": "volotat/mini-AGI",
    "sync": {
-    "status": "behind",
+    "status": "identical",
     "ahead_by": 0,
-    "behind_by": 1
+    "behind_by": 0
    },
    "upstream_default_branch": "main",
    "upstream_archived": false
@@ -10589,14 +10589,14 @@
    "default_branch": "main",
    "license": "MIT",
    "created_at": "2026-05-28T07:43:11Z",
-   "pushed_at": "2026-09-03T08:33:06Z",
+   "pushed_at": "2027-01-01T04:39:48Z",
    "kind": "fork",
    "upstream": "SWE-agent/mini-swe-agent",
    "source": "SWE-agent/mini-swe-agent",
    "sync": {
-    "status": "behind",
+    "status": "identical",
     "ahead_by": 0,
-    "behind_by": 21
+    "behind_by": 0
    },
    "upstream_default_branch": "main",
    "upstream_archived": false
@@ -10647,14 +10647,14 @@
    "default_branch": "master",
    "license": "Apache-2.0",
    "created_at": "2026-09-23T14:13:07Z",
-   "pushed_at": "2026-12-04T03:35:25Z",
+   "pushed_at": "2027-01-01T04:39:49Z",
    "kind": "fork",
    "upstream": "jingyaogong/minimind",
    "source": "jingyaogong/minimind",
    "sync": {
-    "status": "behind",
+    "status": "identical",
     "ahead_by": 0,
-    "behind_by": 23
+    "behind_by": 0
    },
    "upstream_default_branch": "master",
    "upstream_archived": false
@@ -10675,14 +10675,14 @@
    "default_branch": "main",
    "license": "GPL-3.0",
    "created_at": "2026-11-17T14:50:55Z",
-   "pushed_at": "2026-12-04T03:30:59Z",
+   "pushed_at": "2027-01-01T04:39:50Z",
    "kind": "fork",
    "upstream": "anefzaoui/misterdownloadmanager",
    "source": "anefzaoui/misterdownloadmanager",
    "sync": {
-    "status": "behind",
+    "status": "identical",
     "ahead_by": 0,
-    "behind_by": 641
+    "behind_by": 0
    },
    "upstream_default_branch": "main",
    "upstream_archived": false
@@ -10765,14 +10765,14 @@
    "default_branch": "main",
    "license": "NOASSERTION",
    "created_at": "2026-10-10T15:18:17Z",
-   "pushed_at": "2026-12-04T03:32:54Z",
+   "pushed_at": "2027-01-01T04:39:51Z",
    "kind": "fork",
    "upstream": "agalwood/Motrix",
    "source": "agalwood/Motrix",
    "sync": {
-    "status": "behind",
+    "status": "identical",
     "ahead_by": 0,
-    "behind_by": 42
+    "behind_by": 0
    },
    "upstream_default_branch": "main",
    "upstream_archived": false
@@ -10849,14 +10849,14 @@
    "default_branch": "master",
    "license": "MIT",
    "created_at": "2026-11-22T13:46:14Z",
-   "pushed_at": "2026-12-04T03:38:45Z",
+   "pushed_at": "2027-01-01T04:39:51Z",
    "kind": "fork",
    "upstream": "masonmosen/muse-video-prompt-skill",
    "source": "masonmosen/muse-video-prompt-skill",
    "sync": {
-    "status": "behind",
+    "status": "identical",
     "ahead_by": 0,
-    "behind_by": 4
+    "behind_by": 0
    },
    "upstream_default_branch": "master",
    "upstream_archived": false
@@ -10877,14 +10877,14 @@
    "default_branch": "main",
    "license": "MIT",
    "created_at": "2026-11-22T13:45:44Z",
-   "pushed_at": "2026-09-30T14:53:15Z",
+   "pushed_at": "2027-01-01T04:39:52Z",
    "kind": "fork",
    "upstream": "LuoJiangYong/muse-video-skill",
    "source": "LuoJiangYong/muse-video-skill",
    "sync": {
-    "status": "behind",
+    "status": "identical",
     "ahead_by": 0,
-    "behind_by": 26
+    "behind_by": 0
    },
    "upstream_default_branch": "main",
    "upstream_archived": false
@@ -10907,14 +10907,14 @@
    "default_branch": "main",
    "license": "MIT",
    "created_at": "2026-10-09T14:42:35Z",
-   "pushed_at": "2026-12-04T03:34:43Z",
+   "pushed_at": "2027-01-01T04:39:54Z",
    "kind": "fork",
    "upstream": "www222fff/muse2api",
    "source": "www222fff/muse2api",
    "sync": {
-    "status": "behind",
+    "status": "identical",
     "ahead_by": 0,
-    "behind_by": 27
+    "behind_by": 0
    },
    "upstream_default_branch": "main",
    "upstream_archived": false
@@ -10937,14 +10937,14 @@
    "default_branch": "main",
    "license": "MIT",
    "created_at": "2026-10-12T10:19:27Z",
-   "pushed_at": "2026-12-04T03:35:15Z",
+   "pushed_at": "2027-01-01T04:39:55Z",
    "kind": "fork",
    "upstream": "czg86389-hub/muse2api",
    "source": "czg86389-hub/muse2api",
    "sync": {
-    "status": "behind",
+    "status": "identical",
     "ahead_by": 0,
-    "behind_by": 55
+    "behind_by": 0
    },
    "upstream_default_branch": "main",
    "upstream_archived": false
@@ -10993,14 +10993,14 @@
    "default_branch": "main",
    "license": "Apache-2.0",
    "created_at": "2026-12-23T07:39:38Z",
-   "pushed_at": "2026-12-22T15:26:15Z",
+   "pushed_at": "2027-01-01T04:39:56Z",
    "kind": "fork",
    "upstream": "NVlabs/nanolize",
    "source": "NVlabs/nanolize",
    "sync": {
-    "status": "behind",
+    "status": "identical",
     "ahead_by": 0,
-    "behind_by": 73
+    "behind_by": 0
    },
    "upstream_default_branch": "main",
    "upstream_archived": false
@@ -11023,14 +11023,14 @@
    "default_branch": "main",
    "license": "MIT",
    "created_at": "2026-09-28T12:40:42Z",
-   "pushed_at": "2026-12-04T03:33:24Z",
+   "pushed_at": "2027-01-01T04:39:57Z",
    "kind": "fork",
    "upstream": "chengyi-ai/native-subtitle-quote-image",
    "source": "chengyi-ai/native-subtitle-quote-image",
    "sync": {
-    "status": "behind",
+    "status": "identical",
     "ahead_by": 0,
-    "behind_by": 15
+    "behind_by": 0
    },
    "upstream_default_branch": "main",
    "upstream_archived": false
@@ -11053,14 +11053,14 @@
    "default_branch": "develop",
    "license": "LGPL-3.0",
    "created_at": "2026-10-21T15:06:07Z",
-   "pushed_at": "2026-12-04T03:29:29Z",
+   "pushed_at": "2027-01-01T04:39:58Z",
    "kind": "fork",
    "upstream": "nautechsystems/nautilus_trader",
    "source": "nautechsystems/nautilus_trader",
    "sync": {
-    "status": "behind",
+    "status": "identical",
     "ahead_by": 0,
-    "behind_by": 709
+    "behind_by": 0
    },
    "upstream_default_branch": "develop",
    "upstream_archived": false
@@ -11083,14 +11083,14 @@
    "default_branch": "main",
    "license": "Apache-2.0",
    "created_at": "2026-09-26T05:48:57Z",
-   "pushed_at": "2026-09-28T20:04:45Z",
+   "pushed_at": "2027-01-01T04:39:59Z",
    "kind": "fork",
    "upstream": "cactus-compute/cactus",
    "source": "cactus-compute/cactus",
    "sync": {
-    "status": "behind",
+    "status": "identical",
     "ahead_by": 0,
-    "behind_by": 106
+    "behind_by": 0
    },
    "upstream_default_branch": "main",
    "upstream_archived": false
@@ -11113,14 +11113,14 @@
    "default_branch": "main",
    "license": null,
    "created_at": "2026-09-14T00:31:01Z",
-   "pushed_at": "2026-12-04T03:37:40Z",
+   "pushed_at": "2027-01-01T04:40:00Z",
    "kind": "fork",
    "upstream": "sparkyniner/Netryx-Astra-V2-Geolocation-Tool",
    "source": "sparkyniner/Netryx-Astra-V2-Geolocation-Tool",
    "sync": {
-    "status": "behind",
+    "status": "identical",
     "ahead_by": 0,
-    "behind_by": 2
+    "behind_by": 0
    },
    "upstream_default_branch": "main",
    "upstream_archived": false
@@ -11143,14 +11143,14 @@
    "default_branch": "main",
    "license": "NOASSERTION",
    "created_at": "2026-09-14T00:44:00Z",
-   "pushed_at": "2026-12-04T03:29:13Z",
+   "pushed_at": "2027-01-01T04:40:01Z",
    "kind": "fork",
    "upstream": "eneskirca/nodeterm",
    "source": "eneskirca/nodeterm",
    "sync": {
-    "status": "behind",
+    "status": "identical",
     "ahead_by": 0,
-    "behind_by": 247
+    "behind_by": 0
    },
    "upstream_default_branch": "main",
    "upstream_archived": false
@@ -11171,14 +11171,14 @@
    "default_branch": "main",
    "license": "GPL-3.0",
    "created_at": "2026-11-10T14:15:33Z",
-   "pushed_at": "2026-12-04T03:33:03Z",
+   "pushed_at": "2027-01-01T04:40:02Z",
    "kind": "fork",
    "upstream": "nukeratframework/nukerat",
    "source": "nukeratframework/nukerat",
    "sync": {
-    "status": "behind",
+    "status": "identical",
     "ahead_by": 0,
-    "behind_by": 14
+    "behind_by": 0
    },
    "upstream_default_branch": "main",
    "upstream_archived": false
@@ -11201,14 +11201,14 @@
    "default_branch": "main",
    "license": "MIT",
    "created_at": "2026-08-14T06:38:43Z",
-   "pushed_at": "2026-12-04T03:36:32Z",
+   "pushed_at": "2027-01-01T04:40:03Z",
    "kind": "fork",
    "upstream": "alchaincyf/nuwa-skill",
    "source": "alchaincyf/nuwa-skill",
    "sync": {
-    "status": "behind",
+    "status": "identical",
     "ahead_by": 0,
-    "behind_by": 21
+    "behind_by": 0
    },
    "upstream_default_branch": "main",
    "upstream_archived": false
@@ -11229,14 +11229,14 @@
    "default_branch": "main",
    "license": "AGPL-3.0",
    "created_at": "2026-11-09T13:10:24Z",
-   "pushed_at": "2026-12-04T03:29:44Z",
+   "pushed_at": "2027-01-01T04:40:04Z",
    "kind": "fork",
    "upstream": "elder-plinius/OBLITERATUS",
    "source": "elder-plinius/OBLITERATUS",
    "sync": {
-    "status": "behind",
+    "status": "identical",
     "ahead_by": 0,
-    "behind_by": 32
+    "behind_by": 0
    },
    "upstream_default_branch": "main",
    "upstream_archived": false
@@ -11259,14 +11259,14 @@
    "default_branch": "main",
    "license": "Apache-2.0",
    "created_at": "2026-09-07T13:04:18Z",
-   "pushed_at": "2026-12-04T03:30:01Z",
+   "pushed_at": "2027-01-01T04:40:05Z",
    "kind": "fork",
    "upstream": "h4ckf0r0day/obscura",
    "source": "h4ckf0r0day/obscura",
    "sync": {
-    "status": "behind",
+    "status": "identical",
     "ahead_by": 0,
-    "behind_by": 407
+    "behind_by": 0
    },
    "upstream_default_branch": "main",
    "upstream_archived": false
@@ -11289,14 +11289,14 @@
    "default_branch": "main",
    "license": "MIT",
    "created_at": "2026-09-23T13:47:12Z",
-   "pushed_at": "2026-12-04T03:30:13Z",
+   "pushed_at": "2027-01-01T04:40:06Z",
    "kind": "fork",
    "upstream": "TencentCloud/Octop",
    "source": "TencentCloud/Octop",
    "sync": {
-    "status": "behind",
+    "status": "identical",
     "ahead_by": 0,
-    "behind_by": 235
+    "behind_by": 0
    },
    "upstream_default_branch": "main",
    "upstream_archived": false
@@ -11319,14 +11319,14 @@
    "default_branch": "main",
    "license": "Apache-2.0",
    "created_at": "2026-10-13T14:38:30Z",
-   "pushed_at": "2026-12-04T03:29:31Z",
+   "pushed_at": "2027-01-01T04:40:07Z",
    "kind": "fork",
    "upstream": "Osmantic/ODS",
    "source": "Osmantic/ODS",
    "sync": {
-    "status": "behind",
+    "status": "identical",
     "ahead_by": 0,
-    "behind_by": 2
+    "behind_by": 0
    },
    "upstream_default_branch": "main",
    "upstream_archived": false
@@ -11379,14 +11379,14 @@
    "default_branch": "main",
    "license": "MIT",
    "created_at": "2026-09-16T10:21:03Z",
-   "pushed_at": "2026-12-04T03:27:39Z",
+   "pushed_at": "2027-01-01T04:40:08Z",
    "kind": "fork",
    "upstream": "rlaope/oh-my-hermes",
    "source": "rlaope/oh-my-hermes",
    "sync": {
-    "status": "behind",
+    "status": "identical",
     "ahead_by": 0,
-    "behind_by": 3591
+    "behind_by": 0
    },
    "upstream_default_branch": "main",
    "upstream_archived": false
@@ -11407,14 +11407,14 @@
    "default_branch": "main",
    "license": "MIT",
    "created_at": "2026-11-10T06:25:12Z",
-   "pushed_at": "2026-12-04T03:27:19Z",
+   "pushed_at": "2027-01-01T04:40:09Z",
    "kind": "fork",
    "upstream": "can1357/oh-my-pi",
    "source": "can1357/oh-my-pi",
    "sync": {
-    "status": "behind",
+    "status": "identical",
     "ahead_by": 0,
-    "behind_by": 6681
+    "behind_by": 0
    },
    "upstream_default_branch": "main",
    "upstream_archived": false
@@ -11437,14 +11437,14 @@
    "default_branch": "quattro",
    "license": "MIT",
    "created_at": "2026-09-05T01:36:57Z",
-   "pushed_at": "2026-12-04T03:28:27Z",
+   "pushed_at": "2027-01-01T04:40:10Z",
    "kind": "fork",
    "upstream": "omacom/omarchy",
    "source": "omacom/omarchy",
    "sync": {
-    "status": "behind",
+    "status": "identical",
     "ahead_by": 0,
-    "behind_by": 1341
+    "behind_by": 0
    },
    "upstream_default_branch": "quattro",
    "upstream_archived": false
@@ -11467,14 +11467,14 @@
    "default_branch": "release/v3.8.53",
    "license": "MIT",
    "created_at": "2026-11-02T13:37:57Z",
-   "pushed_at": "2026-11-02T10:07:05Z",
+   "pushed_at": "2027-01-01T04:40:11Z",
    "kind": "fork",
    "upstream": "cheaper-inference/OmniRoute",
    "source": "cheaper-inference/OmniRoute",
    "sync": {
     "status": "behind",
     "ahead_by": 0,
-    "behind_by": 20260
+    "behind_by": 19974
    },
    "upstream_default_branch": "release/v3.8.57",
    "upstream_archived": false
@@ -11497,14 +11497,14 @@
    "default_branch": "master",
    "license": "Apache-2.0",
    "created_at": "2026-09-11T11:31:39Z",
-   "pushed_at": "2026-09-07T22:22:22Z",
+   "pushed_at": "2027-01-01T04:40:13Z",
    "kind": "fork",
    "upstream": "k2-fsa/OmniVoice",
    "source": "k2-fsa/OmniVoice",
    "sync": {
-    "status": "behind",
+    "status": "identical",
     "ahead_by": 0,
-    "behind_by": 3
+    "behind_by": 0
    },
    "upstream_default_branch": "master",
    "upstream_archived": false
@@ -11616,14 +11616,14 @@
    "default_branch": "main",
    "license": "NOASSERTION",
    "created_at": "2026-10-21T15:20:37Z",
-   "pushed_at": "2026-12-04T03:28:52Z",
+   "pushed_at": "2027-01-01T04:40:14Z",
    "kind": "fork",
    "upstream": "onyx-dot-app/onyx",
    "source": "onyx-dot-app/onyx",
    "sync": {
-    "status": "behind",
+    "status": "identical",
     "ahead_by": 0,
-    "behind_by": 933
+    "behind_by": 0
    },
    "upstream_default_branch": "main",
    "upstream_archived": false
@@ -11676,14 +11676,14 @@
    "default_branch": "main",
    "license": "MIT",
    "created_at": "2026-10-15T11:51:52Z",
-   "pushed_at": "2026-12-04T03:34:51Z",
+   "pushed_at": "2027-01-01T04:40:15Z",
    "kind": "fork",
    "upstream": "Caho1/open-claude-ui",
    "source": "Caho1/open-claude-ui",
    "sync": {
-    "status": "behind",
+    "status": "identical",
     "ahead_by": 0,
-    "behind_by": 29
+    "behind_by": 0
    },
    "upstream_default_branch": "main",
    "upstream_archived": false
@@ -11706,14 +11706,14 @@
    "default_branch": "main",
    "license": "Apache-2.0",
    "created_at": "2026-09-17T14:03:52Z",
-   "pushed_at": "2026-12-04T03:32:33Z",
+   "pushed_at": "2027-01-01T04:40:16Z",
    "kind": "fork",
    "upstream": "alibaba/open-code-review",
    "source": "alibaba/open-code-review",
    "sync": {
-    "status": "behind",
+    "status": "identical",
     "ahead_by": 0,
-    "behind_by": 104
+    "behind_by": 0
    },
    "upstream_default_branch": "main",
    "upstream_archived": false
@@ -11736,14 +11736,14 @@
    "default_branch": "main",
    "license": "Apache-2.0",
    "created_at": "2026-09-13T13:12:39Z",
-   "pushed_at": "2026-12-04T03:32:23Z",
+   "pushed_at": "2027-01-01T04:40:17Z",
    "kind": "fork",
    "upstream": "nexu-io/open-design",
    "source": "nexu-io/open-design",
    "sync": {
-    "status": "behind",
+    "status": "identical",
     "ahead_by": 0,
-    "behind_by": 19
+    "behind_by": 0
    },
    "upstream_default_branch": "main",
    "upstream_archived": false
@@ -11826,14 +11826,14 @@
    "default_branch": "main",
    "license": "MIT",
    "created_at": "2026-11-01T00:11:00Z",
-   "pushed_at": "2026-12-04T03:28:57Z",
+   "pushed_at": "2027-01-01T04:40:18Z",
    "kind": "fork",
    "upstream": "CopilotKit/OpenBot",
    "source": "CopilotKit/OpenBot",
    "sync": {
-    "status": "behind",
+    "status": "identical",
     "ahead_by": 0,
-    "behind_by": 2062
+    "behind_by": 0
    },
    "upstream_default_branch": "main",
    "upstream_archived": false
@@ -11856,14 +11856,14 @@
    "default_branch": "main",
    "license": "NOASSERTION",
    "created_at": "2026-09-02T04:19:51Z",
-   "pushed_at": "2026-09-29T09:43:43Z",
+   "pushed_at": "2027-01-01T04:40:19Z",
    "kind": "fork",
    "upstream": "Twigpine/openclaude",
    "source": "Twigpine/openclaude",
    "sync": {
-    "status": "behind",
+    "status": "identical",
     "ahead_by": 0,
-    "behind_by": 527
+    "behind_by": 0
    },
    "upstream_default_branch": "main",
    "upstream_archived": false
@@ -11886,14 +11886,14 @@
    "default_branch": "main",
    "license": "MIT",
    "created_at": "2026-02-06T00:48:01Z",
-   "pushed_at": "2026-12-04T03:27:12Z",
+   "pushed_at": "2027-01-01T04:40:20Z",
    "kind": "fork",
    "upstream": "openclaw/openclaw",
    "source": "openclaw/openclaw",
    "sync": {
-    "status": "behind",
+    "status": "identical",
     "ahead_by": 0,
-    "behind_by": 15458
+    "behind_by": 0
    },
    "upstream_default_branch": "main",
    "upstream_archived": false
@@ -11916,14 +11916,14 @@
    "default_branch": "dev",
    "license": "MIT",
    "created_at": "2026-09-20T13:03:23Z",
-   "pushed_at": "2026-12-04T03:27:25Z",
+   "pushed_at": "2027-01-01T04:40:21Z",
    "kind": "fork",
    "upstream": "anomalyco/opencode",
    "source": "anomalyco/opencode",
    "sync": {
-    "status": "behind",
+    "status": "identical",
     "ahead_by": 0,
-    "behind_by": 8978
+    "behind_by": 0
    },
    "upstream_default_branch": "dev",
    "upstream_archived": false
@@ -11946,14 +11946,14 @@
    "default_branch": "main",
    "license": "Apache-2.0",
    "created_at": "2026-10-22T12:50:01Z",
-   "pushed_at": "2026-12-04T03:31:50Z",
+   "pushed_at": "2027-01-01T04:40:22Z",
    "kind": "fork",
    "upstream": "opendataloader-project/opendataloader-pdf",
    "source": "opendataloader-project/opendataloader-pdf",
    "sync": {
-    "status": "behind",
+    "status": "identical",
     "ahead_by": 0,
-    "behind_by": 44
+    "behind_by": 0
    },
    "upstream_default_branch": "main",
    "upstream_archived": false
@@ -11976,14 +11976,14 @@
    "default_branch": "main",
    "license": "MIT",
    "created_at": "2026-09-10T09:22:05Z",
-   "pushed_at": "2026-12-04T03:29:17Z",
+   "pushed_at": "2027-01-01T04:40:23Z",
    "kind": "fork",
    "upstream": "OpenHands/OpenHands",
    "source": "OpenHands/OpenHands",
    "sync": {
-    "status": "behind",
+    "status": "identical",
     "ahead_by": 0,
-    "behind_by": 326
+    "behind_by": 0
    },
    "upstream_default_branch": "main",
    "upstream_archived": false
@@ -12006,14 +12006,14 @@
    "default_branch": "main",
    "license": "MIT",
    "created_at": "2026-09-19T04:59:55Z",
-   "pushed_at": "2026-12-04T03:27:54Z",
+   "pushed_at": "2027-01-01T04:40:24Z",
    "kind": "fork",
    "upstream": "autonomous-ai/openharness",
    "source": "autonomous-ai/openharness",
    "sync": {
-    "status": "behind",
+    "status": "identical",
     "ahead_by": 0,
-    "behind_by": 933
+    "behind_by": 0
    },
    "upstream_default_branch": "main",
    "upstream_archived": false
@@ -12036,14 +12036,14 @@
    "default_branch": "main",
    "license": "GPL-3.0",
    "created_at": "2026-05-13T23:44:03Z",
-   "pushed_at": "2026-12-04T03:27:09Z",
+   "pushed_at": "2027-01-01T04:40:25Z",
    "kind": "fork",
    "upstream": "tinyhumansai/openhuman",
    "source": "tinyhumansai/openhuman",
    "sync": {
-    "status": "behind",
+    "status": "identical",
     "ahead_by": 0,
-    "behind_by": 71
+    "behind_by": 0
    },
    "upstream_default_branch": "main",
    "upstream_archived": false
@@ -12066,14 +12066,14 @@
    "default_branch": "main",
    "license": "MIT",
    "created_at": "2026-09-23T14:05:51Z",
-   "pushed_at": "2026-12-04T03:31:02Z",
+   "pushed_at": "2027-01-01T04:40:26Z",
    "kind": "fork",
    "upstream": "THU-MAIC/OpenMAIC",
    "source": "THU-MAIC/OpenMAIC",
    "sync": {
-    "status": "behind",
+    "status": "identical",
     "ahead_by": 0,
-    "behind_by": 424
+    "behind_by": 0
    },
    "upstream_default_branch": "main",
    "upstream_archived": false
@@ -12096,14 +12096,14 @@
    "default_branch": "main",
    "license": "Apache-2.0",
    "created_at": "2026-10-28T13:04:50Z",
-   "pushed_at": "2026-12-04T03:27:21Z",
+   "pushed_at": "2027-01-01T04:40:27Z",
    "kind": "fork",
    "upstream": "milind-soni/OpenMausBot",
    "source": "milind-soni/OpenMausBot",
    "sync": {
-    "status": "behind",
+    "status": "identical",
     "ahead_by": 0,
-    "behind_by": 3796
+    "behind_by": 0
    },
    "upstream_default_branch": "main",
    "upstream_archived": false
@@ -12126,14 +12126,14 @@
    "default_branch": "main",
    "license": "GPL-3.0",
    "created_at": "2026-07-26T07:49:36Z",
-   "pushed_at": "2026-12-04T03:36:34Z",
+   "pushed_at": "2027-01-01T04:40:28Z",
    "kind": "fork",
    "upstream": "OpenMinis/OpenMinis",
    "source": "OpenMinis/OpenMinis",
    "sync": {
-    "status": "behind",
+    "status": "identical",
     "ahead_by": 0,
-    "behind_by": 22
+    "behind_by": 0
    },
    "upstream_default_branch": "main",
    "upstream_archived": false
@@ -12156,14 +12156,14 @@
    "default_branch": "main",
    "license": "AGPL-3.0",
    "created_at": "2026-06-23T03:54:10Z",
-   "pushed_at": "2026-09-06T08:13:05Z",
+   "pushed_at": "2027-01-01T04:40:29Z",
    "kind": "fork",
    "upstream": "OpenMontageInc/OpenMontage",
    "source": "OpenMontageInc/OpenMontage",
    "sync": {
-    "status": "behind",
+    "status": "identical",
     "ahead_by": 0,
-    "behind_by": 306
+    "behind_by": 0
    },
    "upstream_default_branch": "main",
    "upstream_archived": false
@@ -12184,14 +12184,14 @@
    "default_branch": "main",
    "license": "Apache-2.0",
    "created_at": "2026-11-20T23:20:33Z",
-   "pushed_at": "2026-12-04T03:31:37Z",
+   "pushed_at": "2027-01-01T04:40:30Z",
    "kind": "fork",
    "upstream": "nexu-io/openmotion",
    "source": "nexu-io/openmotion",
    "sync": {
-    "status": "behind",
+    "status": "identical",
     "ahead_by": 0,
-    "behind_by": 53
+    "behind_by": 0
    },
    "upstream_default_branch": "main",
    "upstream_archived": false
@@ -12274,14 +12274,14 @@
    "default_branch": "main",
    "license": "MIT",
    "created_at": "2026-08-12T12:06:52Z",
-   "pushed_at": "2026-12-04T03:27:15Z",
+   "pushed_at": "2027-01-01T04:40:31Z",
    "kind": "fork",
    "upstream": "stablyai/orca",
    "source": "stablyai/orca",
    "sync": {
     "status": "behind",
     "ahead_by": 0,
-    "behind_by": 19567
+    "behind_by": 4
    },
    "upstream_default_branch": "main",
    "upstream_archived": false
@@ -12304,14 +12304,14 @@
    "default_branch": "main",
    "license": "Apache-2.0",
    "created_at": "2026-05-31T01:29:01Z",
-   "pushed_at": "2026-12-04T03:39:14Z",
+   "pushed_at": "2027-01-01T04:40:32Z",
    "kind": "fork",
    "upstream": "jjrCN/PanoWorld",
    "source": "jjrCN/PanoWorld",
    "sync": {
-    "status": "behind",
+    "status": "identical",
     "ahead_by": 0,
-    "behind_by": 12
+    "behind_by": 0
    },
    "upstream_default_branch": "main",
    "upstream_archived": false
@@ -12334,14 +12334,14 @@
    "default_branch": "master",
    "license": "AGPL-3.0",
    "created_at": "2026-10-23T12:55:20Z",
-   "pushed_at": "2026-12-04T03:28:00Z",
+   "pushed_at": "2027-01-01T04:40:33Z",
    "kind": "fork",
    "upstream": "peach-mitao/peach",
    "source": "peach-mitao/peach",
    "sync": {
-    "status": "behind",
+    "status": "identical",
     "ahead_by": 0,
-    "behind_by": 162
+    "behind_by": 0
    },
    "upstream_default_branch": "master",
    "upstream_archived": false
@@ -12364,14 +12364,14 @@
    "default_branch": "main",
    "license": "MIT",
    "created_at": "2026-05-14T09:43:27Z",
-   "pushed_at": "2026-12-04T03:31:32Z",
+   "pushed_at": "2027-01-01T04:40:34Z",
    "kind": "fork",
    "upstream": "openclaw/Peekaboo",
    "source": "openclaw/Peekaboo",
    "sync": {
-    "status": "behind",
+    "status": "identical",
     "ahead_by": 0,
-    "behind_by": 137
+    "behind_by": 0
    },
    "upstream_default_branch": "main",
    "upstream_archived": false
@@ -12424,14 +12424,14 @@
    "default_branch": "main",
    "license": "MIT",
    "created_at": "2026-05-18T13:11:00Z",
-   "pushed_at": "2026-12-04T03:37:49Z",
+   "pushed_at": "2027-01-01T04:40:35Z",
    "kind": "fork",
    "upstream": "vxcontrol/pentagi",
    "source": "vxcontrol/pentagi",
    "sync": {
-    "status": "behind",
+    "status": "identical",
     "ahead_by": 0,
-    "behind_by": 43
+    "behind_by": 0
    },
    "upstream_default_branch": "main",
    "upstream_archived": false
@@ -12484,14 +12484,14 @@
    "default_branch": "main",
    "license": "AGPL-3.0",
    "created_at": "2026-10-11T12:43:21Z",
-   "pushed_at": "2026-12-04T03:31:05Z",
+   "pushed_at": "2027-01-01T04:40:36Z",
    "kind": "fork",
    "upstream": "Armur-Ai/Pentest-Swarm-AI",
    "source": "Armur-Ai/Pentest-Swarm-AI",
    "sync": {
-    "status": "behind",
+    "status": "identical",
     "ahead_by": 0,
-    "behind_by": 482
+    "behind_by": 0
    },
    "upstream_default_branch": "main",
    "upstream_archived": false
@@ -12514,14 +12514,14 @@
    "default_branch": "main",
    "license": "MIT",
    "created_at": "2026-10-05T11:24:27Z",
-   "pushed_at": "2026-12-04T03:36:50Z",
+   "pushed_at": "2027-01-01T04:40:37Z",
    "kind": "fork",
    "upstream": "s0ld13rr/pentestcode",
    "source": "s0ld13rr/pentestcode",
    "sync": {
-    "status": "behind",
+    "status": "identical",
     "ahead_by": 0,
-    "behind_by": 4
+    "behind_by": 0
    },
    "upstream_default_branch": "main",
    "upstream_archived": false
@@ -12544,14 +12544,14 @@
    "default_branch": "main",
    "license": "MIT",
    "created_at": "2026-09-10T15:23:53Z",
-   "pushed_at": "2026-07-14T12:58:31Z",
+   "pushed_at": "2027-01-01T04:40:38Z",
    "kind": "fork",
    "upstream": "GreyDGL/PentestGPT",
    "source": "GreyDGL/PentestGPT",
    "sync": {
-    "status": "behind",
+    "status": "identical",
     "ahead_by": 0,
-    "behind_by": 1
+    "behind_by": 0
    },
    "upstream_default_branch": "main",
    "upstream_archived": false
@@ -12634,14 +12634,14 @@
    "default_branch": "main",
    "license": "MIT",
    "created_at": "2026-10-14T05:15:17Z",
-   "pushed_at": "2026-10-14T01:18:17Z",
+   "pushed_at": "2027-01-01T04:40:39Z",
    "kind": "fork",
    "upstream": "phone-harness/phone-harness",
    "source": "phone-harness/phone-harness",
    "sync": {
-    "status": "behind",
+    "status": "identical",
     "ahead_by": 0,
-    "behind_by": 144
+    "behind_by": 0
    },
    "upstream_default_branch": "main",
    "upstream_archived": false
@@ -12664,14 +12664,14 @@
    "default_branch": "main",
    "license": "MIT",
    "created_at": "2026-10-15T13:37:03Z",
-   "pushed_at": "2026-12-04T03:29:42Z",
+   "pushed_at": "2027-01-01T04:40:40Z",
    "kind": "fork",
    "upstream": "abcwyc/pi-agent-desktop",
    "source": "abcwyc/pi-agent-desktop",
    "sync": {
-    "status": "behind",
+    "status": "identical",
     "ahead_by": 0,
-    "behind_by": 242
+    "behind_by": 0
    },
    "upstream_default_branch": "main",
    "upstream_archived": false
@@ -12694,14 +12694,14 @@
    "default_branch": "main",
    "license": "LGPL-3.0",
    "created_at": "2026-10-30T14:29:47Z",
-   "pushed_at": "2026-12-04T03:28:59Z",
+   "pushed_at": "2027-01-01T04:40:41Z",
    "kind": "fork",
    "upstream": "vastsa/PI-Desktop",
    "source": "vastsa/PI-Desktop",
    "sync": {
-    "status": "behind",
+    "status": "identical",
     "ahead_by": 0,
-    "behind_by": 1490
+    "behind_by": 0
    },
    "upstream_default_branch": "main",
    "upstream_archived": false
@@ -12754,14 +12754,14 @@
    "default_branch": "main",
    "license": "AGPL-3.0",
    "created_at": "2026-06-25T05:12:41Z",
-   "pushed_at": "2026-12-04T03:29:54Z",
+   "pushed_at": "2027-01-01T04:40:42Z",
    "kind": "fork",
    "upstream": "OpenBMB/PilotDeck",
    "source": "OpenBMB/PilotDeck",
    "sync": {
-    "status": "behind",
+    "status": "identical",
     "ahead_by": 0,
-    "behind_by": 283
+    "behind_by": 0
    },
    "upstream_default_branch": "main",
    "upstream_archived": false
@@ -12902,14 +12902,14 @@
    "default_branch": "master",
    "license": "MIT",
    "created_at": "2026-09-17T12:31:12Z",
-   "pushed_at": "2026-12-04T03:32:40Z",
+   "pushed_at": "2027-01-01T04:40:43Z",
    "kind": "fork",
    "upstream": "OthmanAdi/planning-with-files",
    "source": "OthmanAdi/planning-with-files",
    "sync": {
-    "status": "behind",
+    "status": "identical",
     "ahead_by": 0,
-    "behind_by": 203
+    "behind_by": 0
    },
    "upstream_default_branch": "master",
    "upstream_archived": false
@@ -12930,14 +12930,14 @@
    "default_branch": "main",
    "license": "NOASSERTION",
    "created_at": "2026-09-21T12:50:04Z",
-   "pushed_at": "2026-12-04T03:39:38Z",
+   "pushed_at": "2027-01-01T04:40:44Z",
    "kind": "fork",
    "upstream": "NawfalMotii79/PLFM_RADAR",
    "source": "NawfalMotii79/PLFM_RADAR",
    "sync": {
-    "status": "behind",
+    "status": "identical",
     "ahead_by": 0,
-    "behind_by": 1
+    "behind_by": 0
    },
    "upstream_default_branch": "main",
    "upstream_archived": false
@@ -12989,14 +12989,14 @@
    "default_branch": "main",
    "license": "MIT",
    "created_at": "2026-09-05T11:34:10Z",
-   "pushed_at": "2026-12-04T03:32:49Z",
+   "pushed_at": "2027-01-01T04:40:45Z",
    "kind": "fork",
    "upstream": "DietrichGebert/ponytail",
    "source": "DietrichGebert/ponytail",
    "sync": {
-    "status": "behind",
+    "status": "identical",
     "ahead_by": 0,
-    "behind_by": 24
+    "behind_by": 0
    },
    "upstream_default_branch": "main",
    "upstream_archived": false
@@ -13019,14 +13019,14 @@
    "default_branch": "main",
    "license": "MIT",
    "created_at": "2026-10-10T08:04:31Z",
-   "pushed_at": "2026-12-04T03:32:09Z",
+   "pushed_at": "2027-01-01T04:40:46Z",
    "kind": "fork",
    "upstream": "hugohe3/ppt-master",
    "source": "hugohe3/ppt-master",
    "sync": {
-    "status": "behind",
+    "status": "identical",
     "ahead_by": 0,
-    "behind_by": 386
+    "behind_by": 0
    },
    "upstream_default_branch": "main",
    "upstream_archived": false
@@ -13049,14 +13049,14 @@
    "default_branch": "main",
    "license": "Apache-2.0",
    "created_at": "2026-09-15T14:27:41Z",
-   "pushed_at": "2026-09-07T10:50:41Z",
+   "pushed_at": "2027-01-01T04:40:48Z",
    "kind": "fork",
    "upstream": "annayal-consumerxai/prod-FARM-IOS-Core",
    "source": "annayal-consumerxai/prod-FARM-IOS-Core",
    "sync": {
-    "status": "behind",
+    "status": "identical",
     "ahead_by": 0,
-    "behind_by": 6
+    "behind_by": 0
    },
    "upstream_default_branch": "main",
    "upstream_archived": false
@@ -13079,14 +13079,14 @@
    "default_branch": "develop",
    "license": "NOASSERTION",
    "created_at": "2026-09-12T11:54:20Z",
-   "pushed_at": "2026-12-04T03:31:39Z",
+   "pushed_at": "2027-01-01T04:40:48Z",
    "kind": "fork",
    "upstream": "linshenkx/prompt-optimizer",
    "source": "linshenkx/prompt-optimizer",
    "sync": {
-    "status": "behind",
+    "status": "identical",
     "ahead_by": 0,
-    "behind_by": 108
+    "behind_by": 0
    },
    "upstream_default_branch": "develop",
    "upstream_archived": false
@@ -13107,14 +13107,14 @@
    "default_branch": "main",
    "license": "MIT",
    "created_at": "2026-11-14T12:35:01Z",
-   "pushed_at": "2026-12-04T03:33:19Z",
+   "pushed_at": "2027-01-01T04:40:49Z",
    "kind": "fork",
    "upstream": "promptfoo/promptfoo",
    "source": "promptfoo/promptfoo",
    "sync": {
-    "status": "behind",
+    "status": "identical",
     "ahead_by": 0,
-    "behind_by": 692
+    "behind_by": 0
    },
    "upstream_default_branch": "main",
    "upstream_archived": false
@@ -13137,14 +13137,14 @@
    "default_branch": "main",
    "license": "NOASSERTION",
    "created_at": "2026-03-29T14:10:48Z",
-   "pushed_at": "2026-12-04T03:28:05Z",
+   "pushed_at": "2027-01-01T04:40:50Z",
    "kind": "fork",
    "upstream": "f/prompts.chat",
    "source": "f/prompts.chat",
    "sync": {
-    "status": "behind",
+    "status": "identical",
     "ahead_by": 0,
-    "behind_by": 8
+    "behind_by": 0
    },
    "upstream_default_branch": "main",
    "upstream_archived": false
@@ -13167,14 +13167,14 @@
    "default_branch": "master",
    "license": "MIT",
    "created_at": "2026-05-26T08:01:48Z",
-   "pushed_at": "2026-12-04T03:28:40Z",
+   "pushed_at": "2027-01-01T04:40:52Z",
    "kind": "fork",
    "upstream": "public-apis/public-apis",
    "source": "public-apis/public-apis",
    "sync": {
-    "status": "behind",
+    "status": "identical",
     "ahead_by": 0,
-    "behind_by": 632
+    "behind_by": 0
    },
    "upstream_default_branch": "master",
    "upstream_archived": false
@@ -13225,14 +13225,14 @@
    "default_branch": "main",
    "license": "NOASSERTION",
    "created_at": "2026-11-22T14:07:51Z",
-   "pushed_at": "2026-12-04T03:30:57Z",
+   "pushed_at": "2027-01-01T04:40:52Z",
    "kind": "fork",
    "upstream": "shinyobjectz/raea",
    "source": "shinyobjectz/raea",
    "sync": {
-    "status": "behind",
+    "status": "identical",
     "ahead_by": 0,
-    "behind_by": 917
+    "behind_by": 0
    },
    "upstream_default_branch": "main",
    "upstream_archived": false
@@ -13255,14 +13255,14 @@
    "default_branch": "main",
    "license": "MIT",
    "created_at": "2026-10-08T08:48:08Z",
-   "pushed_at": "2026-12-04T03:27:17Z",
+   "pushed_at": "2027-01-01T04:40:53Z",
    "kind": "fork",
    "upstream": "morluto/rea",
    "source": "morluto/rea",
    "sync": {
-    "status": "behind",
+    "status": "identical",
     "ahead_by": 0,
-    "behind_by": 9103
+    "behind_by": 0
    },
    "upstream_default_branch": "main",
    "upstream_archived": false
@@ -13312,14 +13312,14 @@
    "default_branch": "master",
    "license": "MIT",
    "created_at": "2026-10-15T05:20:30Z",
-   "pushed_at": "2026-12-04T03:28:18Z",
+   "pushed_at": "2027-01-01T04:40:54Z",
    "kind": "fork",
    "upstream": "samugit83/redamon",
    "source": "samugit83/redamon",
    "sync": {
-    "status": "behind",
+    "status": "identical",
     "ahead_by": 0,
-    "behind_by": 118
+    "behind_by": 0
    },
    "upstream_default_branch": "master",
    "upstream_archived": false
@@ -13342,14 +13342,14 @@
    "default_branch": "main",
    "license": "MIT",
    "created_at": "2026-09-08T16:36:15Z",
-   "pushed_at": "2026-12-04T03:35:30Z",
+   "pushed_at": "2027-01-01T04:40:55Z",
    "kind": "fork",
    "upstream": "martian56/redcell",
    "source": "martian56/redcell",
    "sync": {
-    "status": "behind",
+    "status": "identical",
     "ahead_by": 0,
-    "behind_by": 604
+    "behind_by": 0
    },
    "upstream_default_branch": "main",
    "upstream_archived": false
@@ -13360,7 +13360,7 @@
    "owner": "jw5812018",
    "html_url": "https://github.com/jw5812018/RedTeam-Tools",
    "description": "红队与渗透测试工具和技术合集。",
-   "language": null,
+   "language": "Python",
    "topics": [
     "penetration-testing"
    ],
@@ -13372,14 +13372,14 @@
    "default_branch": "main",
    "license": null,
    "created_at": "2026-06-05T03:00:39Z",
-   "pushed_at": "2026-04-18T09:27:42Z",
+   "pushed_at": "2027-01-01T04:40:56Z",
    "kind": "fork",
    "upstream": "A-poc/RedTeam-Tools",
    "source": "A-poc/RedTeam-Tools",
    "sync": {
-    "status": "behind",
+    "status": "identical",
     "ahead_by": 0,
-    "behind_by": 4
+    "behind_by": 0
    },
    "upstream_default_branch": "main",
    "upstream_archived": false
@@ -13430,7 +13430,7 @@
    "default_branch": "main",
    "license": null,
    "created_at": "2027-01-01T03:58:08Z",
-   "pushed_at": "2027-01-01T04:06:19Z",
+   "pushed_at": "2027-01-01T04:25:36Z",
    "kind": "own",
    "upstream": null,
    "source": null,
@@ -13503,14 +13503,14 @@
    "default_branch": "main",
    "license": "MIT",
    "created_at": "2026-11-09T13:03:08Z",
-   "pushed_at": "2026-12-04T03:37:24Z",
+   "pushed_at": "2027-01-01T04:40:57Z",
    "kind": "fork",
    "upstream": "yetone/rewind-for-x",
    "source": "yetone/rewind-for-x",
    "sync": {
-    "status": "behind",
+    "status": "identical",
     "ahead_by": 0,
-    "behind_by": 2
+    "behind_by": 0
    },
    "upstream_default_branch": "main",
    "upstream_archived": false
@@ -13600,7 +13600,7 @@
    "sync": {
     "status": "diverged",
     "ahead_by": 6,
-    "behind_by": 3571
+    "behind_by": 3574
    },
    "upstream_default_branch": "main",
    "upstream_archived": false
@@ -13623,14 +13623,14 @@
    "default_branch": "main",
    "license": "MIT",
    "created_at": "2026-05-24T23:32:17Z",
-   "pushed_at": "2026-12-04T03:31:19Z",
+   "pushed_at": "2027-01-01T04:40:58Z",
    "kind": "fork",
    "upstream": "ruvnet/RuView",
    "source": "ruvnet/RuView",
    "sync": {
-    "status": "behind",
+    "status": "identical",
     "ahead_by": 0,
-    "behind_by": 1
+    "behind_by": 0
    },
    "upstream_default_branch": "main",
    "upstream_archived": false
@@ -13681,14 +13681,14 @@
    "default_branch": "main",
    "license": "MIT",
    "created_at": "2026-11-10T14:18:38Z",
-   "pushed_at": "2026-12-04T03:30:15Z",
+   "pushed_at": "2027-01-01T04:40:59Z",
    "kind": "fork",
    "upstream": "Zleap-AI/SAG-Wiki",
    "source": "Zleap-AI/SAG-Wiki",
    "sync": {
-    "status": "behind",
+    "status": "identical",
     "ahead_by": 0,
-    "behind_by": 227
+    "behind_by": 0
    },
    "upstream_default_branch": "main",
    "upstream_archived": false
@@ -13857,14 +13857,14 @@
    "default_branch": "main",
    "license": "AGPL-3.0",
    "created_at": "2026-05-25T05:28:19Z",
-   "pushed_at": "2026-12-04T03:35:35Z",
+   "pushed_at": "2027-01-01T04:41:00Z",
    "kind": "fork",
    "upstream": "KeygraphHQ/shannon",
    "source": "KeygraphHQ/shannon",
    "sync": {
-    "status": "behind",
+    "status": "identical",
     "ahead_by": 0,
-    "behind_by": 4
+    "behind_by": 0
    },
    "upstream_default_branch": "main",
    "upstream_archived": false
@@ -13887,14 +13887,14 @@
    "default_branch": "master",
    "license": "MIT",
    "created_at": "2026-08-23T14:19:47Z",
-   "pushed_at": "2026-12-04T03:37:51Z",
+   "pushed_at": "2027-01-01T04:41:01Z",
    "kind": "fork",
    "upstream": "sherlock-project/sherlock",
    "source": "sherlock-project/sherlock",
    "sync": {
-    "status": "behind",
+    "status": "identical",
     "ahead_by": 0,
-    "behind_by": 412
+    "behind_by": 0
    },
    "upstream_default_branch": "master",
    "upstream_archived": false
@@ -13915,14 +13915,14 @@
    "default_branch": "main",
    "license": "Apache-2.0",
    "created_at": "2026-11-22T23:14:13Z",
-   "pushed_at": "2026-12-04T03:34:26Z",
+   "pushed_at": "2027-01-01T04:41:02Z",
    "kind": "fork",
    "upstream": "whystrohm/shotkit",
    "source": "whystrohm/shotkit",
    "sync": {
-    "status": "behind",
+    "status": "identical",
     "ahead_by": 0,
-    "behind_by": 6
+    "behind_by": 0
    },
    "upstream_default_branch": "main",
    "upstream_archived": false
@@ -13973,14 +13973,14 @@
    "default_branch": "main",
    "license": "MIT",
    "created_at": "2026-06-08T00:49:28Z",
-   "pushed_at": "2026-12-04T03:34:55Z",
+   "pushed_at": "2027-01-01T04:41:03Z",
    "kind": "fork",
    "upstream": "SiriusScan/Sirius",
    "source": "SiriusScan/Sirius",
    "sync": {
-    "status": "behind",
+    "status": "identical",
     "ahead_by": 0,
-    "behind_by": 93
+    "behind_by": 0
    },
    "upstream_default_branch": "main",
    "upstream_archived": false
@@ -14033,14 +14033,14 @@
    "default_branch": "main",
    "license": "NOASSERTION",
    "created_at": "2026-09-13T13:08:33Z",
-   "pushed_at": "2026-12-04T03:32:14Z",
+   "pushed_at": "2027-01-01T04:41:04Z",
    "kind": "fork",
    "upstream": "anbeime/skill",
    "source": "anbeime/skill",
    "sync": {
-    "status": "behind",
+    "status": "identical",
     "ahead_by": 0,
-    "behind_by": 69
+    "behind_by": 0
    },
    "upstream_default_branch": "main",
    "upstream_archived": false
@@ -14063,14 +14063,14 @@
    "default_branch": "main",
    "license": "MIT",
    "created_at": "2026-05-11T07:32:58Z",
-   "pushed_at": "2026-12-04T03:33:59Z",
+   "pushed_at": "2027-01-01T04:41:05Z",
    "kind": "fork",
    "upstream": "mattpocock/skills",
    "source": "mattpocock/skills",
    "sync": {
-    "status": "behind",
+    "status": "identical",
     "ahead_by": 0,
-    "behind_by": 49
+    "behind_by": 0
    },
    "upstream_default_branch": "main",
    "upstream_archived": false
@@ -14091,14 +14091,14 @@
    "default_branch": "main",
    "license": "MIT",
    "created_at": "2026-12-21T01:28:48Z",
-   "pushed_at": "2026-12-20T01:47:58Z",
+   "pushed_at": "2027-01-01T04:41:06Z",
    "kind": "fork",
    "upstream": "xingkongliang/skills-manager",
    "source": "xingkongliang/skills-manager",
    "sync": {
-    "status": "behind",
+    "status": "identical",
     "ahead_by": 0,
-    "behind_by": 48
+    "behind_by": 0
    },
    "upstream_default_branch": "main",
    "upstream_archived": false
@@ -14151,14 +14151,14 @@
    "default_branch": "main",
    "license": "Apache-2.0",
    "created_at": "2023-09-10T05:15:37Z",
-   "pushed_at": "2026-12-04T03:32:31Z",
+   "pushed_at": "2027-01-01T04:41:07Z",
    "kind": "fork",
    "upstream": "GyulyVGC/sniffnet",
    "source": "GyulyVGC/sniffnet",
    "sync": {
-    "status": "behind",
+    "status": "identical",
     "ahead_by": 0,
-    "behind_by": 25
+    "behind_by": 0
    },
    "upstream_default_branch": "main",
    "upstream_archived": false
@@ -14181,14 +14181,14 @@
    "default_branch": "main",
    "license": "MIT",
    "created_at": "2025-09-22T14:29:22Z",
-   "pushed_at": "2026-12-04T03:30:23Z",
+   "pushed_at": "2027-01-01T04:41:08Z",
    "kind": "fork",
    "upstream": "github/spec-kit",
    "source": "github/spec-kit",
    "sync": {
-    "status": "behind",
+    "status": "identical",
     "ahead_by": 0,
-    "behind_by": 85
+    "behind_by": 0
    },
    "upstream_default_branch": "main",
    "upstream_archived": false
@@ -14211,14 +14211,14 @@
    "default_branch": "main",
    "license": "AGPL-3.0",
    "created_at": "2026-10-25T15:01:12Z",
-   "pushed_at": "2026-12-04T03:34:15Z",
+   "pushed_at": "2027-01-01T04:41:09Z",
    "kind": "fork",
    "upstream": "Goochbeater/Spiritual-Spell-Red-Teaming",
    "source": "Goochbeater/Spiritual-Spell-Red-Teaming",
    "sync": {
-    "status": "behind",
+    "status": "identical",
     "ahead_by": 0,
-    "behind_by": 13
+    "behind_by": 0
    },
    "upstream_default_branch": "main",
    "upstream_archived": false
@@ -14239,14 +14239,14 @@
    "default_branch": "main",
    "license": "MIT",
    "created_at": "2026-11-20T16:41:44Z",
-   "pushed_at": "2026-12-04T03:35:28Z",
+   "pushed_at": "2027-01-01T04:41:10Z",
    "kind": "fork",
    "upstream": "doorlessai/stickman-video-director",
    "source": "doorlessai/stickman-video-director",
    "sync": {
-    "status": "behind",
+    "status": "identical",
     "ahead_by": 0,
-    "behind_by": 73
+    "behind_by": 0
    },
    "upstream_default_branch": "main",
    "upstream_archived": false
@@ -14328,14 +14328,14 @@
    "default_branch": "main",
    "license": "Apache-2.0",
    "created_at": "2026-05-28T07:35:18Z",
-   "pushed_at": "2026-12-04T03:31:53Z",
+   "pushed_at": "2027-01-01T04:41:11Z",
    "kind": "fork",
    "upstream": "usestrix/strix",
    "source": "usestrix/strix",
    "sync": {
-    "status": "behind",
+    "status": "identical",
     "ahead_by": 0,
-    "behind_by": 41
+    "behind_by": 0
    },
    "upstream_default_branch": "main",
    "upstream_archived": false
@@ -14358,14 +14358,14 @@
    "default_branch": "main",
    "license": "LGPL-3.0",
    "created_at": "2026-10-22T05:32:03Z",
-   "pushed_at": "2026-12-04T03:29:26Z",
+   "pushed_at": "2027-01-01T04:41:12Z",
    "kind": "fork",
    "upstream": "Wei-Shaw/sub2api",
    "source": "Wei-Shaw/sub2api",
    "sync": {
-    "status": "behind",
+    "status": "identical",
     "ahead_by": 0,
-    "behind_by": 679
+    "behind_by": 0
    },
    "upstream_default_branch": "main",
    "upstream_archived": false
@@ -14388,14 +14388,14 @@
    "default_branch": "master",
    "license": "Apache-2.0",
    "created_at": "2026-10-20T12:50:33Z",
-   "pushed_at": "2026-12-04T03:29:08Z",
+   "pushed_at": "2027-01-01T04:41:13Z",
    "kind": "fork",
    "upstream": "supabase/supabase",
    "source": "supabase/supabase",
    "sync": {
-    "status": "behind",
+    "status": "identical",
     "ahead_by": 0,
-    "behind_by": 577
+    "behind_by": 0
    },
    "upstream_default_branch": "master",
    "upstream_archived": false
@@ -14418,14 +14418,14 @@
    "default_branch": "main",
    "license": "MIT",
    "created_at": "2026-06-25T05:01:11Z",
-   "pushed_at": "2026-12-04T03:38:37Z",
+   "pushed_at": "2027-01-01T04:41:14Z",
    "kind": "fork",
    "upstream": "obra/superpowers",
    "source": "obra/superpowers",
    "sync": {
-    "status": "behind",
+    "status": "identical",
     "ahead_by": 0,
-    "behind_by": 1
+    "behind_by": 0
    },
    "upstream_default_branch": "main",
    "upstream_archived": false
@@ -14448,14 +14448,14 @@
    "default_branch": "main",
    "license": "MIT",
    "created_at": "2026-05-11T06:49:14Z",
-   "pushed_at": "2026-12-04T03:35:13Z",
+   "pushed_at": "2027-01-01T04:41:15Z",
    "kind": "fork",
    "upstream": "playcanvas/supersplat",
    "source": "playcanvas/supersplat",
    "sync": {
-    "status": "behind",
+    "status": "identical",
     "ahead_by": 0,
-    "behind_by": 2
+    "behind_by": 0
    },
    "upstream_default_branch": "main",
    "upstream_archived": false
@@ -14478,14 +14478,14 @@
    "default_branch": "develop",
    "license": "MIT",
    "created_at": "2026-08-04T08:45:25Z",
-   "pushed_at": "2026-12-04T03:30:31Z",
+   "pushed_at": "2027-01-01T04:41:16Z",
    "kind": "fork",
    "upstream": "roboflow/supervision",
    "source": "roboflow/supervision",
    "sync": {
-    "status": "behind",
+    "status": "identical",
     "ahead_by": 0,
-    "behind_by": 307
+    "behind_by": 0
    },
    "upstream_default_branch": "develop",
    "upstream_archived": false
@@ -14568,14 +14568,14 @@
    "default_branch": "main",
    "license": "CC0-1.0",
    "created_at": "2026-09-23T13:17:34Z",
-   "pushed_at": "2026-12-04T03:32:20Z",
+   "pushed_at": "2027-01-01T04:41:17Z",
    "kind": "fork",
    "upstream": "asgeirtj/system_prompts_leaks",
    "source": "asgeirtj/system_prompts_leaks",
    "sync": {
-    "status": "behind",
+    "status": "identical",
     "ahead_by": 0,
-    "behind_by": 82
+    "behind_by": 0
    },
    "upstream_default_branch": "main",
    "upstream_archived": false
@@ -14628,14 +14628,14 @@
    "default_branch": "main",
    "license": "BSD-3-Clause",
    "created_at": "2026-09-16T10:19:58Z",
-   "pushed_at": "2026-12-04T03:35:03Z",
+   "pushed_at": "2027-01-01T04:41:18Z",
    "kind": "fork",
    "upstream": "tailscale/tailcat",
    "source": "tailscale/tailcat",
    "sync": {
-    "status": "behind",
+    "status": "identical",
     "ahead_by": 0,
-    "behind_by": 9
+    "behind_by": 0
    },
    "upstream_default_branch": "main",
    "upstream_archived": false
@@ -14658,14 +14658,14 @@
    "default_branch": "main",
    "license": "BSD-3-Clause",
    "created_at": "2026-10-15T12:36:58Z",
-   "pushed_at": "2026-12-04T03:30:43Z",
+   "pushed_at": "2027-01-01T04:41:19Z",
    "kind": "fork",
    "upstream": "tailscale/tailscale",
    "source": "tailscale/tailscale",
    "sync": {
-    "status": "behind",
+    "status": "identical",
     "ahead_by": 0,
-    "behind_by": 227
+    "behind_by": 0
    },
    "upstream_default_branch": "main",
    "upstream_archived": false
@@ -14688,14 +14688,14 @@
    "default_branch": "main",
    "license": "MIT",
    "created_at": "2026-09-20T13:13:53Z",
-   "pushed_at": "2026-12-04T03:32:26Z",
+   "pushed_at": "2027-01-01T04:41:20Z",
    "kind": "fork",
    "upstream": "Leonxlnx/taste-skill",
    "source": "Leonxlnx/taste-skill",
    "sync": {
-    "status": "behind",
+    "status": "identical",
     "ahead_by": 0,
-    "behind_by": 1785
+    "behind_by": 0
    },
    "upstream_default_branch": "main",
    "upstream_archived": false
@@ -14716,14 +14716,14 @@
    "default_branch": "master",
    "license": "NOASSERTION",
    "created_at": "2026-11-09T12:04:10Z",
-   "pushed_at": "2026-11-05T09:38:22Z",
+   "pushed_at": "2027-01-01T04:41:21Z",
    "kind": "fork",
    "upstream": "termux/termux-app",
    "source": "termux/termux-app",
    "sync": {
-    "status": "behind",
+    "status": "identical",
     "ahead_by": 0,
-    "behind_by": 10
+    "behind_by": 0
    },
    "upstream_default_branch": "master",
    "upstream_archived": false
@@ -14804,14 +14804,14 @@
    "default_branch": "master",
    "license": "Apache-2.0",
    "created_at": "2026-09-01T14:33:53Z",
-   "pushed_at": "2026-12-04T03:33:52Z",
+   "pushed_at": "2027-01-01T04:41:22Z",
    "kind": "fork",
    "upstream": "google-research/timesfm",
    "source": "google-research/timesfm",
    "sync": {
-    "status": "behind",
+    "status": "identical",
     "ahead_by": 0,
-    "behind_by": 3
+    "behind_by": 0
    },
    "upstream_default_branch": "master",
    "upstream_archived": false
@@ -14834,14 +14834,14 @@
    "default_branch": "master",
    "license": "MIT",
    "created_at": "2026-10-15T12:33:29Z",
-   "pushed_at": "2026-12-04T03:34:40Z",
+   "pushed_at": "2027-01-01T04:41:23Z",
    "kind": "fork",
    "upstream": "HBAI-Ltd/Toonflow-app",
    "source": "HBAI-Ltd/Toonflow-app",
    "sync": {
-    "status": "behind",
+    "status": "identical",
     "ahead_by": 0,
-    "behind_by": 59
+    "behind_by": 0
    },
    "upstream_default_branch": "master",
    "upstream_archived": false
@@ -14894,14 +14894,14 @@
    "default_branch": "main",
    "license": "Apache-2.0",
    "created_at": "2026-05-11T07:21:30Z",
-   "pushed_at": "2026-12-04T03:35:00Z",
+   "pushed_at": "2027-01-01T04:41:24Z",
    "kind": "fork",
    "upstream": "TauricResearch/TradingAgents",
    "source": "TauricResearch/TradingAgents",
    "sync": {
-    "status": "behind",
+    "status": "identical",
     "ahead_by": 0,
-    "behind_by": 13
+    "behind_by": 0
    },
    "upstream_default_branch": "main",
    "upstream_archived": false
@@ -14952,14 +14952,14 @@
    "default_branch": "main",
    "license": "AGPL-3.0",
    "created_at": "2026-11-05T12:02:55Z",
-   "pushed_at": "2026-12-04T03:28:31Z",
+   "pushed_at": "2027-01-01T04:41:25Z",
    "kind": "fork",
    "upstream": "TriliumNext/Trilium",
    "source": "TriliumNext/Trilium",
    "sync": {
-    "status": "behind",
+    "status": "identical",
     "ahead_by": 0,
-    "behind_by": 1921
+    "behind_by": 0
    },
    "upstream_default_branch": "main",
    "upstream_archived": false
@@ -14982,14 +14982,14 @@
    "default_branch": "main",
    "license": "Apache-2.0",
    "created_at": "2026-10-13T14:20:16Z",
-   "pushed_at": "2026-12-04T03:38:13Z",
+   "pushed_at": "2027-01-01T04:41:25Z",
    "kind": "fork",
    "upstream": "drumih/turbo-fieldfare",
    "source": "drumih/turbo-fieldfare",
    "sync": {
-    "status": "behind",
+    "status": "identical",
     "ahead_by": 0,
-    "behind_by": 1
+    "behind_by": 0
    },
    "upstream_default_branch": "main",
    "upstream_archived": false
@@ -15072,14 +15072,14 @@
    "default_branch": "main",
    "license": "NOASSERTION",
    "created_at": "2026-10-18T00:43:42Z",
-   "pushed_at": "2026-12-04T03:27:30Z",
+   "pushed_at": "2027-01-01T04:41:26Z",
    "kind": "fork",
    "upstream": "Gathin23/cleanyourtv",
    "source": "Gathin23/cleanyourtv",
    "sync": {
-    "status": "behind",
+    "status": "identical",
     "ahead_by": 0,
-    "behind_by": 1077
+    "behind_by": 0
    },
    "upstream_default_branch": "main",
    "upstream_archived": false
@@ -15132,14 +15132,14 @@
    "default_branch": "main",
    "license": "MIT",
    "created_at": "2026-01-02T23:47:29Z",
-   "pushed_at": "2026-12-04T03:34:21Z",
+   "pushed_at": "2027-01-01T04:41:27Z",
    "kind": "fork",
    "upstream": "nextlevelbuilder/ui-ux-pro-max-skill",
    "source": "nextlevelbuilder/ui-ux-pro-max-skill",
    "sync": {
-    "status": "behind",
+    "status": "identical",
     "ahead_by": 0,
-    "behind_by": 81
+    "behind_by": 0
    },
    "upstream_default_branch": "main",
    "upstream_archived": false
@@ -15192,14 +15192,14 @@
    "default_branch": "main",
    "license": "Apache-2.0",
    "created_at": "2026-10-05T10:50:40Z",
-   "pushed_at": "2026-12-04T03:27:34Z",
+   "pushed_at": "2027-01-01T04:41:28Z",
    "kind": "fork",
    "upstream": "unslothai/unsloth",
    "source": "unslothai/unsloth",
    "sync": {
-    "status": "behind",
+    "status": "identical",
     "ahead_by": 0,
-    "behind_by": 7183
+    "behind_by": 0
    },
    "upstream_default_branch": "main",
    "upstream_archived": false
@@ -15310,14 +15310,14 @@
    "default_branch": "main",
    "license": "MIT",
    "created_at": "2026-10-22T12:11:06Z",
-   "pushed_at": "2026-12-04T03:38:03Z",
+   "pushed_at": "2027-01-01T04:41:29Z",
    "kind": "fork",
    "upstream": "wbh604/UZI-Skill",
    "source": "wbh604/UZI-Skill",
    "sync": {
-    "status": "behind",
+    "status": "identical",
     "ahead_by": 0,
-    "behind_by": 3
+    "behind_by": 0
    },
    "upstream_default_branch": "main",
    "upstream_archived": false
@@ -15370,14 +15370,14 @@
    "default_branch": "master",
    "license": "MIT",
    "created_at": "2026-07-25T13:03:25Z",
-   "pushed_at": "2026-12-04T03:31:44Z",
+   "pushed_at": "2027-01-01T04:41:30Z",
    "kind": "fork",
    "upstream": "kevinpbuckley/VibeUE",
    "source": "kevinpbuckley/VibeUE",
    "sync": {
-    "status": "behind",
+    "status": "identical",
     "ahead_by": 0,
-    "behind_by": 190
+    "behind_by": 0
    },
    "upstream_default_branch": "master",
    "upstream_archived": false
@@ -15430,14 +15430,14 @@
    "default_branch": "main",
    "license": "Apache-2.0",
    "created_at": "2026-09-15T14:26:31Z",
-   "pushed_at": "2026-12-04T03:35:20Z",
+   "pushed_at": "2027-01-01T04:41:31Z",
    "kind": "fork",
    "upstream": "Vincentwei1021/video-shotcraft",
    "source": "Vincentwei1021/video-shotcraft",
    "sync": {
-    "status": "behind",
+    "status": "identical",
     "ahead_by": 0,
-    "behind_by": 41
+    "behind_by": 0
    },
    "upstream_default_branch": "main",
    "upstream_archived": false
@@ -15460,14 +15460,14 @@
    "default_branch": "main",
    "license": "MIT",
    "created_at": "2026-10-06T10:19:24Z",
-   "pushed_at": "2026-10-02T17:13:42Z",
+   "pushed_at": "2027-01-01T04:41:32Z",
    "kind": "fork",
    "upstream": "browser-use/video-use",
    "source": "browser-use/video-use",
    "sync": {
-    "status": "behind",
+    "status": "identical",
     "ahead_by": 0,
-    "behind_by": 1
+    "behind_by": 0
    },
    "upstream_default_branch": "main",
    "upstream_archived": false
@@ -15548,14 +15548,14 @@
    "default_branch": "main",
    "license": "MIT",
    "created_at": "2026-05-29T10:27:59Z",
-   "pushed_at": "2026-12-04T03:38:52Z",
+   "pushed_at": "2027-01-01T04:41:33Z",
    "kind": "fork",
    "upstream": "HKUDS/ViMax",
    "source": "HKUDS/ViMax",
    "sync": {
-    "status": "behind",
+    "status": "identical",
     "ahead_by": 0,
-    "behind_by": 85
+    "behind_by": 0
    },
    "upstream_default_branch": "main",
    "upstream_archived": false
@@ -15608,14 +15608,14 @@
    "default_branch": "main",
    "license": "NOASSERTION",
    "created_at": "2026-09-04T10:47:25Z",
-   "pushed_at": "2026-12-04T03:36:55Z",
+   "pushed_at": "2027-01-01T04:41:34Z",
    "kind": "fork",
    "upstream": "om-ai-lab/VLX-Seek",
    "source": "om-ai-lab/VLX-Seek",
    "sync": {
-    "status": "behind",
+    "status": "identical",
     "ahead_by": 0,
-    "behind_by": 3
+    "behind_by": 0
    },
    "upstream_default_branch": "main",
    "upstream_archived": false
@@ -15638,14 +15638,14 @@
    "default_branch": "main",
    "license": "AGPL-3.0",
    "created_at": "2026-08-23T03:50:07Z",
-   "pushed_at": "2026-12-04T03:27:44Z",
+   "pushed_at": "2027-01-01T04:41:35Z",
    "kind": "fork",
    "upstream": "debpalash/VoiceStudio",
    "source": "debpalash/VoiceStudio",
    "sync": {
-    "status": "behind",
+    "status": "identical",
     "ahead_by": 0,
-    "behind_by": 1937
+    "behind_by": 0
    },
    "upstream_default_branch": "main",
    "upstream_archived": false
@@ -15728,14 +15728,14 @@
    "default_branch": "main",
    "license": "MIT",
    "created_at": "2026-09-12T02:58:15Z",
-   "pushed_at": "2026-12-04T03:29:05Z",
+   "pushed_at": "2027-01-01T04:41:36Z",
    "kind": "fork",
    "upstream": "Lakr233/vphone-cli",
    "source": "Lakr233/vphone-cli",
    "sync": {
-    "status": "behind",
+    "status": "identical",
     "ahead_by": 0,
-    "behind_by": 1368
+    "behind_by": 0
    },
    "upstream_default_branch": "main",
    "upstream_archived": false
@@ -15758,14 +15758,14 @@
    "default_branch": "main",
    "license": "MIT",
    "created_at": "2026-09-02T09:10:10Z",
-   "pushed_at": "2026-09-16T18:54:41Z",
+   "pushed_at": "2027-01-01T04:41:37Z",
    "kind": "fork",
    "upstream": "Netw0rkNoob/VulnClaw",
    "source": "Netw0rkNoob/VulnClaw",
    "sync": {
-    "status": "behind",
+    "status": "identical",
     "ahead_by": 0,
-    "behind_by": 1
+    "behind_by": 0
    },
    "upstream_default_branch": "main",
    "upstream_archived": false
@@ -15816,14 +15816,14 @@
    "default_branch": "main",
    "license": "NOASSERTION",
    "created_at": "2026-12-28T13:09:49Z",
-   "pushed_at": "2026-12-27T19:02:26Z",
+   "pushed_at": "2027-01-01T04:41:38Z",
    "kind": "fork",
    "upstream": "deepbeepmeep/WanGP",
    "source": "Wan-Video/Wan2.1",
    "sync": {
-    "status": "behind",
+    "status": "identical",
     "ahead_by": 0,
-    "behind_by": 4
+    "behind_by": 0
    },
    "upstream_default_branch": "main",
    "upstream_archived": false
@@ -15876,14 +15876,14 @@
    "default_branch": "main",
    "license": "NOASSERTION",
    "created_at": "2026-09-17T14:05:46Z",
-   "pushed_at": "2026-12-04T03:29:10Z",
+   "pushed_at": "2027-01-01T04:41:39Z",
    "kind": "fork",
    "upstream": "Tencent/WeKnora",
    "source": "Tencent/WeKnora",
    "sync": {
-    "status": "behind",
+    "status": "identical",
     "ahead_by": 0,
-    "behind_by": 288
+    "behind_by": 0
    },
    "upstream_default_branch": "main",
    "upstream_archived": false
@@ -15906,14 +15906,14 @@
    "default_branch": "master",
    "license": "GPL-2.0",
    "created_at": "2026-10-12T03:03:37Z",
-   "pushed_at": "2026-12-04T03:29:33Z",
+   "pushed_at": "2027-01-01T04:41:40Z",
    "kind": "fork",
    "upstream": "derv82/wifit3",
    "source": "derv82/wifit3",
    "sync": {
-    "status": "behind",
+    "status": "identical",
     "ahead_by": 0,
-    "behind_by": 588
+    "behind_by": 0
    },
    "upstream_default_branch": "master",
    "upstream_archived": false
@@ -15936,14 +15936,14 @@
    "default_branch": "master",
    "license": "MIT",
    "created_at": "2026-10-19T13:47:54Z",
-   "pushed_at": "2026-12-04T03:34:48Z",
+   "pushed_at": "2027-01-01T04:41:41Z",
    "kind": "fork",
    "upstream": "Raphire/Win11Debloat",
    "source": "Raphire/Win11Debloat",
    "sync": {
-    "status": "behind",
+    "status": "identical",
     "ahead_by": 0,
-    "behind_by": 81
+    "behind_by": 0
    },
    "upstream_default_branch": "master",
    "upstream_archived": false
@@ -15966,14 +15966,14 @@
    "default_branch": "main",
    "license": "MIT",
    "created_at": "2026-10-15T14:11:19Z",
-   "pushed_at": "2026-12-04T03:32:36Z",
+   "pushed_at": "2027-01-01T04:41:42Z",
    "kind": "fork",
    "upstream": "CursorTouch/Windows-MCP",
    "source": "CursorTouch/Windows-MCP",
    "sync": {
-    "status": "behind",
+    "status": "identical",
     "ahead_by": 0,
-    "behind_by": 170
+    "behind_by": 0
    },
    "upstream_default_branch": "main",
    "upstream_archived": false
@@ -16085,14 +16085,14 @@
    "default_branch": "main",
    "license": "AGPL-3.0",
    "created_at": "2026-09-15T12:00:30Z",
-   "pushed_at": "2026-12-04T03:27:57Z",
+   "pushed_at": "2027-01-01T04:41:43Z",
    "kind": "fork",
    "upstream": "koala73/worldmonitor",
    "source": "koala73/worldmonitor",
    "sync": {
-    "status": "behind",
+    "status": "identical",
     "ahead_by": 0,
-    "behind_by": 1191
+    "behind_by": 0
    },
    "upstream_default_branch": "main",
    "upstream_archived": false
@@ -16115,14 +16115,14 @@
    "default_branch": "master",
    "license": "CC-BY-SA-4.0",
    "created_at": "2026-05-23T16:41:49Z",
-   "pushed_at": "2026-12-04T03:32:18Z",
+   "pushed_at": "2027-01-01T04:41:44Z",
    "kind": "fork",
    "upstream": "OWASP/wstg",
    "source": "OWASP/wstg",
    "sync": {
-    "status": "behind",
+    "status": "identical",
     "ahead_by": 0,
-    "behind_by": 167
+    "behind_by": 0
    },
    "upstream_default_branch": "master",
    "upstream_archived": false
@@ -16175,14 +16175,14 @@
    "default_branch": "main",
    "license": "Apache-2.0",
    "created_at": "2026-09-18T14:42:49Z",
-   "pushed_at": "2026-09-14T07:43:38Z",
+   "pushed_at": "2027-01-01T04:41:44Z",
    "kind": "fork",
    "upstream": "jackwener/wx-cli-again",
    "source": "jackwener/wx-cli-again",
    "sync": {
-    "status": "behind",
+    "status": "identical",
     "ahead_by": 0,
-    "behind_by": 37
+    "behind_by": 0
    },
    "upstream_default_branch": "main",
    "upstream_archived": false
@@ -16235,14 +16235,14 @@
    "default_branch": "main",
    "license": "Apache-2.0",
    "created_at": "2026-10-25T15:01:47Z",
-   "pushed_at": "2026-12-04T03:33:00Z",
+   "pushed_at": "2027-01-01T04:41:45Z",
    "kind": "fork",
    "upstream": "xalgorix/xalgorix",
    "source": "xalgorix/xalgorix",
    "sync": {
-    "status": "behind",
+    "status": "identical",
     "ahead_by": 0,
-    "behind_by": 92
+    "behind_by": 0
    },
    "upstream_default_branch": "main",
    "upstream_archived": false
@@ -16265,14 +16265,14 @@
    "default_branch": "main",
    "license": "Apache-2.0",
    "created_at": "2025-09-22T14:34:34Z",
-   "pushed_at": "2026-12-04T03:33:57Z",
+   "pushed_at": "2027-01-01T04:41:47Z",
    "kind": "fork",
    "upstream": "xpzouying/xiaohongshu-mcp",
    "source": "xpzouying/xiaohongshu-mcp",
    "sync": {
-    "status": "behind",
+    "status": "identical",
     "ahead_by": 0,
-    "behind_by": 14
+    "behind_by": 0
    },
    "upstream_default_branch": "main",
    "upstream_archived": false
@@ -16385,14 +16385,14 @@
    "default_branch": "main",
    "license": "GPL-3.0",
    "created_at": "2026-09-01T13:34:49Z",
-   "pushed_at": "2026-12-04T03:37:22Z",
+   "pushed_at": "2027-01-01T04:41:47Z",
    "kind": "fork",
    "upstream": "fqscfqj/Y2A-Auto",
    "source": "fqscfqj/Y2A-Auto",
    "sync": {
-    "status": "behind",
+    "status": "identical",
     "ahead_by": 0,
-    "behind_by": 3
+    "behind_by": 0
    },
    "upstream_default_branch": "main",
    "upstream_archived": false
@@ -16444,14 +16444,14 @@
    "default_branch": "master",
    "license": "Unlicense",
    "created_at": "2026-10-19T11:11:43Z",
-   "pushed_at": "2026-12-04T03:33:43Z",
+   "pushed_at": "2027-01-01T04:41:48Z",
    "kind": "fork",
    "upstream": "yt-dlp/yt-dlp",
    "source": "yt-dlp/yt-dlp",
    "sync": {
-    "status": "behind",
+    "status": "identical",
     "ahead_by": 0,
-    "behind_by": 62
+    "behind_by": 0
    },
    "upstream_default_branch": "master",
    "upstream_archived": false
@@ -16472,14 +16472,14 @@
    "default_branch": "main",
    "license": null,
    "created_at": "2026-12-20T01:27:30Z",
-   "pushed_at": "2026-12-19T02:14:03Z",
+   "pushed_at": "2027-01-01T04:41:49Z",
    "kind": "fork",
    "upstream": "stanlll-cloud/zhiyan-pdf",
    "source": "stanlll-cloud/zhiyan-pdf",
    "sync": {
-    "status": "behind",
+    "status": "identical",
     "ahead_by": 0,
-    "behind_by": 1
+    "behind_by": 0
    },
    "starred": true,
    "upstream_default_branch": "main",
@@ -16501,14 +16501,14 @@
    "default_branch": "main",
    "license": "MIT",
    "created_at": "2026-10-13T14:25:24Z",
-   "pushed_at": "2026-12-04T03:34:28Z",
+   "pushed_at": "2027-01-01T04:41:50Z",
    "kind": "fork",
    "upstream": "Renhuai123/ziwei-doushu",
    "source": "Renhuai123/ziwei-doushu",
    "sync": {
-    "status": "behind",
+    "status": "identical",
     "ahead_by": 0,
-    "behind_by": 98
+    "behind_by": 0
    },
    "upstream_default_branch": "main",
    "upstream_archived": false
@@ -16585,8 +16585,8 @@
     "security-testing",
     "security-tools"
    ],
-   "stars": 56060,
-   "forks_count": 6618,
+   "stars": 56069,
+   "forks_count": 6619,
    "fork": false,
    "archived": false,
    "private": false,
@@ -16619,8 +16619,8 @@
     "purge-community",
     "rollback"
    ],
-   "stars": 23711,
-   "forks_count": 6642,
+   "stars": 23719,
+   "forks_count": 6643,
    "fork": false,
    "archived": false,
    "private": false,
@@ -16717,7 +16717,7 @@
     "palantir",
     "situation"
    ],
-   "stars": 96668,
+   "stars": 96673,
    "forks_count": 14816,
    "fork": false,
    "archived": false,
@@ -16819,8 +16819,8 @@
     "video-production",
     "webgl"
    ],
-   "stars": 34936,
-   "forks_count": 4640,
+   "stars": 34941,
+   "forks_count": 4642,
    "fork": false,
    "archived": false,
    "private": false,
@@ -16879,7 +16879,7 @@
    "description": "画风志 Frame Atlas · Hailey 的 AI 视频审美图鉴。两辑共 32 种画风、33 张参考图、103 组创作提示词与 13 条动态建议。",
    "language": "JavaScript",
    "topics": [],
-   "stars": 553,
+   "stars": 555,
    "forks_count": 73,
    "fork": false,
    "archived": false,
@@ -16887,7 +16887,7 @@
    "default_branch": "main",
    "license": null,
    "created_at": "2026-12-13T13:43:35Z",
-   "pushed_at": "2027-01-01T04:01:09Z",
+   "pushed_at": "2027-01-01T04:17:19Z",
    "kind": "starred",
    "upstream": null,
    "source": null,
@@ -16995,7 +16995,7 @@
     "nlp",
     "rnn"
    ],
-   "stars": 72371,
+   "stars": 72370,
    "forks_count": 14204,
    "fork": false,
    "archived": false,
@@ -17073,8 +17073,8 @@
     "self-hosted",
     "typescript"
    ],
-   "stars": 33799,
-   "forks_count": 4918,
+   "stars": 33802,
+   "forks_count": 4919,
    "fork": false,
    "archived": false,
    "private": false,
@@ -17116,8 +17116,8 @@
     "touhou",
     "typescript"
    ],
-   "stars": 518496,
-   "forks_count": 122422,
+   "stars": 518516,
+   "forks_count": 122424,
    "fork": false,
    "archived": false,
    "private": false,
@@ -17164,7 +17164,7 @@
    "default_branch": "master",
    "license": "MIT",
    "created_at": "2023-03-18T22:58:02Z",
-   "pushed_at": "2027-01-01T03:20:48Z",
+   "pushed_at": "2027-01-01T04:40:01Z",
    "kind": "starred",
    "upstream": null,
    "source": null,
@@ -17199,7 +17199,7 @@
     "twitter",
     "youtube"
    ],
-   "stars": 89204,
+   "stars": 89207,
    "forks_count": 7961,
    "fork": false,
    "archived": false,
@@ -17266,7 +17266,7 @@
     "reverse-engineering",
     "software-analysis"
    ],
-   "stars": 104558,
+   "stars": 104560,
    "forks_count": 12041,
    "fork": false,
    "archived": false,
@@ -17372,8 +17372,8 @@
     "uikit",
     "windsurf-ai"
    ],
-   "stars": 177428,
-   "forks_count": 18315,
+   "stars": 177443,
+   "forks_count": 18316,
    "fork": false,
    "archived": false,
    "private": false,
@@ -17394,8 +17394,8 @@
    "description": "Big AI models on any consumer hardware: one-click install for Windows / Linux / Mac. Strata inference engine supports all Intel, AMD, Nvidia and Apple hardware.",
    "language": "C++",
    "topics": [],
-   "stars": 72516,
-   "forks_count": 8149,
+   "stars": 72522,
+   "forks_count": 8151,
    "fork": false,
    "archived": false,
    "private": false,
@@ -17430,15 +17430,15 @@
     "nous-research",
     "openai"
    ],
-   "stars": 278604,
-   "forks_count": 64053,
+   "stars": 278608,
+   "forks_count": 64055,
    "fork": false,
    "archived": false,
    "private": false,
    "default_branch": "main",
    "license": "NOASSERTION",
    "created_at": "2025-07-22T22:22:28Z",
-   "pushed_at": "2027-01-01T04:07:21Z",
+   "pushed_at": "2027-01-01T04:41:35Z",
    "kind": "starred",
    "upstream": null,
    "source": null,
@@ -17512,7 +17512,7 @@
    "description": "Beautiful, Modern & Opinionated Linux",
    "language": "Shell",
    "topics": [],
-   "stars": 49282,
+   "stars": 49281,
    "forks_count": 6914,
    "fork": false,
    "archived": false,
@@ -17534,7 +17534,7 @@
    "description": "Coding agent that runs in your terminal",
    "language": "Rust",
    "topics": [],
-   "stars": 140885,
+   "stars": 140889,
    "forks_count": 22333,
    "fork": false,
    "archived": false,
@@ -17575,8 +17575,8 @@
     "wps",
     "xlsx"
    ],
-   "stars": 90675,
-   "forks_count": 7276,
+   "stars": 90696,
+   "forks_count": 7279,
    "fork": false,
    "archived": false,
    "private": false,
@@ -17639,7 +17639,7 @@
     "video-generation",
     "video-production"
    ],
-   "stars": 92291,
+   "stars": 92299,
    "forks_count": 12641,
    "fork": false,
    "archived": false,
@@ -17722,8 +17722,8 @@
     "xiaohongshu",
     "youtube-transcript"
    ],
-   "stars": 131819,
-   "forks_count": 11829,
+   "stars": 131832,
+   "forks_count": 11833,
    "fork": false,
    "archived": false,
    "private": false,
@@ -17749,7 +17749,7 @@
     "computer-science",
     "courses"
    ],
-   "stars": 74075,
+   "stars": 74076,
    "forks_count": 8465,
    "fork": false,
    "archived": false,
@@ -17904,7 +17904,7 @@
    "description": "Fast and powerful video editing for Mac",
    "language": "Swift",
    "topics": [],
-   "stars": 3686,
+   "stars": 3687,
    "forks_count": 467,
    "fork": false,
    "archived": false,
@@ -18053,7 +18053,7 @@
     "security-automation",
     "security-testing"
    ],
-   "stars": 1464,
+   "stars": 1465,
    "forks_count": 264,
    "fork": false,
    "archived": false,
@@ -18118,7 +18118,7 @@
    "description": "Inference code for MAGI-2, an open-weight audio-video generation model (T2V, I2V, R2V)",
    "language": "Python",
    "topics": [],
-   "stars": 831,
+   "stars": 832,
    "forks_count": 76,
    "fork": false,
    "archived": false,
@@ -18181,7 +18181,7 @@
     "sherlock",
     "tools"
    ],
-   "stars": 124878,
+   "stars": 124881,
    "forks_count": 14090,
    "fork": false,
    "archived": false,
@@ -18209,8 +18209,8 @@
     "resources",
     "unicorns"
    ],
-   "stars": 562074,
-   "forks_count": 39465,
+   "stars": 562082,
+   "forks_count": 39466,
    "fork": false,
    "archived": false,
    "private": false,
@@ -18278,7 +18278,7 @@
     "dsh-plugin",
     "tooling"
    ],
-   "stars": 2672,
+   "stars": 2673,
    "forks_count": 144,
    "fork": false,
    "archived": false,
@@ -18366,7 +18366,7 @@
     "filmmaking",
     "imagegeneration"
    ],
-   "stars": 44733,
+   "stars": 44740,
    "forks_count": 6721,
    "fork": false,
    "archived": false,
@@ -18388,15 +18388,15 @@
    "description": "Craft Anything: understand how any software works, and craft your own.",
    "language": "Rust",
    "topics": [],
-   "stars": 57884,
-   "forks_count": 11244,
+   "stars": 57889,
+   "forks_count": 11245,
    "fork": false,
    "archived": false,
    "private": false,
    "default_branch": "main",
    "license": "Apache-2.0",
    "created_at": "2026-10-31T14:50:00Z",
-   "pushed_at": "2027-01-01T03:39:19Z",
+   "pushed_at": "2027-01-01T04:27:48Z",
    "kind": "starred",
    "upstream": null,
    "source": null,
@@ -18446,8 +18446,8 @@
     "text-to-video",
     "video-generation"
    ],
-   "stars": 1282,
-   "forks_count": 116,
+   "stars": 1284,
+   "forks_count": 117,
    "fork": false,
    "archived": false,
    "private": false,
@@ -18474,8 +18474,8 @@
     "terminal",
     "termux"
    ],
-   "stars": 68353,
-   "forks_count": 8951,
+   "stars": 68355,
+   "forks_count": 8952,
    "fork": false,
    "archived": false,
    "private": false,
@@ -18528,7 +18528,7 @@
     "python",
     "webhook"
    ],
-   "stars": 25015,
+   "stars": 25019,
    "forks_count": 3203,
    "fork": false,
    "archived": false,
@@ -18550,7 +18550,7 @@
    "description": "LIST OF ALL MY JAILBREAKS",
    "language": null,
    "topics": [],
-   "stars": 33661,
+   "stars": 33671,
    "forks_count": 6931,
    "fork": false,
    "archived": false,
@@ -18592,7 +18592,7 @@
     "security-researchers",
     "sysops"
    ],
-   "stars": 270677,
+   "stars": 270683,
    "forks_count": 15258,
    "fork": false,
    "archived": false,
@@ -18635,7 +18635,7 @@
     "security",
     "security-automation"
    ],
-   "stars": 83694,
+   "stars": 83696,
    "forks_count": 9964,
    "fork": false,
    "archived": false,
@@ -18672,7 +18672,7 @@
     "video-generation",
     "video-production"
    ],
-   "stars": 30172,
+   "stars": 30175,
    "forks_count": 2775,
    "fork": false,
    "archived": false,
@@ -18838,7 +18838,7 @@
     "macos",
     "windows"
    ],
-   "stars": 54063,
+   "stars": 54066,
    "forks_count": 5188,
    "fork": false,
    "archived": false,
@@ -18925,7 +18925,7 @@
     "agent",
     "phone-use-agent"
    ],
-   "stars": 26882,
+   "stars": 26883,
    "forks_count": 4083,
    "fork": false,
    "archived": false,
@@ -18998,7 +18998,7 @@
     "personal-agent",
     "skills"
    ],
-   "stars": 48645,
+   "stars": 48647,
    "forks_count": 10553,
    "fork": false,
    "archived": false,
