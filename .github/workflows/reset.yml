@@ -1,0 +1,37 @@
+name: 重置分歧 fork
+# 只手动触发。范围 = data/diverged_allowlist.txt（jojo 批准清单）
+# ∩ 盘点状态 diverged。强推 fork 默认分支到上游最新，保留简介与标签。
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency: reset-forks
+
+jobs:
+  reset:
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: 强推重置批准清单内的分歧 fork
+        env:
+          GITHUB_TOKEN: ${{ secrets.SYNC_TOKEN }}
+        run: python3 scripts/reset_diverged.py
+      - name: 重新盘点刷新同步状态
+        env:
+          GITHUB_TOKEN: ${{ secrets.SYNC_TOKEN }}
+        run: |
+          python3 scripts/inventory.py --user jw5812018 --details --compare
+          python3 scripts/build_index.py
+      - name: 提交刷新后的索引
+        run: |
+          git config user.name "repo-index-bot"
+          git config user.email "actions@github.com"
+          git add data/repos.json data/report.json README.md docs/index.html
+          git diff --cached --quiet || git commit -m "重置后索引更新 $(date +%F)"
+          git push
