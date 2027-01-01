@@ -1,0 +1,18 @@
+# jojo 于 2027-01-01 批准强推重置的分歧 fork（保留仓库、简介与标签）
+jw5812018/aggregator
+jw5812018/Anthropic-Cybersecurity-Skills
+jw5812018/ArgusAgent
+jw5812018/blender-mcp
+jw5812018/chat-on-steroids
+jw5812018/context-mode
+jw5812018/CowAgent
+jw5812018/dataease
+jw5812018/Des-CTF-Knowledge
+jw5812018/dsh-workbuddy-connect
+jw5812018/faraday
+jw5812018/FluentRead
+jw5812018/hermes-agent
+jw5812018/laya-mlx
+jw5812018/litellm
+jw5812018/ruflo
+jw5812018/sapper-v2
