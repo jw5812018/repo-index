@@ -102,7 +102,22 @@ def build(data_dir, out_dir):
     if (data_dir / "overrides.json").exists():
         overrides = json.loads((data_dir / "overrides.json").read_text(encoding="utf-8"))
 
-    repos = data["repos"]
+    # 合并重复（jojo 2027-01-01 定）：star 的上游若已有对应 fork，
+    # 不再单独列，只在 fork 条目上标「已 star 上游」。
+    fork_by_upstream = {}
+    for r in data["repos"]:
+        if r["kind"] == "fork":
+            for key in (r.get("upstream"), r.get("source")):
+                if key:
+                    fork_by_upstream.setdefault(key, r)
+    repos, merged = [], 0
+    for r in data["repos"]:
+        if r["kind"] == "starred" and r["full_name"] in fork_by_upstream:
+            fork_by_upstream[r["full_name"]]["_starred_upstream"] = True
+            merged += 1
+            continue
+        repos.append(r)
+
     for r in repos:
         card = cards.get(r["full_name"], {})
         ov = overrides.get(r["full_name"], {})
@@ -112,13 +127,19 @@ def build(data_dir, out_dir):
         r["_tags"] = ov.get("tags") or card.get("tags") or r.get("topics") or []
         r["_why"] = ov.get("why_saved") or card.get("why_saved") or ""
         r["_carded"] = bool(card)
-        r["_sync_label"] = sync_label(r)
+        r["_sync_label"] = sync_label(r) + (" ·已star上游" if r.get("_starred_upstream") else "")
 
     by_cat = defaultdict(list)
     for r in repos:
         by_cat[r["_category"]].append(r)
 
-    counts = data["counts"]
+    counts = {
+        "total": len(repos),
+        "fork": sum(r["kind"] == "fork" for r in repos),
+        "own": sum(r["kind"] == "own" for r in repos),
+        "starred_only": sum(r["kind"] == "starred" for r in repos),
+        "merged_starred_duplicates": merged,
+    }
     carded = sum(r["_carded"] for r in repos)
     safe = [r["full_name"] for r in repos if safe_to_sync(r)]
     sync_dist = Counter((r.get("sync") or {}).get("status") or "unchecked"
