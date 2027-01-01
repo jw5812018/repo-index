@@ -1,9 +1,9 @@
 {
  "user": "jw5812018",
- "generated_at": "2027-01-01T10:05:46Z",
+ "generated_at": "2027-01-01T12:18:53Z",
  "counts": {
-  "total": 635,
-  "fork": 494,
+  "total": 636,
+  "fork": 495,
   "own": 3,
   "starred_only": 138
  },
@@ -37,8 +37,8 @@
     "pentesting",
     "pentesting-tools"
    ],
-   "stars": 17598,
-   "forks_count": 3579,
+   "stars": 17604,
+   "forks_count": 3580,
    "fork": false,
    "archived": false,
    "private": false,
@@ -108,7 +108,7 @@
     "hellogithub",
     "python"
    ],
-   "stars": 200045,
+   "stars": 200063,
    "forks_count": 13650,
    "fork": false,
    "archived": false,
@@ -257,8 +257,8 @@
     "ansible",
     "python"
    ],
-   "stars": 72273,
-   "forks_count": 24346,
+   "stars": 72276,
+   "forks_count": 24347,
    "fork": false,
    "archived": false,
    "private": false,
@@ -284,8 +284,8 @@
     "pentesting",
     "python"
    ],
-   "stars": 11522,
-   "forks_count": 1624,
+   "stars": 11524,
+   "forks_count": 1625,
    "fork": false,
    "archived": false,
    "private": false,
@@ -315,7 +315,7 @@
     "web-search",
     "websearch"
    ],
-   "stars": 6979,
+   "stars": 6980,
    "forks_count": 413,
    "fork": false,
    "archived": false,
@@ -345,7 +345,7 @@
     "osint",
     "osint-tool"
    ],
-   "stars": 8695,
+   "stars": 8694,
    "forks_count": 1665,
    "fork": false,
    "archived": false,
@@ -425,7 +425,7 @@
     "system-prompt",
     "system-prompts"
    ],
-   "stars": 75778,
+   "stars": 75786,
    "forks_count": 12265,
    "fork": false,
    "archived": false,
@@ -454,8 +454,8 @@
     "golang-library",
     "hacktoberfest"
    ],
-   "stars": 203274,
-   "forks_count": 13926,
+   "stars": 203293,
+   "forks_count": 13928,
    "fork": false,
    "archived": false,
    "private": false,
@@ -485,8 +485,8 @@
     "self-hosted",
     "selfhosted"
    ],
-   "stars": 352063,
-   "forks_count": 16336,
+   "stars": 352100,
+   "forks_count": 16339,
    "fork": false,
    "archived": false,
    "private": false,
@@ -528,8 +528,8 @@
     "sqlite",
     "typescript"
    ],
-   "stars": 61277,
-   "forks_count": 22119,
+   "stars": 61366,
+   "forks_count": 22162,
    "fork": false,
    "archived": false,
    "private": false,
@@ -584,15 +584,15 @@
    "description": "An enhanced tool for CodexApp, striving to make Codex better to use and more comfortable 一个CodexApp的增强工具，努力让Codex和其他 AI Agent变得更好用更舒服",
    "language": "Rust",
    "topics": [],
-   "stars": 34044,
-   "forks_count": 2250,
+   "stars": 34042,
+   "forks_count": 2251,
    "fork": false,
    "archived": false,
    "private": false,
    "default_branch": "main",
    "license": "AGPL-3.0",
    "created_at": "2026-05-06T09:32:49Z",
-   "pushed_at": "2027-01-01T07:21:06Z",
+   "pushed_at": "2027-01-01T10:24:35Z",
    "kind": "starred",
    "upstream": null,
    "source": null,
@@ -620,15 +620,15 @@
     "pentest",
     "pentesting"
    ],
-   "stars": 33454,
-   "forks_count": 5920,
+   "stars": 33545,
+   "forks_count": 5934,
    "fork": false,
    "archived": false,
    "private": false,
    "default_branch": "main",
    "license": "Apache-2.0",
    "created_at": "2025-06-06T12:55:02Z",
-   "pushed_at": "2027-01-01T09:57:58Z",
+   "pushed_at": "2027-01-01T12:12:38Z",
    "kind": "starred",
    "upstream": null,
    "source": null,
@@ -663,7 +663,7 @@
     "threat-intelligence",
     "threatintel"
    ],
-   "stars": 11763,
+   "stars": 11764,
    "forks_count": 1150,
    "fork": false,
    "archived": false,
@@ -689,8 +689,8 @@
     "games",
     "open-source"
    ],
-   "stars": 19278,
-   "forks_count": 1959,
+   "stars": 19280,
+   "forks_count": 1960,
    "fork": false,
    "archived": false,
    "private": false,
@@ -835,15 +835,15 @@
    "description": "一个由Leno写的音乐下载软件，支持酷我，酷狗，QQ音乐等无损下载",
    "language": "Python",
    "topics": [],
-   "stars": 2797,
-   "forks_count": 339,
+   "stars": 2939,
+   "forks_count": 349,
    "fork": false,
    "archived": false,
    "private": false,
    "default_branch": "main",
    "license": "Apache-2.0",
    "created_at": "2026-10-08T06:08:09Z",
-   "pushed_at": "2026-12-31T17:02:01Z",
+   "pushed_at": "2027-01-01T12:08:40Z",
    "kind": "starred",
    "upstream": null,
    "source": null,
@@ -857,7 +857,7 @@
    "description": "Bridge local AI coding agents (Claude Code, Cursor, Gemini CLI, Codex) to messaging platforms (Feishu/Lark, DingTalk, Slack, Telegram, Discord, LINE, WeChat Work). Chat with your AI dev assistant from anywhere — no public IP required for most platforms.",
    "language": "Go",
    "topics": [],
-   "stars": 16810,
+   "stars": 16812,
    "forks_count": 1896,
    "fork": false,
    "archived": false,
@@ -882,7 +882,7 @@
     "ai-agents",
     "cloudflare-workers"
    ],
-   "stars": 9930,
+   "stars": 9929,
    "forks_count": 1680,
    "fork": false,
    "archived": false,
@@ -910,8 +910,8 @@
     "vless",
     "vless-ws-tls"
    ],
-   "stars": 51550,
-   "forks_count": 40171,
+   "stars": 51556,
+   "forks_count": 40172,
    "fork": true,
    "archived": false,
    "private": false,
@@ -939,7 +939,7 @@
     "tutorial-exercises",
     "tutorials"
    ],
-   "stars": 572721,
+   "stars": 572743,
    "forks_count": 53358,
    "fork": false,
    "archived": false,
@@ -969,15 +969,15 @@
     "generative-ui",
     "mcp"
    ],
-   "stars": 17208,
-   "forks_count": 2210,
+   "stars": 17211,
+   "forks_count": 2211,
    "fork": false,
    "archived": false,
    "private": false,
    "default_branch": "main",
    "license": "MIT",
    "created_at": "2026-08-17T00:44:59Z",
-   "pushed_at": "2027-01-01T09:58:23Z",
+   "pushed_at": "2027-01-01T12:11:44Z",
    "kind": "starred",
    "upstream": null,
    "source": null,
@@ -991,8 +991,8 @@
    "description": "把 Muse(muse.ai) 逆向封装为 OpenAI 兼容接口，支持对话、文生图、文生视频/图生视频、多账号池轮转与 48h 自动续期。OpenAI-compatible API for Muse.ai with Chat, Image & Video generation.",
    "language": "Python",
    "topics": [],
-   "stars": 2951,
-   "forks_count": 771,
+   "stars": 2953,
+   "forks_count": 773,
    "fork": false,
    "archived": false,
    "private": false,
@@ -1033,8 +1033,8 @@
     "voicestudio",
     "workflow"
    ],
-   "stars": 139043,
-   "forks_count": 15600,
+   "stars": 139088,
+   "forks_count": 15606,
    "fork": false,
    "archived": false,
    "private": false,
@@ -1076,8 +1076,8 @@
     "qwen",
     "token-saver"
    ],
-   "stars": 33840,
-   "forks_count": 6611,
+   "stars": 33842,
+   "forks_count": 6612,
    "fork": false,
    "archived": false,
    "private": false,
@@ -1139,8 +1139,8 @@
     "prompt-engineering",
     "yagni"
    ],
-   "stars": 223426,
-   "forks_count": 13355,
+   "stars": 223488,
+   "forks_count": 13360,
    "fork": false,
    "archived": false,
    "private": false,
@@ -1213,15 +1213,15 @@
     "trae",
     "windows-desktop"
    ],
-   "stars": 103979,
-   "forks_count": 3055,
+   "stars": 104025,
+   "forks_count": 3056,
    "fork": false,
    "archived": false,
    "private": false,
    "default_branch": "main",
    "license": "NOASSERTION",
    "created_at": "2026-09-24T16:17:19Z",
-   "pushed_at": "2026-12-31T19:59:30Z",
+   "pushed_at": "2027-01-01T10:36:36Z",
    "kind": "starred",
    "upstream": null,
    "source": null,
@@ -1365,15 +1365,15 @@
     "web-search",
     "webscraping"
    ],
-   "stars": 227680,
-   "forks_count": 11883,
+   "stars": 227795,
+   "forks_count": 11888,
    "fork": false,
    "archived": false,
    "private": false,
    "default_branch": "main",
    "license": "AGPL-3.0",
    "created_at": "2024-04-15T21:02:29Z",
-   "pushed_at": "2026-12-31T20:42:32Z",
+   "pushed_at": "2027-01-01T12:06:55Z",
    "kind": "starred",
    "upstream": null,
    "source": null,
@@ -1392,7 +1392,7 @@
     "minimax-h3",
     "video-generation"
    ],
-   "stars": 6835,
+   "stars": 6836,
    "forks_count": 984,
    "fork": false,
    "archived": false,
@@ -1400,7 +1400,7 @@
    "default_branch": "main",
    "license": "Apache-2.0",
    "created_at": "2026-09-13T21:25:08Z",
-   "pushed_at": "2027-01-01T08:37:20Z",
+   "pushed_at": "2027-01-01T11:48:36Z",
    "kind": "starred",
    "upstream": null,
    "source": null,
@@ -1414,7 +1414,7 @@
    "description": "Fix X/Twitter and Bluesky embeds! Use multiple images, videos, polls, translations and more on Discord, Telegram and others",
    "language": "TypeScript",
    "topics": [],
-   "stars": 6816,
+   "stars": 6820,
    "forks_count": 388,
    "fork": false,
    "archived": false,
@@ -1422,7 +1422,7 @@
    "default_branch": "main",
    "license": "MIT",
    "created_at": "2022-07-13T23:59:04Z",
-   "pushed_at": "2027-01-01T06:05:52Z",
+   "pushed_at": "2027-01-01T10:24:16Z",
    "kind": "starred",
    "upstream": null,
    "source": null,
@@ -1454,8 +1454,8 @@
     "vibe-coding",
     "xiaomi"
    ],
-   "stars": 68002,
-   "forks_count": 9117,
+   "stars": 68027,
+   "forks_count": 9122,
    "fork": false,
    "archived": false,
    "private": false,
@@ -1497,8 +1497,8 @@
     "wireguard",
     "zero-trust"
    ],
-   "stars": 2543,
-   "forks_count": 408,
+   "stars": 2553,
+   "forks_count": 410,
    "fork": false,
    "archived": false,
    "private": false,
@@ -1527,8 +1527,8 @@
     "spec",
     "spec-driven"
    ],
-   "stars": 157829,
-   "forks_count": 14145,
+   "stars": 157849,
+   "forks_count": 14147,
    "fork": false,
    "archived": false,
    "private": false,
@@ -1557,15 +1557,15 @@
     "hugo",
     "static-site-generator"
    ],
-   "stars": 91117,
-   "forks_count": 8509,
+   "stars": 91118,
+   "forks_count": 8510,
    "fork": false,
    "archived": false,
    "private": false,
    "default_branch": "master",
    "license": "Apache-2.0",
    "created_at": "2013-07-04T15:26:26Z",
-   "pushed_at": "2027-01-01T08:46:06Z",
+   "pushed_at": "2027-01-01T11:04:56Z",
    "kind": "starred",
    "upstream": null,
    "source": null,
@@ -1579,7 +1579,7 @@
    "description": "A CLI for interacting with Google Colab runtimes",
    "language": "Python",
    "topics": [],
-   "stars": 5435,
+   "stars": 5441,
    "forks_count": 629,
    "fork": false,
    "archived": false,
@@ -1611,8 +1611,8 @@
     "puppeteer",
     "rust"
    ],
-   "stars": 47435,
-   "forks_count": 3911,
+   "stars": 47474,
+   "forks_count": 3914,
    "fork": false,
    "archived": false,
    "private": false,
@@ -1643,8 +1643,8 @@
     "reverse-engineering",
     "security"
    ],
-   "stars": 129800,
-   "forks_count": 11262,
+   "stars": 129808,
+   "forks_count": 11263,
    "fork": false,
    "archived": false,
    "private": false,
@@ -1684,7 +1684,7 @@
     "webcam",
     "webcamera"
    ],
-   "stars": 103683,
+   "stars": 103686,
    "forks_count": 15002,
    "fork": false,
    "archived": false,
@@ -1727,8 +1727,8 @@
     "video-generation",
     "workflow-automation"
    ],
-   "stars": 26054,
-   "forks_count": 4710,
+   "stars": 26063,
+   "forks_count": 4711,
    "fork": false,
    "archived": false,
    "private": false,
@@ -1752,8 +1752,8 @@
     "agentic-aigc",
     "video-generation"
    ],
-   "stars": 13838,
-   "forks_count": 2104,
+   "stars": 13839,
+   "forks_count": 2103,
    "fork": false,
    "archived": false,
    "private": false,
@@ -1794,7 +1794,7 @@
     "termux-hacks",
     "termux-tool"
    ],
-   "stars": 21285,
+   "stars": 21284,
    "forks_count": 2919,
    "fork": false,
    "archived": true,
@@ -1819,7 +1819,7 @@
     "artificial-intelligence",
     "large-language-model"
    ],
-   "stars": 78168,
+   "stars": 78169,
    "forks_count": 10058,
    "fork": false,
    "archived": false,
@@ -2110,7 +2110,7 @@
    "owner": "jw5812018",
    "html_url": "https://github.com/jw5812018/aggregator",
    "description": "One-stop Proxies Crawling and Aggregation Platform",
-   "language": null,
+   "language": "Python",
    "topics": [],
    "stars": 0,
    "forks_count": 0,
@@ -2277,7 +2277,7 @@
    "sync": {
     "status": "behind",
     "ahead_by": 0,
-    "behind_by": 342
+    "behind_by": 343
    },
    "upstream_default_branch": "main",
    "upstream_archived": false
@@ -3881,7 +3881,7 @@
    "sync": {
     "status": "behind",
     "ahead_by": 0,
-    "behind_by": 2
+    "behind_by": 4
    },
    "upstream_default_branch": "main",
    "upstream_archived": false
@@ -4238,7 +4238,7 @@
    "sync": {
     "status": "behind",
     "ahead_by": 0,
-    "behind_by": 35
+    "behind_by": 37
    },
    "upstream_default_branch": "main",
    "upstream_archived": false
@@ -4500,9 +4500,9 @@
    "upstream": "Lee-xeo/Claude-Cage",
    "source": "Lee-xeo/Claude-Cage",
    "sync": {
-    "status": "identical",
+    "status": "behind",
     "ahead_by": 0,
-    "behind_by": 0
+    "behind_by": 6
    },
    "upstream_default_branch": "main",
    "upstream_archived": false
@@ -5248,7 +5248,7 @@
    "owner": "jw5812018",
    "html_url": "https://github.com/jw5812018/context-mode",
    "description": "AI 编码助手的上下文优化工具，把工具输出沙箱化，最多减少 98% 的 token 占用。",
-   "language": "TypeScript",
+   "language": "JavaScript",
    "topics": [
     "productivity-tools"
    ],
@@ -5861,7 +5861,7 @@
    "sync": {
     "status": "behind",
     "ahead_by": 0,
-    "behind_by": 29
+    "behind_by": 42
    },
    "upstream_default_branch": "main",
    "upstream_archived": false
@@ -5981,7 +5981,7 @@
    "sync": {
     "status": "behind",
     "ahead_by": 0,
-    "behind_by": 127
+    "behind_by": 134
    },
    "upstream_default_branch": "main",
    "upstream_archived": false
@@ -6022,7 +6022,7 @@
    "owner": "jw5812018",
    "html_url": "https://github.com/jw5812018/Des-CTF-Knowledge",
    "description": "2026 版 CTF 知识库：12 类 Web 漏洞深度文章加 1156 篇历年赛题 WP、脚本与 Payload 速查，支持 AI/RAG 检索。",
-   "language": null,
+   "language": "Python",
    "topics": [
     "penetration-testing"
    ],
@@ -6327,9 +6327,9 @@
    "upstream": "Minglink/dsh-infinite-gen-n",
    "source": "Minglink/dsh-infinite-gen-n",
    "sync": {
-    "status": "identical",
+    "status": "behind",
     "ahead_by": 0,
-    "behind_by": 0
+    "behind_by": 1
    },
    "upstream_default_branch": "main",
    "upstream_archived": false
@@ -6413,9 +6413,9 @@
    "upstream": "Ebony-Vinyl/dsh-our-free-model",
    "source": "Ebony-Vinyl/dsh-our-free-model",
    "sync": {
-    "status": "identical",
+    "status": "behind",
     "ahead_by": 0,
-    "behind_by": 0
+    "behind_by": 2
    },
    "upstream_default_branch": "main",
    "upstream_archived": false
@@ -6796,7 +6796,7 @@
    "sync": {
     "status": "behind",
     "ahead_by": 0,
-    "behind_by": 11
+    "behind_by": 14
    },
    "upstream_default_branch": "main",
    "upstream_archived": false
@@ -6976,7 +6976,7 @@
    "sync": {
     "status": "behind",
     "ahead_by": 0,
-    "behind_by": 10
+    "behind_by": 23
    },
    "upstream_default_branch": "main",
    "upstream_archived": false
@@ -7107,7 +7107,7 @@
    "owner": "jw5812018",
    "html_url": "https://github.com/jw5812018/faraday",
    "description": "开源漏洞管理平台，把各类扫描结果集中管理和跟踪。",
-   "language": null,
+   "language": "Python",
    "topics": [
     "penetration-testing"
    ],
@@ -7274,9 +7274,9 @@
    "upstream": "firecrawl/firecrawl",
    "source": "firecrawl/firecrawl",
    "sync": {
-    "status": "identical",
+    "status": "behind",
     "ahead_by": 0,
-    "behind_by": 0
+    "behind_by": 1
    },
    "upstream_default_branch": "main",
    "upstream_archived": false
@@ -7539,9 +7539,9 @@
    "upstream": "tashfeenahmed/freellmapi",
    "source": "tashfeenahmed/freellmapi",
    "sync": {
-    "status": "identical",
+    "status": "behind",
     "ahead_by": 0,
-    "behind_by": 0
+    "behind_by": 1
    },
    "upstream_default_branch": "main",
    "upstream_archived": false
@@ -7571,7 +7571,7 @@
    "sync": {
     "status": "behind",
     "ahead_by": 0,
-    "behind_by": 2
+    "behind_by": 6
    },
    "upstream_default_branch": "main",
    "upstream_archived": false
@@ -7627,9 +7627,9 @@
    "upstream": "FxEmbed/FxEmbed",
    "source": "FxEmbed/FxEmbed",
    "sync": {
-    "status": "identical",
+    "status": "behind",
     "ahead_by": 0,
-    "behind_by": 0
+    "behind_by": 1
    },
    "upstream_default_branch": "main",
    "upstream_archived": false
@@ -7715,9 +7715,9 @@
    "upstream": "mingzi206-gh/GemBridge",
    "source": "mingzi206-gh/GemBridge",
    "sync": {
-    "status": "identical",
+    "status": "behind",
     "ahead_by": 0,
-    "behind_by": 0
+    "behind_by": 1
    },
    "upstream_default_branch": "main",
    "upstream_archived": false
@@ -7983,7 +7983,7 @@
    "sync": {
     "status": "behind",
     "ahead_by": 0,
-    "behind_by": 54
+    "behind_by": 60
    },
    "upstream_default_branch": "main",
    "upstream_archived": false
@@ -8779,7 +8779,7 @@
    "sync": {
     "status": "behind",
     "ahead_by": 0,
-    "behind_by": 17
+    "behind_by": 20
    },
    "upstream_default_branch": "main",
    "upstream_archived": false
@@ -8869,7 +8869,7 @@
    "sync": {
     "status": "behind",
     "ahead_by": 0,
-    "behind_by": 3
+    "behind_by": 6
    },
    "upstream_default_branch": "main",
    "upstream_archived": false
@@ -9346,6 +9346,34 @@
    "upstream_archived": false
   },
   {
+   "full_name": "jw5812018/komi-store",
+   "name": "komi-store",
+   "owner": "jw5812018",
+   "html_url": "https://github.com/jw5812018/komi-store",
+   "description": "🩵 A free, open-source app store for developers' releases on GitHub, Codeberg & Forgejo — browse, discover, and install apps with one click. Formerly GitHub Store.",
+   "language": null,
+   "topics": [],
+   "stars": 0,
+   "forks_count": 0,
+   "fork": true,
+   "archived": false,
+   "private": false,
+   "default_branch": "main",
+   "license": "Apache-2.0",
+   "created_at": "2027-01-01T11:53:51Z",
+   "pushed_at": "2027-01-01T10:28:05Z",
+   "kind": "fork",
+   "upstream": "komi-store/komi-store",
+   "source": "komi-store/komi-store",
+   "sync": {
+    "status": "identical",
+    "ahead_by": 0,
+    "behind_by": 0
+   },
+   "upstream_default_branch": "main",
+   "upstream_archived": false
+  },
+  {
    "full_name": "jw5812018/Labyrinth",
    "name": "Labyrinth",
    "owner": "jw5812018",
@@ -9604,9 +9632,9 @@
    "upstream": "cheng8214/LenoMusic",
    "source": "cheng8214/LenoMusic",
    "sync": {
-    "status": "identical",
+    "status": "behind",
     "ahead_by": 0,
-    "behind_by": 0
+    "behind_by": 17
    },
    "upstream_default_branch": "main",
    "upstream_archived": false
@@ -9752,9 +9780,9 @@
    "upstream": "BerriAI/litellm",
    "source": "BerriAI/litellm",
    "sync": {
-    "status": "identical",
+    "status": "behind",
     "ahead_by": 0,
-    "behind_by": 0
+    "behind_by": 9
    },
    "upstream_default_branch": "main",
    "upstream_archived": false
@@ -10232,7 +10260,7 @@
    "sync": {
     "status": "behind",
     "ahead_by": 0,
-    "behind_by": 19
+    "behind_by": 31
    },
    "upstream_default_branch": "main",
    "upstream_archived": false
@@ -10732,7 +10760,7 @@
    "sync": {
     "status": "behind",
     "ahead_by": 0,
-    "behind_by": 22
+    "behind_by": 27
    },
    "upstream_default_branch": "main",
    "upstream_archived": false
@@ -11110,7 +11138,7 @@
    "sync": {
     "status": "behind",
     "ahead_by": 0,
-    "behind_by": 23
+    "behind_by": 28
    },
    "upstream_default_branch": "develop",
    "upstream_archived": false
@@ -11761,9 +11789,9 @@
    "upstream": "alibaba/open-code-review",
    "source": "alibaba/open-code-review",
    "sync": {
-    "status": "identical",
+    "status": "behind",
     "ahead_by": 0,
-    "behind_by": 0
+    "behind_by": 1
    },
    "upstream_default_branch": "main",
    "upstream_archived": false
@@ -11883,7 +11911,7 @@
    "sync": {
     "status": "behind",
     "ahead_by": 0,
-    "behind_by": 61
+    "behind_by": 90
    },
    "upstream_default_branch": "main",
    "upstream_archived": false
@@ -11943,7 +11971,7 @@
    "sync": {
     "status": "behind",
     "ahead_by": 0,
-    "behind_by": 134
+    "behind_by": 175
    },
    "upstream_default_branch": "main",
    "upstream_archived": false
@@ -11973,7 +12001,7 @@
    "sync": {
     "status": "behind",
     "ahead_by": 0,
-    "behind_by": 14
+    "behind_by": 16
    },
    "upstream_default_branch": "dev",
    "upstream_archived": false
@@ -12116,7 +12144,7 @@
    "default_branch": "main",
    "license": "MIT",
    "created_at": "2026-09-23T14:05:51Z",
-   "pushed_at": "2027-01-01T04:40:26Z",
+   "pushed_at": "2027-01-01T11:54:09Z",
    "kind": "fork",
    "upstream": "THU-MAIC/OpenMAIC",
    "source": "THU-MAIC/OpenMAIC",
@@ -12331,7 +12359,7 @@
    "sync": {
     "status": "behind",
     "ahead_by": 0,
-    "behind_by": 336
+    "behind_by": 481
    },
    "upstream_default_branch": "main",
    "upstream_archived": false
@@ -12569,9 +12597,9 @@
    "upstream": "s0ld13rr/pentestcode",
    "source": "s0ld13rr/pentestcode",
    "sync": {
-    "status": "identical",
+    "status": "behind",
     "ahead_by": 0,
-    "behind_by": 0
+    "behind_by": 5
    },
    "upstream_default_branch": "main",
    "upstream_archived": false
@@ -12751,7 +12779,7 @@
    "sync": {
     "status": "behind",
     "ahead_by": 0,
-    "behind_by": 2
+    "behind_by": 43
    },
    "upstream_default_branch": "main",
    "upstream_archived": false
@@ -13076,7 +13104,7 @@
    "sync": {
     "status": "behind",
     "ahead_by": 0,
-    "behind_by": 15
+    "behind_by": 16
    },
    "upstream_default_branch": "main",
    "upstream_archived": false
@@ -13480,7 +13508,7 @@
    "default_branch": "main",
    "license": null,
    "created_at": "2027-01-01T03:58:08Z",
-   "pushed_at": "2027-01-01T05:42:04Z",
+   "pushed_at": "2027-01-01T11:50:24Z",
    "kind": "own",
    "upstream": null,
    "source": null,
@@ -13648,9 +13676,9 @@
    "upstream": "ruvnet/ruflo",
    "source": "ruvnet/ruflo",
    "sync": {
-    "status": "identical",
+    "status": "behind",
     "ahead_by": 0,
-    "behind_by": 0
+    "behind_by": 6
    },
    "upstream_default_branch": "main",
    "upstream_archived": false
@@ -15009,7 +15037,7 @@
    "sync": {
     "status": "behind",
     "ahead_by": 0,
-    "behind_by": 4
+    "behind_by": 46
    },
    "upstream_default_branch": "main",
    "upstream_archived": false
@@ -15249,7 +15277,7 @@
    "sync": {
     "status": "behind",
     "ahead_by": 0,
-    "behind_by": 82
+    "behind_by": 106
    },
    "upstream_default_branch": "main",
    "upstream_archived": false
@@ -15543,9 +15571,9 @@
    "upstream": "HKUDS/VideoAgent",
    "source": "HKUDS/VideoAgent",
    "sync": {
-    "status": "identical",
+    "status": "behind",
     "ahead_by": 0,
-    "behind_by": 0
+    "behind_by": 5
    },
    "upstream_default_branch": "main",
    "upstream_archived": false
@@ -16142,7 +16170,7 @@
    "sync": {
     "status": "behind",
     "ahead_by": 0,
-    "behind_by": 17
+    "behind_by": 23
    },
    "upstream_default_branch": "main",
    "upstream_archived": false
@@ -16635,8 +16663,8 @@
     "security-testing",
     "security-tools"
    ],
-   "stars": 56163,
-   "forks_count": 6625,
+   "stars": 56199,
+   "forks_count": 6628,
    "fork": false,
    "archived": false,
    "private": false,
@@ -16669,8 +16697,8 @@
     "purge-community",
     "rollback"
    ],
-   "stars": 23784,
-   "forks_count": 6654,
+   "stars": 23813,
+   "forks_count": 6658,
    "fork": false,
    "archived": false,
    "private": false,
@@ -16704,8 +16732,8 @@
     "self-hosted",
     "typescript"
    ],
-   "stars": 12743,
-   "forks_count": 2885,
+   "stars": 12745,
+   "forks_count": 2886,
    "fork": false,
    "archived": false,
    "private": false,
@@ -16731,7 +16759,7 @@
     "video-editing",
     "video-generation"
    ],
-   "stars": 19991,
+   "stars": 19993,
    "forks_count": 2103,
    "fork": false,
    "archived": false,
@@ -16767,15 +16795,15 @@
     "palantir",
     "situation"
    ],
-   "stars": 96697,
-   "forks_count": 14822,
+   "stars": 96708,
+   "forks_count": 14824,
    "fork": false,
    "archived": false,
    "private": false,
    "default_branch": "main",
    "license": "AGPL-3.0",
    "created_at": "2026-01-08T17:26:06Z",
-   "pushed_at": "2027-01-01T09:38:15Z",
+   "pushed_at": "2027-01-01T12:01:00Z",
    "kind": "starred",
    "upstream": null,
    "source": null,
@@ -16826,7 +16854,7 @@
     "moxt",
     "svg"
    ],
-   "stars": 7301,
+   "stars": 7303,
    "forks_count": 438,
    "fork": false,
    "archived": false,
@@ -16869,8 +16897,8 @@
     "video-production",
     "webgl"
    ],
-   "stars": 34976,
-   "forks_count": 4647,
+   "stars": 34998,
+   "forks_count": 4651,
    "fork": false,
    "archived": false,
    "private": false,
@@ -16908,7 +16936,7 @@
     "windows"
    ],
    "stars": 54871,
-   "forks_count": 6153,
+   "forks_count": 6154,
    "fork": false,
    "archived": false,
    "private": false,
@@ -16929,7 +16957,7 @@
    "description": "画风志 Frame Atlas · Hailey 的 AI 视频审美图鉴。两辑共 32 种画风、33 张参考图、103 组创作提示词与 13 条动态建议。",
    "language": "JavaScript",
    "topics": [],
-   "stars": 578,
+   "stars": 588,
    "forks_count": 75,
    "fork": false,
    "archived": false,
@@ -16955,7 +16983,7 @@
     "ltx",
     "ltx-2"
    ],
-   "stars": 10897,
+   "stars": 10898,
    "forks_count": 1776,
    "fork": false,
    "archived": false,
@@ -16990,7 +17018,7 @@
     "short-video",
     "video-generation"
    ],
-   "stars": 1317,
+   "stars": 1319,
    "forks_count": 217,
    "fork": false,
    "archived": false,
@@ -17045,8 +17073,8 @@
     "nlp",
     "rnn"
    ],
-   "stars": 72381,
-   "forks_count": 14207,
+   "stars": 72379,
+   "forks_count": 14209,
    "fork": false,
    "archived": false,
    "private": false,
@@ -17067,7 +17095,7 @@
    "description": "Open-Source Frontier Voice AI",
    "language": "Python",
    "topics": [],
-   "stars": 57997,
+   "stars": 57998,
    "forks_count": 6546,
    "fork": false,
    "archived": false,
@@ -17123,8 +17151,8 @@
     "self-hosted",
     "typescript"
    ],
-   "stars": 33813,
-   "forks_count": 4924,
+   "stars": 33832,
+   "forks_count": 4925,
    "fork": false,
    "archived": false,
    "private": false,
@@ -17166,8 +17194,8 @@
     "touhou",
     "typescript"
    ],
-   "stars": 518716,
-   "forks_count": 122459,
+   "stars": 518822,
+   "forks_count": 122472,
    "fork": false,
    "archived": false,
    "private": false,
@@ -17207,7 +17235,7 @@
     "tts"
    ],
    "stars": 51260,
-   "forks_count": 4768,
+   "forks_count": 4769,
    "fork": false,
    "archived": false,
    "private": false,
@@ -17249,7 +17277,7 @@
     "twitter",
     "youtube"
    ],
-   "stars": 89242,
+   "stars": 89256,
    "forks_count": 7965,
    "fork": false,
    "archived": false,
@@ -17316,8 +17344,8 @@
     "reverse-engineering",
     "software-analysis"
    ],
-   "stars": 104586,
-   "forks_count": 12049,
+   "stars": 104596,
+   "forks_count": 12052,
    "fork": false,
    "archived": false,
    "private": false,
@@ -17380,8 +17408,8 @@
     "security-tools",
     "skill"
    ],
-   "stars": 4139,
-   "forks_count": 592,
+   "stars": 4140,
+   "forks_count": 591,
    "fork": false,
    "archived": false,
    "private": false,
@@ -17422,8 +17450,8 @@
     "uikit",
     "windsurf-ai"
    ],
-   "stars": 177590,
-   "forks_count": 18331,
+   "stars": 177652,
+   "forks_count": 18335,
    "fork": false,
    "archived": false,
    "private": false,
@@ -17444,8 +17472,8 @@
    "description": "Big AI models on any consumer hardware: one-click install for Windows / Linux / Mac. Strata inference engine supports all Intel, AMD, Nvidia and Apple hardware.",
    "language": "C++",
    "topics": [],
-   "stars": 72595,
-   "forks_count": 8166,
+   "stars": 72633,
+   "forks_count": 8172,
    "fork": false,
    "archived": false,
    "private": false,
@@ -17480,15 +17508,15 @@
     "nous-research",
     "openai"
    ],
-   "stars": 278648,
-   "forks_count": 64074,
+   "stars": 278665,
+   "forks_count": 64080,
    "fork": false,
    "archived": false,
    "private": false,
    "default_branch": "main",
    "license": "NOASSERTION",
    "created_at": "2025-07-22T22:22:28Z",
-   "pushed_at": "2027-01-01T09:53:43Z",
+   "pushed_at": "2027-01-01T10:38:04Z",
    "kind": "starred",
    "upstream": null,
    "source": null,
@@ -17562,8 +17590,8 @@
    "description": "Beautiful, Modern & Opinionated Linux",
    "language": "Shell",
    "topics": [],
-   "stars": 49292,
-   "forks_count": 6920,
+   "stars": 49294,
+   "forks_count": 6922,
    "fork": false,
    "archived": false,
    "private": false,
@@ -17584,8 +17612,8 @@
    "description": "Coding agent that runs in your terminal",
    "language": "Rust",
    "topics": [],
-   "stars": 140917,
-   "forks_count": 22343,
+   "stars": 140928,
+   "forks_count": 22346,
    "fork": false,
    "archived": false,
    "private": false,
@@ -17625,15 +17653,15 @@
     "wps",
     "xlsx"
    ],
-   "stars": 90832,
-   "forks_count": 7293,
+   "stars": 90875,
+   "forks_count": 7298,
    "fork": false,
    "archived": false,
    "private": false,
    "default_branch": "master",
    "license": "NOASSERTION",
    "created_at": "2024-02-29T08:52:34Z",
-   "pushed_at": "2027-01-01T09:20:46Z",
+   "pushed_at": "2027-01-01T10:59:03Z",
    "kind": "starred",
    "upstream": null,
    "source": null,
@@ -17648,7 +17676,7 @@
    "language": "Swift",
    "topics": [],
    "stars": 6917,
-   "forks_count": 947,
+   "forks_count": 948,
    "fork": false,
    "archived": false,
    "private": false,
@@ -17689,8 +17717,8 @@
     "video-generation",
     "video-production"
    ],
-   "stars": 92355,
-   "forks_count": 12654,
+   "stars": 92379,
+   "forks_count": 12656,
    "fork": false,
    "archived": false,
    "private": false,
@@ -17732,8 +17760,8 @@
     "planning",
     "session-recovery"
    ],
-   "stars": 28909,
-   "forks_count": 2390,
+   "stars": 28911,
+   "forks_count": 2391,
    "fork": false,
    "archived": false,
    "private": false,
@@ -17772,8 +17800,8 @@
     "xiaohongshu",
     "youtube-transcript"
    ],
-   "stars": 131926,
-   "forks_count": 11843,
+   "stars": 131966,
+   "forks_count": 11848,
    "fork": false,
    "archived": false,
    "private": false,
@@ -17799,8 +17827,8 @@
     "computer-science",
     "courses"
    ],
-   "stars": 74081,
-   "forks_count": 8466,
+   "stars": 74084,
+   "forks_count": 8465,
    "fork": false,
    "archived": false,
    "private": false,
@@ -17840,8 +17868,8 @@
     "testing",
     "vulnerability-scanners"
    ],
-   "stars": 29110,
-   "forks_count": 3247,
+   "stars": 29113,
+   "forks_count": 3249,
    "fork": false,
    "archived": false,
    "private": false,
@@ -17893,8 +17921,8 @@
     "magicos",
     "originos"
    ],
-   "stars": 10096,
-   "forks_count": 827,
+   "stars": 10100,
+   "forks_count": 826,
    "fork": false,
    "archived": false,
    "private": false,
@@ -17954,7 +17982,7 @@
    "description": "Fast and powerful video editing for Mac",
    "language": "Swift",
    "topics": [],
-   "stars": 3694,
+   "stars": 3695,
    "forks_count": 467,
    "fork": false,
    "archived": false,
@@ -17996,7 +18024,7 @@
     "video-processing",
     "yolo"
    ],
-   "stars": 52387,
+   "stars": 52388,
    "forks_count": 5084,
    "fork": false,
    "archived": false,
@@ -18066,7 +18094,7 @@
     "i18n"
    ],
    "stars": 4708,
-   "forks_count": 2712,
+   "forks_count": 2716,
    "fork": false,
    "archived": false,
    "private": false,
@@ -18103,7 +18131,7 @@
     "security-automation",
     "security-testing"
    ],
-   "stars": 1465,
+   "stars": 1466,
    "forks_count": 265,
    "fork": false,
    "archived": false,
@@ -18111,7 +18139,7 @@
    "default_branch": "main",
    "license": "MIT",
    "created_at": "2026-07-08T08:22:01Z",
-   "pushed_at": "2026-12-28T08:49:39Z",
+   "pushed_at": "2027-01-01T10:32:17Z",
    "kind": "starred",
    "upstream": null,
    "source": null,
@@ -18168,7 +18196,7 @@
    "description": "Inference code for MAGI-2, an open-weight audio-video generation model (T2V, I2V, R2V)",
    "language": "Python",
    "topics": [],
-   "stars": 834,
+   "stars": 838,
    "forks_count": 76,
    "fork": false,
    "archived": false,
@@ -18231,15 +18259,15 @@
     "sherlock",
     "tools"
    ],
-   "stars": 124906,
-   "forks_count": 14094,
+   "stars": 124913,
+   "forks_count": 14096,
    "fork": false,
    "archived": false,
    "private": false,
    "default_branch": "master",
    "license": "MIT",
    "created_at": "2018-12-24T14:30:48Z",
-   "pushed_at": "2027-01-01T05:13:24Z",
+   "pushed_at": "2027-01-01T11:12:41Z",
    "kind": "starred",
    "upstream": null,
    "source": null,
@@ -18259,8 +18287,8 @@
     "resources",
     "unicorns"
    ],
-   "stars": 562199,
-   "forks_count": 39470,
+   "stars": 562253,
+   "forks_count": 39473,
    "fork": false,
    "archived": false,
    "private": false,
@@ -18328,7 +18356,7 @@
     "dsh-plugin",
     "tooling"
    ],
-   "stars": 2674,
+   "stars": 2676,
    "forks_count": 144,
    "fork": false,
    "archived": false,
@@ -18357,7 +18385,7 @@
     "redteam-tools",
     "skills"
    ],
-   "stars": 13768,
+   "stars": 13770,
    "forks_count": 2008,
    "fork": false,
    "archived": false,
@@ -18416,7 +18444,7 @@
     "filmmaking",
     "imagegeneration"
    ],
-   "stars": 44755,
+   "stars": 44759,
    "forks_count": 6721,
    "fork": false,
    "archived": false,
@@ -18438,8 +18466,8 @@
    "description": "Craft Anything: understand how any software works, and craft your own.",
    "language": "Rust",
    "topics": [],
-   "stars": 57932,
-   "forks_count": 11255,
+   "stars": 57963,
+   "forks_count": 11257,
    "fork": false,
    "archived": false,
    "private": false,
@@ -18496,8 +18524,8 @@
     "text-to-video",
     "video-generation"
    ],
-   "stars": 1304,
-   "forks_count": 117,
+   "stars": 1309,
+   "forks_count": 118,
    "fork": false,
    "archived": false,
    "private": false,
@@ -18524,8 +18552,8 @@
     "terminal",
     "termux"
    ],
-   "stars": 68369,
-   "forks_count": 8960,
+   "stars": 68377,
+   "forks_count": 8961,
    "fork": false,
    "archived": false,
    "private": false,
@@ -18578,15 +18606,15 @@
     "python",
     "webhook"
    ],
-   "stars": 25091,
-   "forks_count": 3216,
+   "stars": 25119,
+   "forks_count": 3219,
    "fork": false,
    "archived": false,
    "private": false,
    "default_branch": "main",
    "license": "MIT",
    "created_at": "2026-02-20T08:22:45Z",
-   "pushed_at": "2027-01-01T07:27:17Z",
+   "pushed_at": "2027-01-01T10:08:34Z",
    "kind": "starred",
    "upstream": null,
    "source": null,
@@ -18600,8 +18628,8 @@
    "description": "LIST OF ALL MY JAILBREAKS",
    "language": null,
    "topics": [],
-   "stars": 33714,
-   "forks_count": 6938,
+   "stars": 33725,
+   "forks_count": 6939,
    "fork": false,
    "archived": false,
    "private": false,
@@ -18642,8 +18670,8 @@
     "security-researchers",
     "sysops"
    ],
-   "stars": 270730,
-   "forks_count": 15258,
+   "stars": 270762,
+   "forks_count": 15260,
    "fork": false,
    "archived": false,
    "private": false,
@@ -18685,8 +18713,8 @@
     "security",
     "security-automation"
    ],
-   "stars": 83724,
-   "forks_count": 9974,
+   "stars": 83739,
+   "forks_count": 9980,
    "fork": false,
    "archived": false,
    "private": false,
@@ -18722,7 +18750,7 @@
     "video-generation",
     "video-production"
    ],
-   "stars": 30198,
+   "stars": 30213,
    "forks_count": 2777,
    "fork": false,
    "archived": false,
@@ -18757,8 +18785,8 @@
     "openclaw",
     "openclaw-skills"
    ],
-   "stars": 54553,
-   "forks_count": 5125,
+   "stars": 54551,
+   "forks_count": 5126,
    "fork": false,
    "archived": false,
    "private": false,
@@ -18779,7 +18807,7 @@
    "description": "SpaceXAI's coding agent harness and TUI. Fullscreen, mouse interactive, extensible.",
    "language": "Rust",
    "topics": [],
-   "stars": 28498,
+   "stars": 28499,
    "forks_count": 5335,
    "fork": false,
    "archived": false,
@@ -18888,15 +18916,15 @@
     "macos",
     "windows"
    ],
-   "stars": 54129,
-   "forks_count": 5195,
+   "stars": 54143,
+   "forks_count": 5200,
    "fork": false,
    "archived": false,
    "private": false,
    "default_branch": "main",
    "license": "MIT",
    "created_at": "2026-09-23T16:22:35Z",
-   "pushed_at": "2027-01-01T09:26:50Z",
+   "pushed_at": "2027-01-01T12:11:56Z",
    "kind": "starred",
    "upstream": null,
    "source": null,
@@ -18910,7 +18938,7 @@
    "description": "黄油网址整理",
    "language": null,
    "topics": [],
-   "stars": 3203,
+   "stars": 3205,
    "forks_count": 182,
    "fork": false,
    "archived": false,
@@ -18950,7 +18978,7 @@
     "xss-attacks",
     "xss-detection"
    ],
-   "stars": 83027,
+   "stars": 83029,
    "forks_count": 9376,
    "fork": false,
    "archived": false,
@@ -18975,7 +19003,7 @@
     "agent",
     "phone-use-agent"
    ],
-   "stars": 26884,
+   "stars": 26883,
    "forks_count": 4083,
    "fork": false,
    "archived": false,
@@ -19048,7 +19076,7 @@
     "personal-agent",
     "skills"
    ],
-   "stars": 48658,
+   "stars": 48661,
    "forks_count": 10554,
    "fork": false,
    "archived": false,
@@ -19078,7 +19106,7 @@
     "sag-wiki",
     "wiki"
    ],
-   "stars": 2361,
+   "stars": 2363,
    "forks_count": 251,
    "fork": false,
    "archived": false,
