@@ -1,13 +1,14 @@
 name: 同步安全 fork
 # 只手动触发。同步范围 = data/safe_allowlist.txt（jojo 批准清单）
 # ∩ data/report.json 的 safe_to_sync（纯落后、无自有提交），冲突跳过不强推。
-# 需要仓库 Secret：SYNC_TOKEN = fine-grained PAT，
-# 仓库范围 All repositories，权限 Contents 读写 + Workflows 读写 + Metadata 只读。
+# 需要仓库 Secret SYNC_TOKEN（fine-grained PAT，All repositories，
+# Contents 读写 + Workflows 读写 + Metadata 只读）。
+# 不用任何外部 action（仓库 Actions 策略限制），纯 shell 完成。
 on:
   workflow_dispatch:
 
 permissions:
-  contents: write # 同步后把刷新过的索引提交回本仓库
+  contents: write
 
 concurrency: sync-forks
 
@@ -16,22 +17,16 @@ jobs:
     runs-on: ubuntu-latest
     timeout-minutes: 60
     steps:
-      - uses: actions/checkout@v4
-      - uses: actions/setup-python@v5
-        with:
-          python-version: "3.12"
-      - name: 批量同步批准清单内的安全 fork
+      - name: 拉取本仓库、同步批准清单内的安全 fork 并刷新索引
         env:
           GITHUB_TOKEN: ${{ secrets.SYNC_TOKEN }}
-        run: python3 scripts/sync_forks.py --apply --allowlist data/safe_allowlist.txt
-      - name: 重新盘点刷新同步状态
-        env:
-          GITHUB_TOKEN: ${{ secrets.SYNC_TOKEN }}
+          GH_TOKEN: ${{ github.token }}
         run: |
+          git clone --depth 1 "https://x-access-token:${GH_TOKEN}@github.com/jw5812018/repo-index.git" work
+          cd work
+          python3 scripts/sync_forks.py --apply --allowlist data/safe_allowlist.txt
           python3 scripts/inventory.py --user jw5812018 --details --compare
           python3 scripts/build_index.py
-      - name: 提交刷新后的索引
-        run: |
           git config user.name "repo-index-bot"
           git config user.email "actions@github.com"
           git add data/repos.json data/report.json README.md docs/index.html

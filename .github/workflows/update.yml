@@ -1,31 +1,30 @@
 name: 更新仓库索引
 # 每周一盘点一次 + 手动触发。只读盘点 + 生成索引，不同步 fork、不改任何仓库。
+# 不用任何外部 action（仓库 Actions 策略限制），纯 shell 完成。
 on:
   schedule:
     - cron: "0 2 * * 1" # UTC 周一 02:00 = 北京时间周一 10:00
   workflow_dispatch:
 
 permissions:
-  contents: write # 只写本索引仓库的 data/ 和 README
+  contents: write
+
+concurrency: update-index
 
 jobs:
   update:
     runs-on: ubuntu-latest
+    timeout-minutes: 60
     steps:
-      - uses: actions/checkout@v4
-      - uses: actions/setup-python@v5
-        with:
-          python-version: "3.12"
-      - name: 盘点（只读）
+      - name: 拉取本仓库、盘点并生成索引
         env:
-          # 公开仓库用默认 token 即可；要含私有 fork 时，在仓库 Secrets 里
-          # 加 INDEX_GITHUB_TOKEN（fine-grained PAT，只读 Metadata/Contents）。
           GITHUB_TOKEN: ${{ secrets.INDEX_GITHUB_TOKEN || github.token }}
-        run: python3 scripts/inventory.py --user jw5812018 --details --compare
-      - name: 生成索引
-        run: python3 scripts/build_index.py
-      - name: 提交变化
+          GH_TOKEN: ${{ github.token }}
         run: |
+          git clone --depth 1 "https://x-access-token:${GH_TOKEN}@github.com/jw5812018/repo-index.git" work
+          cd work
+          python3 scripts/inventory.py --user jw5812018 --details --compare
+          python3 scripts/build_index.py
           git config user.name "repo-index-bot"
           git config user.email "actions@github.com"
           git add data/repos.json data/report.json README.md docs/index.html
