@@ -1,0 +1,33 @@
+name: 更新仓库索引
+# 每周一盘点一次 + 手动触发。只读盘点 + 生成索引，不同步 fork、不改任何仓库。
+on:
+  schedule:
+    - cron: "0 2 * * 1" # UTC 周一 02:00 = 北京时间周一 10:00
+  workflow_dispatch:
+
+permissions:
+  contents: write # 只写本索引仓库的 data/ 和 README
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: 盘点（只读）
+        env:
+          # 公开仓库用默认 token 即可；要含私有 fork 时，在仓库 Secrets 里
+          # 加 INDEX_GITHUB_TOKEN（fine-grained PAT，只读 Metadata/Contents）。
+          GITHUB_TOKEN: ${{ secrets.INDEX_GITHUB_TOKEN || github.token }}
+        run: python3 scripts/inventory.py --user jw5812018 --details --compare
+      - name: 生成索引
+        run: python3 scripts/build_index.py
+      - name: 提交变化
+        run: |
+          git config user.name "repo-index-bot"
+          git config user.email "actions@github.com"
+          git add data/repos.json data/report.json README.md docs/index.html
+          git diff --cached --quiet || git commit -m "索引更新 $(date +%F)"
+          git push
