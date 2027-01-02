@@ -1,11 +1,11 @@
 {
  "user": "jw5812018",
- "generated_at": "2027-01-01T13:41:55Z",
+ "generated_at": "2027-01-02T11:51:01Z",
  "counts": {
-  "total": 637,
-  "fork": 495,
+  "total": 646,
+  "fork": 499,
   "own": 3,
-  "starred_only": 139
+  "starred_only": 144
  },
  "repos": [
   {
@@ -37,8 +37,8 @@
     "pentesting",
     "pentesting-tools"
    ],
-   "stars": 17607,
-   "forks_count": 3580,
+   "stars": 17709,
+   "forks_count": 3604,
    "fork": false,
    "archived": false,
    "private": false,
@@ -81,7 +81,7 @@
    "description": "",
    "language": "Python",
    "topics": [],
-   "stars": 23273,
+   "stars": 23271,
    "forks_count": 2428,
    "fork": false,
    "archived": false,
@@ -108,8 +108,8 @@
     "hellogithub",
     "python"
    ],
-   "stars": 200079,
-   "forks_count": 13650,
+   "stars": 200309,
+   "forks_count": 13651,
    "fork": false,
    "archived": false,
    "private": false,
@@ -160,7 +160,7 @@
     "pypi-package",
     "revchatgpt"
    ],
-   "stars": 28107,
+   "stars": 28108,
    "forks_count": 4362,
    "fork": false,
    "archived": true,
@@ -257,8 +257,8 @@
     "ansible",
     "python"
    ],
-   "stars": 72279,
-   "forks_count": 24347,
+   "stars": 72307,
+   "forks_count": 24348,
    "fork": false,
    "archived": false,
    "private": false,
@@ -284,7 +284,7 @@
     "pentesting",
     "python"
    ],
-   "stars": 11524,
+   "stars": 11529,
    "forks_count": 1625,
    "fork": false,
    "archived": false,
@@ -315,7 +315,7 @@
     "web-search",
     "websearch"
    ],
-   "stars": 6980,
+   "stars": 6981,
    "forks_count": 413,
    "fork": false,
    "archived": false,
@@ -345,8 +345,8 @@
     "osint",
     "osint-tool"
    ],
-   "stars": 8694,
-   "forks_count": 1665,
+   "stars": 8705,
+   "forks_count": 1663,
    "fork": false,
    "archived": false,
    "private": false,
@@ -425,8 +425,8 @@
     "system-prompt",
     "system-prompts"
    ],
-   "stars": 75789,
-   "forks_count": 12265,
+   "stars": 75833,
+   "forks_count": 12272,
    "fork": false,
    "archived": false,
    "private": false,
@@ -454,15 +454,15 @@
     "golang-library",
     "hacktoberfest"
    ],
-   "stars": 203304,
-   "forks_count": 13928,
+   "stars": 203499,
+   "forks_count": 13939,
    "fork": false,
    "archived": false,
    "private": false,
    "default_branch": "main",
    "license": "MIT",
    "created_at": "2014-07-06T13:42:15Z",
-   "pushed_at": "2026-12-31T23:25:33Z",
+   "pushed_at": "2027-01-02T11:21:56Z",
    "kind": "starred",
    "upstream": null,
    "source": null,
@@ -485,8 +485,8 @@
     "self-hosted",
     "selfhosted"
    ],
-   "stars": 352116,
-   "forks_count": 16339,
+   "stars": 352400,
+   "forks_count": 16343,
    "fork": false,
    "archived": false,
    "private": false,
@@ -528,15 +528,15 @@
     "security-automation",
     "typescript"
    ],
-   "stars": 61429,
-   "forks_count": 22192,
+   "stars": 62257,
+   "forks_count": 22489,
    "fork": false,
    "archived": false,
    "private": false,
    "default_branch": "main",
    "license": "AGPL-3.0",
    "created_at": "2026-10-08T21:14:39Z",
-   "pushed_at": "2027-01-01T13:32:24Z",
+   "pushed_at": "2027-01-02T07:25:00Z",
    "kind": "starred",
    "upstream": null,
    "source": null,
@@ -584,15 +584,15 @@
    "description": "An enhanced tool for CodexApp, striving to make Codex better to use and more comfortable 一个CodexApp的增强工具，努力让Codex和其他 AI Agent变得更好用更舒服",
    "language": "Rust",
    "topics": [],
-   "stars": 34044,
-   "forks_count": 2251,
+   "stars": 34057,
+   "forks_count": 2253,
    "fork": false,
    "archived": false,
    "private": false,
    "default_branch": "main",
    "license": "AGPL-3.0",
    "created_at": "2026-05-06T09:32:49Z",
-   "pushed_at": "2027-01-01T10:24:35Z",
+   "pushed_at": "2027-01-02T11:29:56Z",
    "kind": "starred",
    "upstream": null,
    "source": null,
@@ -620,15 +620,15 @@
     "pentest",
     "pentesting"
    ],
-   "stars": 33601,
-   "forks_count": 5945,
+   "stars": 34712,
+   "forks_count": 6136,
    "fork": false,
    "archived": false,
    "private": false,
    "default_branch": "main",
    "license": "Apache-2.0",
    "created_at": "2025-06-06T12:55:02Z",
-   "pushed_at": "2027-01-01T13:35:06Z",
+   "pushed_at": "2027-01-02T11:43:15Z",
    "kind": "starred",
    "upstream": null,
    "source": null,
@@ -664,14 +664,14 @@
     "threatintel"
    ],
    "stars": 11764,
-   "forks_count": 1150,
+   "forks_count": 1152,
    "fork": false,
    "archived": false,
    "private": false,
    "default_branch": "stable",
    "license": "AGPL-3.0",
    "created_at": "2022-03-12T02:21:59Z",
-   "pushed_at": "2026-12-29T02:48:20Z",
+   "pushed_at": "2027-01-02T00:17:17Z",
    "kind": "starred",
    "upstream": null,
    "source": null,
@@ -689,8 +689,8 @@
     "games",
     "open-source"
    ],
-   "stars": 19280,
-   "forks_count": 1960,
+   "stars": 19285,
+   "forks_count": 1962,
    "fork": false,
    "archived": false,
    "private": false,
@@ -717,8 +717,8 @@
     "digital-human",
     "video-generation"
    ],
-   "stars": 3176,
-   "forks_count": 469,
+   "stars": 3177,
+   "forks_count": 470,
    "fork": false,
    "archived": false,
    "private": false,
@@ -739,8 +739,8 @@
    "description": "Claude Code Dedicated Development Harness - Achieving High-Quality Development Through an Autonomous Plan→Work→Review Cycle",
    "language": "Shell",
    "topics": [],
-   "stars": 3255,
-   "forks_count": 311,
+   "stars": 3254,
+   "forks_count": 310,
    "fork": false,
    "archived": false,
    "private": false,
@@ -761,7 +761,7 @@
    "description": "Council brings Claude Code, Codex and Gemini (via Antigravity) together for second opinions, live discussions, build hand-offs and independent code reviews.",
    "language": "Python",
    "topics": [],
-   "stars": 4075,
+   "stars": 4078,
    "forks_count": 478,
    "fork": false,
    "archived": false,
@@ -835,15 +835,15 @@
    "description": "一个由Leno写的音乐下载软件，支持酷我，酷狗，QQ音乐等无损下载",
    "language": "Python",
    "topics": [],
-   "stars": 3038,
-   "forks_count": 364,
+   "stars": 3757,
+   "forks_count": 434,
    "fork": false,
    "archived": false,
    "private": false,
    "default_branch": "main",
    "license": "Apache-2.0",
    "created_at": "2026-10-08T06:08:09Z",
-   "pushed_at": "2027-01-01T12:58:15Z",
+   "pushed_at": "2027-01-02T11:42:34Z",
    "kind": "starred",
    "upstream": null,
    "source": null,
@@ -857,8 +857,8 @@
    "description": "Bridge local AI coding agents (Claude Code, Cursor, Gemini CLI, Codex) to messaging platforms (Feishu/Lark, DingTalk, Slack, Telegram, Discord, LINE, WeChat Work). Chat with your AI dev assistant from anywhere — no public IP required for most platforms.",
    "language": "Go",
    "topics": [],
-   "stars": 16812,
-   "forks_count": 1896,
+   "stars": 16816,
+   "forks_count": 1899,
    "fork": false,
    "archived": false,
    "private": false,
@@ -882,7 +882,7 @@
     "ai-agents",
     "cloudflare-workers"
    ],
-   "stars": 9929,
+   "stars": 9928,
    "forks_count": 1680,
    "fork": false,
    "archived": false,
@@ -910,8 +910,8 @@
     "vless",
     "vless-ws-tls"
    ],
-   "stars": 51556,
-   "forks_count": 40175,
+   "stars": 51590,
+   "forks_count": 40198,
    "fork": true,
    "archived": false,
    "private": false,
@@ -939,8 +939,8 @@
     "tutorial-exercises",
     "tutorials"
    ],
-   "stars": 572756,
-   "forks_count": 53362,
+   "stars": 573003,
+   "forks_count": 53375,
    "fork": false,
    "archived": false,
    "private": false,
@@ -948,6 +948,28 @@
    "license": null,
    "created_at": "2018-05-09T12:03:18Z",
    "pushed_at": "2026-12-29T09:34:01Z",
+   "kind": "starred",
+   "upstream": null,
+   "source": null,
+   "sync": null
+  },
+  {
+   "full_name": "cokaoolong/LenoMusic",
+   "name": "LenoMusic",
+   "owner": "cokaoolong",
+   "html_url": "https://github.com/cokaoolong/LenoMusic",
+   "description": "简洁的手机音乐播放器，聚合五大音源搜歌、热度排序、多平台歌单导入与歌词同步（Android / iOS / HarmonyOS）",
+   "language": "Java",
+   "topics": [],
+   "stars": 4,
+   "forks_count": 4,
+   "fork": true,
+   "archived": false,
+   "private": false,
+   "default_branch": "main",
+   "license": "Apache-2.0",
+   "created_at": "2027-01-01T21:55:41Z",
+   "pushed_at": "2027-01-02T06:17:09Z",
    "kind": "starred",
    "upstream": null,
    "source": null,
@@ -969,15 +991,37 @@
     "generative-ui",
     "mcp"
    ],
-   "stars": 17214,
-   "forks_count": 2211,
+   "stars": 17249,
+   "forks_count": 2216,
    "fork": false,
    "archived": false,
    "private": false,
    "default_branch": "main",
    "license": "MIT",
    "created_at": "2026-08-17T00:44:59Z",
-   "pushed_at": "2027-01-01T13:35:08Z",
+   "pushed_at": "2027-01-02T11:43:06Z",
+   "kind": "starred",
+   "upstream": null,
+   "source": null,
+   "sync": null
+  },
+  {
+   "full_name": "cursor/plugins",
+   "name": "plugins",
+   "owner": "cursor",
+   "html_url": "https://github.com/cursor/plugins",
+   "description": "Cursor plugin specification and official plugins",
+   "language": "TypeScript",
+   "topics": [],
+   "stars": 34678,
+   "forks_count": 3695,
+   "fork": false,
+   "archived": false,
+   "private": false,
+   "default_branch": "main",
+   "license": null,
+   "created_at": "2026-01-23T01:57:42Z",
+   "pushed_at": "2027-01-02T08:17:48Z",
    "kind": "starred",
    "upstream": null,
    "source": null,
@@ -991,8 +1035,8 @@
    "description": "把 Muse(muse.ai) 逆向封装为 OpenAI 兼容接口，支持对话、文生图、文生视频/图生视频、多账号池轮转与 48h 自动续期。OpenAI-compatible API for Muse.ai with Chat, Image & Video generation.",
    "language": "Python",
    "topics": [],
-   "stars": 2953,
-   "forks_count": 774,
+   "stars": 2968,
+   "forks_count": 777,
    "fork": false,
    "archived": false,
    "private": false,
@@ -1033,15 +1077,15 @@
     "voicestudio",
     "workflow"
    ],
-   "stars": 139131,
-   "forks_count": 15609,
+   "stars": 139560,
+   "forks_count": 15659,
    "fork": false,
    "archived": false,
    "private": false,
    "default_branch": "main",
    "license": "AGPL-3.0",
    "created_at": "2026-04-09T21:40:26Z",
-   "pushed_at": "2027-01-01T12:30:13Z",
+   "pushed_at": "2027-01-02T06:47:31Z",
    "kind": "starred",
    "upstream": null,
    "source": null,
@@ -1076,15 +1120,15 @@
     "qwen",
     "token-saver"
    ],
-   "stars": 33844,
-   "forks_count": 6612,
+   "stars": 33873,
+   "forks_count": 6614,
    "fork": false,
    "archived": false,
    "private": false,
    "default_branch": "master",
    "license": "MIT",
    "created_at": "2026-01-05T02:59:30Z",
-   "pushed_at": "2026-12-31T08:46:11Z",
+   "pushed_at": "2027-01-02T02:03:21Z",
    "kind": "starred",
    "upstream": null,
    "source": null,
@@ -1139,8 +1183,8 @@
     "prompt-engineering",
     "yagni"
    ],
-   "stars": 223523,
-   "forks_count": 13363,
+   "stars": 224184,
+   "forks_count": 13426,
    "fork": false,
    "archived": false,
    "private": false,
@@ -1170,8 +1214,8 @@
     "video-generation",
     "video-synthesis"
    ],
-   "stars": 16996,
-   "forks_count": 2921,
+   "stars": 16998,
+   "forks_count": 2924,
    "fork": false,
    "archived": false,
    "private": false,
@@ -1213,15 +1257,15 @@
     "trae",
     "windows-desktop"
    ],
-   "stars": 104058,
-   "forks_count": 3057,
+   "stars": 104413,
+   "forks_count": 3065,
    "fork": false,
    "archived": false,
    "private": false,
    "default_branch": "main",
    "license": "NOASSERTION",
    "created_at": "2026-09-24T16:17:19Z",
-   "pushed_at": "2027-01-01T10:36:36Z",
+   "pushed_at": "2027-01-02T10:12:39Z",
    "kind": "starred",
    "upstream": null,
    "source": null,
@@ -1256,7 +1300,7 @@
     "tmux",
     "workspace-manager"
    ],
-   "stars": 2623,
+   "stars": 2625,
    "forks_count": 295,
    "fork": false,
    "archived": false,
@@ -1264,7 +1308,7 @@
    "default_branch": "main",
    "license": "NOASSERTION",
    "created_at": "2026-06-15T21:25:13Z",
-   "pushed_at": "2027-01-01T07:20:49Z",
+   "pushed_at": "2027-01-02T06:51:22Z",
    "kind": "starred",
    "upstream": null,
    "source": null,
@@ -1323,7 +1367,7 @@
     "hermes",
     "llm"
    ],
-   "stars": 14727,
+   "stars": 14728,
    "forks_count": 1657,
    "fork": false,
    "archived": false,
@@ -1365,15 +1409,15 @@
     "web-search",
     "webscraping"
    ],
-   "stars": 227848,
-   "forks_count": 11895,
+   "stars": 228841,
+   "forks_count": 11951,
    "fork": false,
    "archived": false,
    "private": false,
    "default_branch": "main",
    "license": "AGPL-3.0",
    "created_at": "2024-04-15T21:02:29Z",
-   "pushed_at": "2027-01-01T13:06:35Z",
+   "pushed_at": "2027-01-02T07:57:04Z",
    "kind": "starred",
    "upstream": null,
    "source": null,
@@ -1392,15 +1436,58 @@
     "minimax-h3",
     "video-generation"
    ],
-   "stars": 6836,
-   "forks_count": 984,
+   "stars": 6867,
+   "forks_count": 987,
    "fork": false,
    "archived": false,
    "private": false,
    "default_branch": "main",
    "license": "Apache-2.0",
    "created_at": "2026-09-13T21:25:08Z",
-   "pushed_at": "2027-01-01T13:29:14Z",
+   "pushed_at": "2027-01-02T11:33:14Z",
+   "kind": "starred",
+   "upstream": null,
+   "source": null,
+   "sync": null
+  },
+  {
+   "full_name": "forgoneops/blood-craft-anything",
+   "name": "blood-craft-anything",
+   "owner": "forgoneops",
+   "html_url": "https://github.com/forgoneops/blood-craft-anything",
+   "description": "BloodCraft Anything v5.0: 104+ pure-Blood RE, security, multi-language port, and headless agent harness tools in one 4.5 MB native binary (Linux, macOS, Windows)",
+   "language": "Shell",
+   "topics": [
+    "ai-agents",
+    "binary-analysis",
+    "blood",
+    "blood-lang",
+    "checksec",
+    "claude-code",
+    "clean-room",
+    "developer-tools",
+    "disassembler",
+    "electron",
+    "elf",
+    "gguf",
+    "mcp",
+    "mcp-server",
+    "reverse-engineering",
+    "sarif",
+    "security",
+    "software-development",
+    "sqlite",
+    "wasm"
+   ],
+   "stars": 266,
+   "forks_count": 28,
+   "fork": false,
+   "archived": false,
+   "private": false,
+   "default_branch": "main",
+   "license": "Apache-2.0",
+   "created_at": "2026-12-30T14:09:41Z",
+   "pushed_at": "2027-01-01T19:20:51Z",
    "kind": "starred",
    "upstream": null,
    "source": null,
@@ -1414,15 +1501,15 @@
    "description": "Fix X/Twitter and Bluesky embeds! Use multiple images, videos, polls, translations and more on Discord, Telegram and others",
    "language": "TypeScript",
    "topics": [],
-   "stars": 6820,
-   "forks_count": 388,
+   "stars": 6834,
+   "forks_count": 391,
    "fork": false,
    "archived": false,
    "private": false,
    "default_branch": "main",
    "license": "MIT",
    "created_at": "2022-07-13T23:59:04Z",
-   "pushed_at": "2027-01-01T10:24:16Z",
+   "pushed_at": "2027-01-01T19:22:05Z",
    "kind": "starred",
    "upstream": null,
    "source": null,
@@ -1454,8 +1541,8 @@
     "vibe-coding",
     "xiaomi"
    ],
-   "stars": 68044,
-   "forks_count": 9124,
+   "stars": 68284,
+   "forks_count": 9155,
    "fork": false,
    "archived": false,
    "private": false,
@@ -1497,15 +1584,15 @@
     "wireguard",
     "zero-trust"
    ],
-   "stars": 2557,
-   "forks_count": 410,
+   "stars": 2631,
+   "forks_count": 422,
    "fork": false,
    "archived": false,
    "private": false,
    "default_branch": "main",
    "license": "MIT",
    "created_at": "2026-07-30T02:47:06Z",
-   "pushed_at": "2027-01-01T04:09:14Z",
+   "pushed_at": "2027-01-02T06:55:17Z",
    "kind": "starred",
    "upstream": null,
    "source": null,
@@ -1527,8 +1614,8 @@
     "spec",
     "spec-driven"
    ],
-   "stars": 157861,
-   "forks_count": 14149,
+   "stars": 157991,
+   "forks_count": 14163,
    "fork": false,
    "archived": false,
    "private": false,
@@ -1557,15 +1644,15 @@
     "hugo",
     "static-site-generator"
    ],
-   "stars": 91118,
-   "forks_count": 8510,
+   "stars": 91120,
+   "forks_count": 8509,
    "fork": false,
    "archived": false,
    "private": false,
    "default_branch": "master",
    "license": "Apache-2.0",
    "created_at": "2013-07-04T15:26:26Z",
-   "pushed_at": "2027-01-01T12:50:37Z",
+   "pushed_at": "2027-01-01T14:41:11Z",
    "kind": "starred",
    "upstream": null,
    "source": null,
@@ -1579,8 +1666,8 @@
    "description": "A CLI for interacting with Google Colab runtimes",
    "language": "Python",
    "topics": [],
-   "stars": 5442,
-   "forks_count": 629,
+   "stars": 5468,
+   "forks_count": 634,
    "fork": false,
    "archived": false,
    "private": false,
@@ -1611,8 +1698,8 @@
     "puppeteer",
     "rust"
    ],
-   "stars": 47504,
-   "forks_count": 3917,
+   "stars": 47846,
+   "forks_count": 3943,
    "fork": false,
    "archived": false,
    "private": false,
@@ -1643,8 +1730,8 @@
     "reverse-engineering",
     "security"
    ],
-   "stars": 129815,
-   "forks_count": 11264,
+   "stars": 129901,
+   "forks_count": 11261,
    "fork": false,
    "archived": false,
    "private": false,
@@ -1684,8 +1771,8 @@
     "webcam",
     "webcamera"
    ],
-   "stars": 103686,
-   "forks_count": 15003,
+   "stars": 103708,
+   "forks_count": 15006,
    "fork": false,
    "archived": false,
    "private": false,
@@ -1727,8 +1814,8 @@
     "video-generation",
     "workflow-automation"
    ],
-   "stars": 26069,
-   "forks_count": 4711,
+   "stars": 26124,
+   "forks_count": 4718,
    "fork": false,
    "archived": false,
    "private": false,
@@ -1752,8 +1839,8 @@
     "agentic-aigc",
     "video-generation"
    ],
-   "stars": 13839,
-   "forks_count": 2104,
+   "stars": 13851,
+   "forks_count": 2107,
    "fork": false,
    "archived": false,
    "private": false,
@@ -1794,7 +1881,7 @@
     "termux-hacks",
     "termux-tool"
    ],
-   "stars": 21284,
+   "stars": 21293,
    "forks_count": 2919,
    "fork": false,
    "archived": true,
@@ -1819,8 +1906,8 @@
     "artificial-intelligence",
     "large-language-model"
    ],
-   "stars": 78170,
-   "forks_count": 10060,
+   "stars": 78187,
+   "forks_count": 10064,
    "fork": false,
    "archived": false,
    "private": false,
@@ -1852,8 +1939,8 @@
     "video-conferencing",
     "webrtc"
    ],
-   "stars": 30528,
-   "forks_count": 8260,
+   "stars": 30532,
+   "forks_count": 8259,
    "fork": false,
    "archived": false,
    "private": false,
@@ -1919,9 +2006,9 @@
    "upstream": "AdverserialAI/adverserial-confidential-kit",
    "source": "AdverserialAI/adverserial-confidential-kit",
    "sync": {
-    "status": "identical",
+    "status": "behind",
     "ahead_by": 0,
-    "behind_by": 0
+    "behind_by": 1
    },
    "upstream_default_branch": "main",
    "upstream_archived": false
@@ -1949,9 +2036,9 @@
    "upstream": "msitarzewski/agency-agents",
    "source": "msitarzewski/agency-agents",
    "sync": {
-    "status": "identical",
+    "status": "behind",
     "ahead_by": 0,
-    "behind_by": 0
+    "behind_by": 8
    },
    "upstream_default_branch": "main",
    "upstream_archived": false
@@ -2157,7 +2244,7 @@
    "sync": {
     "status": "diverged",
     "ahead_by": 1,
-    "behind_by": 1
+    "behind_by": 3
    },
    "upstream_default_branch": "main",
    "upstream_archived": false
@@ -2481,9 +2568,9 @@
    "upstream": "lyogavin/airllm",
    "source": "lyogavin/airllm",
    "sync": {
-    "status": "identical",
+    "status": "behind",
     "ahead_by": 0,
-    "behind_by": 0
+    "behind_by": 1
    },
    "upstream_default_branch": "main",
    "upstream_archived": false
@@ -2669,6 +2756,34 @@
    "upstream_archived": false
   },
   {
+   "full_name": "jw5812018/Anime-Character-AI-Guide",
+   "name": "Anime-Character-AI-Guide",
+   "owner": "jw5812018",
+   "html_url": "https://github.com/jw5812018/Anime-Character-AI-Guide",
+   "description": "A 3D anime character modelling guide and Face Lab fitting toolkit for AI agents.",
+   "language": null,
+   "topics": [],
+   "stars": 0,
+   "forks_count": 0,
+   "fork": true,
+   "archived": false,
+   "private": false,
+   "default_branch": "main",
+   "license": "MIT",
+   "created_at": "2027-01-02T04:07:31Z",
+   "pushed_at": "2026-12-31T22:32:48Z",
+   "kind": "fork",
+   "upstream": "toyxyz/Anime-Character-AI-Guide",
+   "source": "toyxyz/Anime-Character-AI-Guide",
+   "sync": {
+    "status": "identical",
+    "ahead_by": 0,
+    "behind_by": 0
+   },
+   "upstream_default_branch": "main",
+   "upstream_archived": false
+  },
+  {
    "full_name": "jw5812018/ansible",
    "name": "ansible",
    "owner": "jw5812018",
@@ -2751,7 +2866,7 @@
    "sync": {
     "status": "behind",
     "ahead_by": 0,
-    "behind_by": 3
+    "behind_by": 4
    },
    "upstream_default_branch": "main",
    "upstream_archived": false
@@ -3166,7 +3281,7 @@
    "sync": {
     "status": "behind",
     "ahead_by": 0,
-    "behind_by": 9
+    "behind_by": 107
    },
    "upstream_default_branch": "main",
    "upstream_archived": false
@@ -3194,9 +3309,9 @@
    "upstream": "Calcium-Ion/AstrLink",
    "source": "Calcium-Ion/AstrLink",
    "sync": {
-    "status": "identical",
+    "status": "behind",
     "ahead_by": 0,
-    "behind_by": 0
+    "behind_by": 3
    },
    "upstream_default_branch": "main",
    "upstream_archived": false
@@ -3224,9 +3339,9 @@
    "upstream": "Significant-Gravitas/AutoGPT",
    "source": "Significant-Gravitas/AutoGPT",
    "sync": {
-    "status": "identical",
+    "status": "behind",
     "ahead_by": 0,
-    "behind_by": 0
+    "behind_by": 8
    },
    "upstream_default_branch": "master",
    "upstream_archived": false
@@ -3462,9 +3577,9 @@
    "upstream": "jaywcjlove/awesome-mac",
    "source": "jaywcjlove/awesome-mac",
    "sync": {
-    "status": "identical",
+    "status": "behind",
     "ahead_by": 0,
-    "behind_by": 0
+    "behind_by": 21
    },
    "upstream_default_branch": "master",
    "upstream_archived": false
@@ -3582,9 +3697,9 @@
    "upstream": "vinta/awesome-python",
    "source": "vinta/awesome-python",
    "sync": {
-    "status": "identical",
+    "status": "behind",
     "ahead_by": 0,
-    "behind_by": 0
+    "behind_by": 25
    },
    "upstream_default_branch": "master",
    "upstream_archived": false
@@ -3798,6 +3913,34 @@
    "upstream_archived": false
   },
   {
+   "full_name": "jw5812018/blood-craft-anything",
+   "name": "blood-craft-anything",
+   "owner": "jw5812018",
+   "html_url": "https://github.com/jw5812018/blood-craft-anything",
+   "description": "BloodCraft Anything v5.0: 104+ pure-Blood RE, security, multi-language port, and headless agent harness tools in one 4.5 MB native binary (Linux, macOS, Windows)",
+   "language": null,
+   "topics": [],
+   "stars": 0,
+   "forks_count": 0,
+   "fork": true,
+   "archived": false,
+   "private": false,
+   "default_branch": "main",
+   "license": "Apache-2.0",
+   "created_at": "2027-01-02T03:54:35Z",
+   "pushed_at": "2027-01-01T19:20:51Z",
+   "kind": "fork",
+   "upstream": "forgoneops/blood-craft-anything",
+   "source": "forgoneops/blood-craft-anything",
+   "sync": {
+    "status": "identical",
+    "ahead_by": 0,
+    "behind_by": 0
+   },
+   "upstream_default_branch": "main",
+   "upstream_archived": false
+  },
+  {
    "full_name": "jw5812018/BlueTeam-Tools",
    "name": "BlueTeam-Tools",
    "owner": "jw5812018",
@@ -3879,9 +4022,9 @@
    "upstream": "Homebrew/BrewUI",
    "source": "Homebrew/BrewUI",
    "sync": {
-    "status": "identical",
+    "status": "behind",
     "ahead_by": 0,
-    "behind_by": 0
+    "behind_by": 5
    },
    "upstream_default_branch": "main",
    "upstream_archived": false
@@ -3909,9 +4052,9 @@
    "upstream": "lightpanda-io/browser",
    "source": "lightpanda-io/browser",
    "sync": {
-    "status": "identical",
+    "status": "behind",
     "ahead_by": 0,
-    "behind_by": 0
+    "behind_by": 35
    },
    "upstream_default_branch": "main",
    "upstream_archived": false
@@ -4206,9 +4349,9 @@
    "upstream": "NanmiCoder/cc-haha",
    "source": "NanmiCoder/cc-haha",
    "sync": {
-    "status": "identical",
+    "status": "behind",
     "ahead_by": 0,
-    "behind_by": 0
+    "behind_by": 2
    },
    "upstream_default_branch": "main",
    "upstream_archived": false
@@ -4236,9 +4379,9 @@
    "upstream": "farion1231/cc-switch",
    "source": "farion1231/cc-switch",
    "sync": {
-    "status": "identical",
+    "status": "behind",
     "ahead_by": 0,
-    "behind_by": 0
+    "behind_by": 9
    },
    "upstream_default_branch": "main",
    "upstream_archived": false
@@ -4326,9 +4469,9 @@
    "upstream": "totec448-spec/chat-on-steroids",
    "source": "totec448-spec/chat-on-steroids",
    "sync": {
-    "status": "identical",
+    "status": "behind",
     "ahead_by": 0,
-    "behind_by": 0
+    "behind_by": 18
    },
    "upstream_default_branch": "main",
    "upstream_archived": false
@@ -4472,9 +4615,9 @@
    "upstream": "elementalsouls/Claude-BugHunter",
    "source": "elementalsouls/Claude-BugHunter",
    "sync": {
-    "status": "identical",
+    "status": "behind",
     "ahead_by": 0,
-    "behind_by": 0
+    "behind_by": 4
    },
    "upstream_default_branch": "main",
    "upstream_archived": false
@@ -4502,7 +4645,7 @@
    "sync": {
     "status": "behind",
     "ahead_by": 0,
-    "behind_by": 14
+    "behind_by": 35
    },
    "upstream_default_branch": "main",
    "upstream_archived": false
@@ -5061,9 +5204,9 @@
    "upstream": "jtydhr88/ComfyReel",
    "source": "jtydhr88/ComfyReel",
    "sync": {
-    "status": "identical",
+    "status": "behind",
     "ahead_by": 0,
-    "behind_by": 0
+    "behind_by": 4
    },
    "upstream_default_branch": "main",
    "upstream_archived": false
@@ -5089,9 +5232,9 @@
    "upstream": "banzhangcaptain/ComfyUI-Banzhang-All",
    "source": "banzhangcaptain/ComfyUI-Banzhang-All",
    "sync": {
-    "status": "identical",
+    "status": "behind",
     "ahead_by": 0,
-    "behind_by": 0
+    "behind_by": 7
    },
    "upstream_default_branch": "main",
    "upstream_archived": false
@@ -5265,9 +5408,9 @@
    "upstream": "mksglu/context-mode",
    "source": "mksglu/context-mode",
    "sync": {
-    "status": "identical",
+    "status": "behind",
     "ahead_by": 0,
-    "behind_by": 0
+    "behind_by": 11
    },
    "upstream_default_branch": "main",
    "upstream_archived": false
@@ -5355,9 +5498,9 @@
    "upstream": "zhayujie/CowAgent",
    "source": "zhayujie/CowAgent",
    "sync": {
-    "status": "identical",
+    "status": "behind",
     "ahead_by": 0,
-    "behind_by": 0
+    "behind_by": 50
    },
    "upstream_default_branch": "master",
    "upstream_archived": false
@@ -5415,9 +5558,9 @@
    "upstream": "storytold/craft-anything",
    "source": "storytold/craft-anything",
    "sync": {
-    "status": "identical",
+    "status": "behind",
     "ahead_by": 0,
-    "behind_by": 0
+    "behind_by": 1
    },
    "upstream_default_branch": "main",
    "upstream_archived": false
@@ -5653,9 +5796,9 @@
    "upstream": "CarterPerez-dev/Cybersecurity-Projects",
    "source": "CarterPerez-dev/Cybersecurity-Projects",
    "sync": {
-    "status": "identical",
+    "status": "behind",
     "ahead_by": 0,
-    "behind_by": 0
+    "behind_by": 2
    },
    "upstream_default_branch": "main",
    "upstream_archived": false
@@ -5683,9 +5826,9 @@
    "upstream": "CyberStrikeus/CyberStrike",
    "source": "CyberStrikeus/CyberStrike",
    "sync": {
-    "status": "identical",
+    "status": "behind",
     "ahead_by": 0,
-    "behind_by": 0
+    "behind_by": 1
    },
    "upstream_default_branch": "main",
    "upstream_archived": false
@@ -5801,9 +5944,9 @@
    "upstream": "dataease/dataease",
    "source": "dataease/dataease",
    "sync": {
-    "status": "identical",
+    "status": "behind",
     "ahead_by": 0,
-    "behind_by": 0
+    "behind_by": 1
    },
    "upstream_default_branch": "dev-v3",
    "upstream_archived": false
@@ -5861,7 +6004,7 @@
    "sync": {
     "status": "behind",
     "ahead_by": 0,
-    "behind_by": 2
+    "behind_by": 317
    },
    "upstream_default_branch": "main",
    "upstream_archived": false
@@ -5979,9 +6122,9 @@
    "upstream": "codewhale-hq/Codewhale",
    "source": "codewhale-hq/Codewhale",
    "sync": {
-    "status": "identical",
+    "status": "behind",
     "ahead_by": 0,
-    "behind_by": 0
+    "behind_by": 5
    },
    "upstream_default_branch": "main",
    "upstream_archived": false
@@ -6327,9 +6470,9 @@
    "upstream": "Minglink/dsh-infinite-gen-n",
    "source": "Minglink/dsh-infinite-gen-n",
    "sync": {
-    "status": "identical",
+    "status": "behind",
     "ahead_by": 0,
-    "behind_by": 0
+    "behind_by": 6
    },
    "upstream_default_branch": "main",
    "upstream_archived": false
@@ -6413,9 +6556,9 @@
    "upstream": "Ebony-Vinyl/dsh-our-free-model",
    "source": "Ebony-Vinyl/dsh-our-free-model",
    "sync": {
-    "status": "identical",
+    "status": "behind",
     "ahead_by": 0,
-    "behind_by": 0
+    "behind_by": 47
    },
    "upstream_default_branch": "main",
    "upstream_archived": false
@@ -6441,9 +6584,9 @@
    "upstream": "kingcharleslzy-ai/dsh-purge",
    "source": "kingcharleslzy-ai/dsh-purge",
    "sync": {
-    "status": "identical",
+    "status": "behind",
     "ahead_by": 0,
-    "behind_by": 0
+    "behind_by": 36
    },
    "upstream_default_branch": "master",
    "upstream_archived": false
@@ -6766,9 +6909,9 @@
    "upstream": "robbietilton/Editroom",
    "source": "robbietilton/Editroom",
    "sync": {
-    "status": "identical",
+    "status": "behind",
     "ahead_by": 0,
-    "behind_by": 0
+    "behind_by": 5
    },
    "upstream_default_branch": "main",
    "upstream_archived": false
@@ -6794,9 +6937,9 @@
    "upstream": "storytold/effectcraft",
    "source": "storytold/effectcraft",
    "sync": {
-    "status": "identical",
+    "status": "behind",
     "ahead_by": 0,
-    "behind_by": 0
+    "behind_by": 48
    },
    "upstream_default_branch": "main",
    "upstream_archived": false
@@ -6854,9 +6997,9 @@
    "upstream": "EKKOLearnAI/ekko-studio",
    "source": "EKKOLearnAI/ekko-studio",
    "sync": {
-    "status": "identical",
+    "status": "behind",
     "ahead_by": 0,
-    "behind_by": 0
+    "behind_by": 2
    },
    "upstream_default_branch": "main",
    "upstream_archived": false
@@ -6946,7 +7089,7 @@
    "sync": {
     "status": "behind",
     "ahead_by": 0,
-    "behind_by": 4
+    "behind_by": 6
    },
    "upstream_default_branch": "main",
    "upstream_archived": false
@@ -6974,9 +7117,9 @@
    "upstream": "affaan-m/ECC",
    "source": "affaan-m/ECC",
    "sync": {
-    "status": "identical",
+    "status": "behind",
     "ahead_by": 0,
-    "behind_by": 0
+    "behind_by": 6
    },
    "upstream_default_branch": "main",
    "upstream_archived": false
@@ -7184,9 +7327,9 @@
    "upstream": "hao-ai-lab/FastVideo",
    "source": "hao-ai-lab/FastVideo",
    "sync": {
-    "status": "identical",
+    "status": "behind",
     "ahead_by": 0,
-    "behind_by": 0
+    "behind_by": 4
    },
    "upstream_default_branch": "main",
    "upstream_archived": false
@@ -7274,9 +7417,9 @@
    "upstream": "firecrawl/firecrawl",
    "source": "firecrawl/firecrawl",
    "sync": {
-    "status": "identical",
+    "status": "behind",
     "ahead_by": 0,
-    "behind_by": 0
+    "behind_by": 2
    },
    "upstream_default_branch": "main",
    "upstream_archived": false
@@ -7362,9 +7505,9 @@
    "upstream": "FluentRead/FluentRead",
    "source": "FluentRead/FluentRead",
    "sync": {
-    "status": "identical",
+    "status": "behind",
     "ahead_by": 0,
-    "behind_by": 0
+    "behind_by": 2
    },
    "upstream_default_branch": "main",
    "upstream_archived": false
@@ -7451,9 +7594,9 @@
    "upstream": "ripienaar/free-for-dev",
    "source": "ripienaar/free-for-dev",
    "sync": {
-    "status": "identical",
+    "status": "behind",
     "ahead_by": 0,
-    "behind_by": 0
+    "behind_by": 9
    },
    "upstream_default_branch": "master",
    "upstream_archived": false
@@ -7541,7 +7684,7 @@
    "sync": {
     "status": "behind",
     "ahead_by": 0,
-    "behind_by": 1
+    "behind_by": 3
    },
    "upstream_default_branch": "main",
    "upstream_archived": false
@@ -7569,9 +7712,9 @@
    "upstream": "FlashML-org/FreeVideo",
    "source": "FlashML-org/FreeVideo",
    "sync": {
-    "status": "identical",
+    "status": "behind",
     "ahead_by": 0,
-    "behind_by": 0
+    "behind_by": 19
    },
    "upstream_default_branch": "main",
    "upstream_archived": false
@@ -7981,9 +8124,9 @@
    "upstream": "AmintaCCCP/GithubStarsManager",
    "source": "AmintaCCCP/GithubStarsManager",
    "sync": {
-    "status": "identical",
+    "status": "behind",
     "ahead_by": 0,
-    "behind_by": 0
+    "behind_by": 53
    },
    "upstream_default_branch": "main",
    "upstream_archived": false
@@ -8041,7 +8184,7 @@
    "sync": {
     "status": "behind",
     "ahead_by": 0,
-    "behind_by": 7
+    "behind_by": 47
    },
    "upstream_default_branch": "main",
    "upstream_archived": false
@@ -8421,9 +8564,9 @@
    "upstream": "headroomlabs-ai/headroom",
    "source": "headroomlabs-ai/headroom",
    "sync": {
-    "status": "identical",
+    "status": "behind",
     "ahead_by": 0,
-    "behind_by": 0
+    "behind_by": 5
    },
    "upstream_default_branch": "main",
    "upstream_archived": false
@@ -8539,9 +8682,9 @@
    "upstream": "NousResearch/hermes-agent",
    "source": "NousResearch/hermes-agent",
    "sync": {
-    "status": "identical",
+    "status": "behind",
     "ahead_by": 0,
-    "behind_by": 0
+    "behind_by": 254
    },
    "upstream_default_branch": "main",
    "upstream_archived": false
@@ -8687,9 +8830,9 @@
    "upstream": "nesquena/hermes-webui",
    "source": "nesquena/hermes-webui",
    "sync": {
-    "status": "identical",
+    "status": "behind",
     "ahead_by": 0,
-    "behind_by": 0
+    "behind_by": 2
    },
    "upstream_default_branch": "master",
    "upstream_archived": false
@@ -8777,9 +8920,9 @@
    "upstream": "Thysrael/Horizon",
    "source": "Thysrael/Horizon",
    "sync": {
-    "status": "identical",
+    "status": "behind",
     "ahead_by": 0,
-    "behind_by": 0
+    "behind_by": 39
    },
    "upstream_default_branch": "main",
    "upstream_archived": false
@@ -8809,7 +8952,7 @@
    "sync": {
     "status": "behind",
     "ahead_by": 0,
-    "behind_by": 1
+    "behind_by": 2
    },
    "upstream_default_branch": "master",
    "upstream_archived": false
@@ -8867,9 +9010,9 @@
    "upstream": "heygen-com/hyperframes",
    "source": "heygen-com/hyperframes",
    "sync": {
-    "status": "identical",
+    "status": "behind",
     "ahead_by": 0,
-    "behind_by": 0
+    "behind_by": 71
    },
    "upstream_default_branch": "main",
    "upstream_archived": false
@@ -9286,6 +9429,34 @@
    "upstream_archived": false
   },
   {
+   "full_name": "jw5812018/kling45-anime-director",
+   "name": "kling45-anime-director",
+   "owner": "jw5812018",
+   "html_url": "https://github.com/jw5812018/kling45-anime-director",
+   "description": "针对可灵 4.5 Preview 的 3–45 秒二维与 2.5D 动漫导演提示词第三方独立创作 Skill（个人非商用许可）",
+   "language": null,
+   "topics": [],
+   "stars": 0,
+   "forks_count": 0,
+   "fork": true,
+   "archived": false,
+   "private": false,
+   "default_branch": "main",
+   "license": "MIT",
+   "created_at": "2027-01-02T00:19:12Z",
+   "pushed_at": "2027-01-01T07:00:57Z",
+   "kind": "fork",
+   "upstream": "nuyoah-ai-works/kling45-anime-director",
+   "source": "nuyoah-ai-works/kling45-anime-director",
+   "sync": {
+    "status": "identical",
+    "ahead_by": 0,
+    "behind_by": 0
+   },
+   "upstream_default_branch": "main",
+   "upstream_archived": false
+  },
+  {
    "full_name": "jw5812018/knowledge-work-plugins",
    "name": "knowledge-work-plugins",
    "owner": "jw5812018",
@@ -9366,9 +9537,37 @@
    "upstream": "komi-store/komi-store",
    "source": "komi-store/komi-store",
    "sync": {
-    "status": "identical",
+    "status": "behind",
     "ahead_by": 0,
-    "behind_by": 0
+    "behind_by": 5
+   },
+   "upstream_default_branch": "main",
+   "upstream_archived": false
+  },
+  {
+   "full_name": "jw5812018/kuku-remote",
+   "name": "kuku-remote",
+   "owner": "jw5812018",
+   "html_url": "https://github.com/jw5812018/kuku-remote",
+   "description": "KuKu Remote — Open code. Your nodes. Smooth control.",
+   "language": null,
+   "topics": [],
+   "stars": 0,
+   "forks_count": 0,
+   "fork": true,
+   "archived": false,
+   "private": false,
+   "default_branch": "main",
+   "license": "AGPL-3.0",
+   "created_at": "2027-01-02T04:11:01Z",
+   "pushed_at": "2027-01-01T13:13:05Z",
+   "kind": "fork",
+   "upstream": "kukuvm/kuku-remote",
+   "source": "kukuvm/kuku-remote",
+   "sync": {
+    "status": "behind",
+    "ahead_by": 0,
+    "behind_by": 3
    },
    "upstream_default_branch": "main",
    "upstream_archived": false
@@ -9617,7 +9816,7 @@
    "owner": "jw5812018",
    "html_url": "https://github.com/jw5812018/LenoMusic",
    "description": "一个由Leno写的音乐下载软件，支持酷我，酷狗，QQ音乐等无损下载",
-   "language": null,
+   "language": "Python",
    "topics": [],
    "stars": 0,
    "forks_count": 0,
@@ -9632,9 +9831,9 @@
    "upstream": "cheng8214/LenoMusic",
    "source": "cheng8214/LenoMusic",
    "sync": {
-    "status": "identical",
+    "status": "behind",
     "ahead_by": 0,
-    "behind_by": 0
+    "behind_by": 30
    },
    "upstream_default_branch": "main",
    "upstream_archived": false
@@ -9780,9 +9979,9 @@
    "upstream": "BerriAI/litellm",
    "source": "BerriAI/litellm",
    "sync": {
-    "status": "identical",
+    "status": "behind",
     "ahead_by": 0,
-    "behind_by": 0
+    "behind_by": 27
    },
    "upstream_default_branch": "main",
    "upstream_archived": false
@@ -9872,7 +10071,7 @@
    "sync": {
     "status": "behind",
     "ahead_by": 0,
-    "behind_by": 5
+    "behind_by": 33
    },
    "upstream_default_branch": "master",
    "upstream_archived": false
@@ -9960,9 +10159,9 @@
    "upstream": "LearningCircuit/local-deep-research",
    "source": "LearningCircuit/local-deep-research",
    "sync": {
-    "status": "identical",
+    "status": "behind",
     "ahead_by": 0,
-    "behind_by": 0
+    "behind_by": 28
    },
    "upstream_default_branch": "main",
    "upstream_archived": false
@@ -9990,9 +10189,9 @@
    "upstream": "mudler/LocalAI",
    "source": "mudler/LocalAI",
    "sync": {
-    "status": "identical",
+    "status": "behind",
     "ahead_by": 0,
-    "behind_by": 0
+    "behind_by": 95
    },
    "upstream_default_branch": "master",
    "upstream_archived": false
@@ -10198,9 +10397,9 @@
    "upstream": "SandAI-org/MAGI-2",
    "source": "SandAI-org/MAGI-2",
    "sync": {
-    "status": "identical",
+    "status": "behind",
     "ahead_by": 0,
-    "behind_by": 0
+    "behind_by": 1
    },
    "upstream_default_branch": "main",
    "upstream_archived": false
@@ -10228,9 +10427,9 @@
    "upstream": "magnitudedev/magnitude",
    "source": "magnitudedev/magnitude",
    "sync": {
-    "status": "identical",
+    "status": "behind",
     "ahead_by": 0,
-    "behind_by": 0
+    "behind_by": 74
    },
    "upstream_default_branch": "main",
    "upstream_archived": false
@@ -10260,7 +10459,7 @@
    "sync": {
     "status": "behind",
     "ahead_by": 0,
-    "behind_by": 1
+    "behind_by": 146
    },
    "upstream_default_branch": "main",
    "upstream_archived": false
@@ -10552,9 +10751,9 @@
    "upstream": "wangzan101/Mika",
    "source": "wangzan101/Mika",
    "sync": {
-    "status": "identical",
+    "status": "behind",
     "ahead_by": 0,
-    "behind_by": 0
+    "behind_by": 5
    },
    "upstream_default_branch": "main",
    "upstream_archived": false
@@ -10758,9 +10957,9 @@
    "upstream": "anefzaoui/misterdownloadmanager",
    "source": "anefzaoui/misterdownloadmanager",
    "sync": {
-    "status": "identical",
+    "status": "behind",
     "ahead_by": 0,
-    "behind_by": 0
+    "behind_by": 24
    },
    "upstream_default_branch": "main",
    "upstream_archived": false
@@ -11136,9 +11335,9 @@
    "upstream": "nautechsystems/nautilus_trader",
    "source": "nautechsystems/nautilus_trader",
    "sync": {
-    "status": "identical",
+    "status": "behind",
     "ahead_by": 0,
-    "behind_by": 0
+    "behind_by": 40
    },
    "upstream_default_branch": "develop",
    "upstream_archived": false
@@ -11284,9 +11483,9 @@
    "upstream": "alchaincyf/nuwa-skill",
    "source": "alchaincyf/nuwa-skill",
    "sync": {
-    "status": "identical",
+    "status": "behind",
     "ahead_by": 0,
-    "behind_by": 0
+    "behind_by": 2
    },
    "upstream_default_branch": "main",
    "upstream_archived": false
@@ -11462,9 +11661,9 @@
    "upstream": "rlaope/oh-my-hermes",
    "source": "rlaope/oh-my-hermes",
    "sync": {
-    "status": "identical",
+    "status": "behind",
     "ahead_by": 0,
-    "behind_by": 0
+    "behind_by": 140
    },
    "upstream_default_branch": "main",
    "upstream_archived": false
@@ -11490,9 +11689,9 @@
    "upstream": "can1357/oh-my-pi",
    "source": "can1357/oh-my-pi",
    "sync": {
-    "status": "identical",
+    "status": "behind",
     "ahead_by": 0,
-    "behind_by": 0
+    "behind_by": 417
    },
    "upstream_default_branch": "main",
    "upstream_archived": false
@@ -11520,9 +11719,9 @@
    "upstream": "omacom/omarchy",
    "source": "omacom/omarchy",
    "sync": {
-    "status": "identical",
+    "status": "behind",
     "ahead_by": 0,
-    "behind_by": 0
+    "behind_by": 58
    },
    "upstream_default_branch": "quattro",
    "upstream_archived": false
@@ -11552,7 +11751,7 @@
    "sync": {
     "status": "behind",
     "ahead_by": 0,
-    "behind_by": 20000
+    "behind_by": 20749
    },
    "upstream_default_branch": "release/v3.8.58",
    "upstream_archived": false
@@ -11699,9 +11898,9 @@
    "upstream": "onyx-dot-app/onyx",
    "source": "onyx-dot-app/onyx",
    "sync": {
-    "status": "identical",
+    "status": "behind",
     "ahead_by": 0,
-    "behind_by": 0
+    "behind_by": 3
    },
    "upstream_default_branch": "main",
    "upstream_archived": false
@@ -11909,9 +12108,9 @@
    "upstream": "CopilotKit/OpenBot",
    "source": "CopilotKit/OpenBot",
    "sync": {
-    "status": "identical",
+    "status": "behind",
     "ahead_by": 0,
-    "behind_by": 0
+    "behind_by": 203
    },
    "upstream_default_branch": "main",
    "upstream_archived": false
@@ -11969,9 +12168,9 @@
    "upstream": "openclaw/openclaw",
    "source": "openclaw/openclaw",
    "sync": {
-    "status": "identical",
+    "status": "behind",
     "ahead_by": 0,
-    "behind_by": 0
+    "behind_by": 832
    },
    "upstream_default_branch": "main",
    "upstream_archived": false
@@ -11999,9 +12198,9 @@
    "upstream": "anomalyco/opencode",
    "source": "anomalyco/opencode",
    "sync": {
-    "status": "identical",
+    "status": "behind",
     "ahead_by": 0,
-    "behind_by": 0
+    "behind_by": 91
    },
    "upstream_default_branch": "dev",
    "upstream_archived": false
@@ -12149,9 +12348,9 @@
    "upstream": "THU-MAIC/OpenMAIC",
    "source": "THU-MAIC/OpenMAIC",
    "sync": {
-    "status": "identical",
+    "status": "behind",
     "ahead_by": 0,
-    "behind_by": 0
+    "behind_by": 3
    },
    "upstream_default_branch": "main",
    "upstream_archived": false
@@ -12181,7 +12380,7 @@
    "sync": {
     "status": "behind",
     "ahead_by": 0,
-    "behind_by": 2
+    "behind_by": 631
    },
    "upstream_default_branch": "main",
    "upstream_archived": false
@@ -12357,9 +12556,9 @@
    "upstream": "stablyai/orca",
    "source": "stablyai/orca",
    "sync": {
-    "status": "identical",
+    "status": "behind",
     "ahead_by": 0,
-    "behind_by": 0
+    "behind_by": 1041
    },
    "upstream_default_branch": "main",
    "upstream_archived": false
@@ -12567,9 +12766,9 @@
    "upstream": "Armur-Ai/Pentest-Swarm-AI",
    "source": "Armur-Ai/Pentest-Swarm-AI",
    "sync": {
-    "status": "identical",
+    "status": "behind",
     "ahead_by": 0,
-    "behind_by": 0
+    "behind_by": 2
    },
    "upstream_default_branch": "main",
    "upstream_archived": false
@@ -12597,9 +12796,9 @@
    "upstream": "s0ld13rr/pentestcode",
    "source": "s0ld13rr/pentestcode",
    "sync": {
-    "status": "identical",
+    "status": "behind",
     "ahead_by": 0,
-    "behind_by": 0
+    "behind_by": 3
    },
    "upstream_default_branch": "main",
    "upstream_archived": false
@@ -12777,9 +12976,9 @@
    "upstream": "vastsa/PI-Desktop",
    "source": "vastsa/PI-Desktop",
    "sync": {
-    "status": "identical",
+    "status": "behind",
     "ahead_by": 0,
-    "behind_by": 0
+    "behind_by": 20
    },
    "upstream_default_branch": "main",
    "upstream_archived": false
@@ -12985,9 +13184,9 @@
    "upstream": "OthmanAdi/planning-with-files",
    "source": "OthmanAdi/planning-with-files",
    "sync": {
-    "status": "identical",
+    "status": "behind",
     "ahead_by": 0,
-    "behind_by": 0
+    "behind_by": 11
    },
    "upstream_default_branch": "master",
    "upstream_archived": false
@@ -13041,9 +13240,9 @@
    "upstream": "cursor/plugins",
    "source": "cursor/plugins",
    "sync": {
-    "status": "identical",
+    "status": "behind",
     "ahead_by": 0,
-    "behind_by": 0
+    "behind_by": 2
    },
    "starred": true,
    "upstream_default_branch": "main",
@@ -13102,9 +13301,9 @@
    "upstream": "hugohe3/ppt-master",
    "source": "hugohe3/ppt-master",
    "sync": {
-    "status": "identical",
+    "status": "behind",
     "ahead_by": 0,
-    "behind_by": 0
+    "behind_by": 15
    },
    "upstream_default_branch": "main",
    "upstream_archived": false
@@ -13164,7 +13363,7 @@
    "sync": {
     "status": "behind",
     "ahead_by": 0,
-    "behind_by": 19
+    "behind_by": 45
    },
    "upstream_default_branch": "develop",
    "upstream_archived": false
@@ -13190,9 +13389,9 @@
    "upstream": "promptfoo/promptfoo",
    "source": "promptfoo/promptfoo",
    "sync": {
-    "status": "identical",
+    "status": "behind",
     "ahead_by": 0,
-    "behind_by": 0
+    "behind_by": 31
    },
    "upstream_default_branch": "main",
    "upstream_archived": false
@@ -13250,9 +13449,9 @@
    "upstream": "public-apis/public-apis",
    "source": "public-apis/public-apis",
    "sync": {
-    "status": "identical",
+    "status": "behind",
     "ahead_by": 0,
-    "behind_by": 0
+    "behind_by": 60
    },
    "upstream_default_branch": "master",
    "upstream_archived": false
@@ -13308,9 +13507,9 @@
    "upstream": "shinyobjectz/raea",
    "source": "shinyobjectz/raea",
    "sync": {
-    "status": "identical",
+    "status": "behind",
     "ahead_by": 0,
-    "behind_by": 0
+    "behind_by": 12
    },
    "upstream_default_branch": "main",
    "upstream_archived": false
@@ -13395,9 +13594,9 @@
    "upstream": "samugit83/redamon",
    "source": "samugit83/redamon",
    "sync": {
-    "status": "identical",
+    "status": "behind",
     "ahead_by": 0,
-    "behind_by": 0
+    "behind_by": 231
    },
    "upstream_default_branch": "master",
    "upstream_archived": false
@@ -13425,9 +13624,9 @@
    "upstream": "martian56/redcell",
    "source": "martian56/redcell",
    "sync": {
-    "status": "identical",
+    "status": "behind",
     "ahead_by": 0,
-    "behind_by": 0
+    "behind_by": 101
    },
    "upstream_default_branch": "main",
    "upstream_archived": false
@@ -13508,7 +13707,7 @@
    "default_branch": "main",
    "license": null,
    "created_at": "2027-01-01T03:58:08Z",
-   "pushed_at": "2027-01-01T13:34:00Z",
+   "pushed_at": "2027-01-02T11:39:50Z",
    "kind": "own",
    "upstream": null,
    "source": null,
@@ -13676,9 +13875,9 @@
    "upstream": "ruvnet/ruflo",
    "source": "ruvnet/ruflo",
    "sync": {
-    "status": "identical",
+    "status": "behind",
     "ahead_by": 0,
-    "behind_by": 0
+    "behind_by": 39
    },
    "upstream_default_branch": "main",
    "upstream_archived": false
@@ -13792,9 +13991,9 @@
    "upstream": "N1nEmAn/sapper-v2",
    "source": "N1nEmAn/sapper-v2",
    "sync": {
-    "status": "identical",
+    "status": "behind",
     "ahead_by": 0,
-    "behind_by": 0
+    "behind_by": 1
    },
    "upstream_default_branch": "master",
    "upstream_archived": false
@@ -13970,9 +14169,9 @@
    "upstream": "sherlock-project/sherlock",
    "source": "sherlock-project/sherlock",
    "sync": {
-    "status": "identical",
+    "status": "behind",
     "ahead_by": 0,
-    "behind_by": 0
+    "behind_by": 12
    },
    "upstream_default_branch": "master",
    "upstream_archived": false
@@ -14116,9 +14315,9 @@
    "upstream": "anbeime/skill",
    "source": "anbeime/skill",
    "sync": {
-    "status": "identical",
+    "status": "behind",
     "ahead_by": 0,
-    "behind_by": 0
+    "behind_by": 2
    },
    "upstream_default_branch": "main",
    "upstream_archived": false
@@ -14146,9 +14345,9 @@
    "upstream": "mattpocock/skills",
    "source": "mattpocock/skills",
    "sync": {
-    "status": "identical",
+    "status": "behind",
     "ahead_by": 0,
-    "behind_by": 0
+    "behind_by": 3
    },
    "upstream_default_branch": "main",
    "upstream_archived": false
@@ -14441,9 +14640,9 @@
    "upstream": "Wei-Shaw/sub2api",
    "source": "Wei-Shaw/sub2api",
    "sync": {
-    "status": "identical",
+    "status": "behind",
     "ahead_by": 0,
-    "behind_by": 0
+    "behind_by": 37
    },
    "upstream_default_branch": "main",
    "upstream_archived": false
@@ -15035,9 +15234,9 @@
    "upstream": "TriliumNext/Trilium",
    "source": "TriliumNext/Trilium",
    "sync": {
-    "status": "identical",
+    "status": "behind",
     "ahead_by": 0,
-    "behind_by": 0
+    "behind_by": 70
    },
    "upstream_default_branch": "main",
    "upstream_archived": false
@@ -15215,9 +15414,9 @@
    "upstream": "nextlevelbuilder/ui-ux-pro-max-skill",
    "source": "nextlevelbuilder/ui-ux-pro-max-skill",
    "sync": {
-    "status": "identical",
+    "status": "behind",
     "ahead_by": 0,
-    "behind_by": 0
+    "behind_by": 5
    },
    "upstream_default_branch": "main",
    "upstream_archived": false
@@ -15275,9 +15474,9 @@
    "upstream": "unslothai/unsloth",
    "source": "unslothai/unsloth",
    "sync": {
-    "status": "identical",
+    "status": "behind",
     "ahead_by": 0,
-    "behind_by": 0
+    "behind_by": 183
    },
    "upstream_default_branch": "main",
    "upstream_archived": false
@@ -15721,9 +15920,9 @@
    "upstream": "debpalash/VoiceStudio",
    "source": "debpalash/VoiceStudio",
    "sync": {
-    "status": "identical",
+    "status": "behind",
     "ahead_by": 0,
-    "behind_by": 0
+    "behind_by": 21
    },
    "upstream_default_branch": "main",
    "upstream_archived": false
@@ -15899,9 +16098,9 @@
    "upstream": "deepbeepmeep/WanGP",
    "source": "Wan-Video/Wan2.1",
    "sync": {
-    "status": "identical",
+    "status": "behind",
     "ahead_by": 0,
-    "behind_by": 0
+    "behind_by": 1
    },
    "upstream_default_branch": "main",
    "upstream_archived": false
@@ -15959,9 +16158,9 @@
    "upstream": "Tencent/WeKnora",
    "source": "Tencent/WeKnora",
    "sync": {
-    "status": "identical",
+    "status": "behind",
     "ahead_by": 0,
-    "behind_by": 0
+    "behind_by": 1
    },
    "upstream_default_branch": "main",
    "upstream_archived": false
@@ -15989,9 +16188,9 @@
    "upstream": "derv82/wifit3",
    "source": "derv82/wifit3",
    "sync": {
-    "status": "identical",
+    "status": "behind",
     "ahead_by": 0,
-    "behind_by": 0
+    "behind_by": 13
    },
    "upstream_default_branch": "master",
    "upstream_archived": false
@@ -16168,9 +16367,9 @@
    "upstream": "koala73/worldmonitor",
    "source": "koala73/worldmonitor",
    "sync": {
-    "status": "identical",
+    "status": "behind",
     "ahead_by": 0,
-    "behind_by": 0
+    "behind_by": 152
    },
    "upstream_default_branch": "main",
    "upstream_archived": false
@@ -16198,9 +16397,9 @@
    "upstream": "OWASP/wstg",
    "source": "OWASP/wstg",
    "sync": {
-    "status": "identical",
+    "status": "behind",
     "ahead_by": 0,
-    "behind_by": 0
+    "behind_by": 30
    },
    "upstream_default_branch": "master",
    "upstream_archived": false
@@ -16318,9 +16517,9 @@
    "upstream": "xalgorix/xalgorix",
    "source": "xalgorix/xalgorix",
    "sync": {
-    "status": "identical",
+    "status": "behind",
     "ahead_by": 0,
-    "behind_by": 0
+    "behind_by": 29
    },
    "upstream_default_branch": "main",
    "upstream_archived": false
@@ -16620,7 +16819,7 @@
     "unreal-engine-plugin",
     "vibe-coding"
    ],
-   "stars": 878,
+   "stars": 879,
    "forks_count": 189,
    "fork": false,
    "archived": false,
@@ -16663,8 +16862,8 @@
     "security-testing",
     "security-tools"
    ],
-   "stars": 56227,
-   "forks_count": 6630,
+   "stars": 56629,
+   "forks_count": 6666,
    "fork": false,
    "archived": false,
    "private": false,
@@ -16697,15 +16896,15 @@
     "purge-community",
     "rollback"
    ],
-   "stars": 23833,
-   "forks_count": 6661,
+   "stars": 24081,
+   "forks_count": 6681,
    "fork": false,
    "archived": false,
    "private": false,
    "default_branch": "master",
    "license": "MIT",
    "created_at": "2026-10-16T07:44:27Z",
-   "pushed_at": "2027-01-01T13:33:47Z",
+   "pushed_at": "2027-01-02T11:18:56Z",
    "kind": "starred",
    "upstream": null,
    "source": null,
@@ -16732,8 +16931,8 @@
     "self-hosted",
     "typescript"
    ],
-   "stars": 12748,
-   "forks_count": 2887,
+   "stars": 12764,
+   "forks_count": 2889,
    "fork": false,
    "archived": false,
    "private": false,
@@ -16759,8 +16958,8 @@
     "video-editing",
     "video-generation"
    ],
-   "stars": 19995,
-   "forks_count": 2103,
+   "stars": 20009,
+   "forks_count": 2109,
    "fork": false,
    "archived": false,
    "private": false,
@@ -16795,15 +16994,37 @@
     "palantir",
     "situation"
    ],
-   "stars": 96718,
-   "forks_count": 14826,
+   "stars": 96794,
+   "forks_count": 14834,
    "fork": false,
    "archived": false,
    "private": false,
    "default_branch": "main",
    "license": "AGPL-3.0",
    "created_at": "2026-01-08T17:26:06Z",
-   "pushed_at": "2027-01-01T13:31:17Z",
+   "pushed_at": "2027-01-02T11:42:51Z",
+   "kind": "starred",
+   "upstream": null,
+   "source": null,
+   "sync": null
+  },
+  {
+   "full_name": "kukuvm/kuku-remote",
+   "name": "kuku-remote",
+   "owner": "kukuvm",
+   "html_url": "https://github.com/kukuvm/kuku-remote",
+   "description": "KuKu Remote — Open code. Your nodes. Smooth control.",
+   "language": "Rust",
+   "topics": [],
+   "stars": 2148,
+   "forks_count": 250,
+   "fork": false,
+   "archived": false,
+   "private": false,
+   "default_branch": "main",
+   "license": "AGPL-3.0",
+   "created_at": "2026-11-26T18:04:34Z",
+   "pushed_at": "2027-01-02T10:03:05Z",
    "kind": "starred",
    "upstream": null,
    "source": null,
@@ -16854,7 +17075,7 @@
     "moxt",
     "svg"
    ],
-   "stars": 7303,
+   "stars": 7306,
    "forks_count": 439,
    "fork": false,
    "archived": false,
@@ -16897,8 +17118,8 @@
     "video-production",
     "webgl"
    ],
-   "stars": 35010,
-   "forks_count": 4656,
+   "stars": 35248,
+   "forks_count": 4691,
    "fork": false,
    "archived": false,
    "private": false,
@@ -16935,8 +17156,8 @@
     "webview",
     "windows"
    ],
-   "stars": 54872,
-   "forks_count": 6154,
+   "stars": 54874,
+   "forks_count": 6153,
    "fork": false,
    "archived": false,
    "private": false,
@@ -16957,8 +17178,8 @@
    "description": "画风志 Frame Atlas · Hailey 的 AI 视频审美图鉴。两辑共 32 种画风、33 张参考图、103 组创作提示词与 13 条动态建议。",
    "language": "JavaScript",
    "topics": [],
-   "stars": 595,
-   "forks_count": 75,
+   "stars": 647,
+   "forks_count": 80,
    "fork": false,
    "archived": false,
    "private": false,
@@ -16983,7 +17204,7 @@
     "ltx",
     "ltx-2"
    ],
-   "stars": 10899,
+   "stars": 10909,
    "forks_count": 1776,
    "fork": false,
    "archived": false,
@@ -17018,8 +17239,8 @@
     "short-video",
     "video-generation"
    ],
-   "stars": 1318,
-   "forks_count": 217,
+   "stars": 1341,
+   "forks_count": 219,
    "fork": false,
    "archived": false,
    "private": false,
@@ -17040,8 +17261,8 @@
    "description": "",
    "language": "Python",
    "topics": [],
-   "stars": 10020,
-   "forks_count": 1790,
+   "stars": 10024,
+   "forks_count": 1793,
    "fork": false,
    "archived": false,
    "private": false,
@@ -17073,8 +17294,8 @@
     "nlp",
     "rnn"
    ],
-   "stars": 72382,
-   "forks_count": 14208,
+   "stars": 72407,
+   "forks_count": 14216,
    "fork": false,
    "archived": false,
    "private": false,
@@ -17095,8 +17316,8 @@
    "description": "Open-Source Frontier Voice AI",
    "language": "Python",
    "topics": [],
-   "stars": 57998,
-   "forks_count": 6546,
+   "stars": 57999,
+   "forks_count": 6547,
    "fork": false,
    "archived": false,
    "private": false,
@@ -17151,15 +17372,15 @@
     "self-hosted",
     "typescript"
    ],
-   "stars": 33834,
-   "forks_count": 4926,
+   "stars": 33927,
+   "forks_count": 4939,
    "fork": false,
    "archived": false,
    "private": false,
    "default_branch": "main",
    "license": "Apache-2.0",
    "created_at": "2026-08-11T18:58:55Z",
-   "pushed_at": "2027-01-01T13:30:50Z",
+   "pushed_at": "2027-01-02T11:22:38Z",
    "kind": "starred",
    "upstream": null,
    "source": null,
@@ -17194,8 +17415,8 @@
     "touhou",
     "typescript"
    ],
-   "stars": 518910,
-   "forks_count": 122475,
+   "stars": 520114,
+   "forks_count": 122627,
    "fork": false,
    "archived": false,
    "private": false,
@@ -17234,15 +17455,15 @@
     "text-generation",
     "tts"
    ],
-   "stars": 51261,
-   "forks_count": 4769,
+   "stars": 51276,
+   "forks_count": 4773,
    "fork": false,
    "archived": false,
    "private": false,
    "default_branch": "master",
    "license": "MIT",
    "created_at": "2023-03-18T22:58:02Z",
-   "pushed_at": "2027-01-01T09:37:20Z",
+   "pushed_at": "2027-01-02T11:42:28Z",
    "kind": "starred",
    "upstream": null,
    "source": null,
@@ -17277,15 +17498,15 @@
     "twitter",
     "youtube"
    ],
-   "stars": 89268,
-   "forks_count": 7966,
+   "stars": 89428,
+   "forks_count": 7994,
    "fork": false,
    "archived": false,
    "private": false,
    "default_branch": "main",
    "license": "MIT",
    "created_at": "2026-01-23T20:37:37Z",
-   "pushed_at": "2027-01-01T06:29:00Z",
+   "pushed_at": "2027-01-02T06:25:40Z",
    "kind": "starred",
    "upstream": null,
    "source": null,
@@ -17318,7 +17539,7 @@
     "unreal-engine-5",
     "unreal-engine-plugin"
    ],
-   "stars": 1148,
+   "stars": 1149,
    "forks_count": 172,
    "fork": false,
    "archived": false,
@@ -17344,8 +17565,8 @@
     "reverse-engineering",
     "software-analysis"
    ],
-   "stars": 104601,
-   "forks_count": 12053,
+   "stars": 104687,
+   "forks_count": 12065,
    "fork": false,
    "archived": false,
    "private": false,
@@ -17450,15 +17671,15 @@
     "uikit",
     "windsurf-ai"
    ],
-   "stars": 177691,
-   "forks_count": 18341,
+   "stars": 178269,
+   "forks_count": 18398,
    "fork": false,
    "archived": false,
    "private": false,
    "default_branch": "main",
    "license": "MIT",
    "created_at": "2025-11-30T11:36:31Z",
-   "pushed_at": "2026-12-29T04:06:52Z",
+   "pushed_at": "2027-01-02T07:04:44Z",
    "kind": "starred",
    "upstream": null,
    "source": null,
@@ -17472,15 +17693,15 @@
    "description": "Big AI models on any consumer hardware: one-click install for Windows / Linux / Mac. Strata inference engine supports all Intel, AMD, Nvidia and Apple hardware.",
    "language": "C++",
    "topics": [],
-   "stars": 72658,
-   "forks_count": 8177,
+   "stars": 73112,
+   "forks_count": 8238,
    "fork": false,
    "archived": false,
    "private": false,
    "default_branch": "main",
    "license": "MIT",
    "created_at": "2026-09-24T16:40:20Z",
-   "pushed_at": "2026-12-31T13:00:33Z",
+   "pushed_at": "2027-01-01T18:37:05Z",
    "kind": "starred",
    "upstream": null,
    "source": null,
@@ -17508,15 +17729,15 @@
     "nous-research",
     "openai"
    ],
-   "stars": 278678,
-   "forks_count": 64084,
+   "stars": 278934,
+   "forks_count": 64208,
    "fork": false,
    "archived": false,
    "private": false,
    "default_branch": "main",
    "license": "NOASSERTION",
    "created_at": "2025-07-22T22:22:28Z",
-   "pushed_at": "2027-01-01T10:38:04Z",
+   "pushed_at": "2027-01-02T11:24:29Z",
    "kind": "starred",
    "upstream": null,
    "source": null,
@@ -17546,8 +17767,8 @@
     "red-team",
     "security-tools"
    ],
-   "stars": 949,
-   "forks_count": 258,
+   "stars": 951,
+   "forks_count": 259,
    "fork": false,
    "archived": false,
    "private": false,
@@ -17555,6 +17776,38 @@
    "license": "GPL-3.0",
    "created_at": "2026-11-06T15:26:42Z",
    "pushed_at": "2026-12-11T04:25:59Z",
+   "kind": "starred",
+   "upstream": null,
+   "source": null,
+   "sync": null
+  },
+  {
+   "full_name": "NVlabs/nanolize",
+   "name": "nanolize",
+   "owner": "NVlabs",
+   "html_url": "https://github.com/NVlabs/nanolize",
+   "description": "Start nano. Stay nano. Nano code2video. https://discord.com/invite/dfVuTAB4GD",
+   "language": "Python",
+   "topics": [
+    "ai-agents",
+    "claude-code",
+    "code2video",
+    "codex",
+    "coding-agents",
+    "harness-engineering",
+    "llm",
+    "mcp",
+    "token-efficiency"
+   ],
+   "stars": 4988,
+   "forks_count": 402,
+   "fork": false,
+   "archived": false,
+   "private": false,
+   "default_branch": "main",
+   "license": "Apache-2.0",
+   "created_at": "2026-12-04T16:03:58Z",
+   "pushed_at": "2026-12-30T15:52:33Z",
    "kind": "starred",
    "upstream": null,
    "source": null,
@@ -17590,15 +17843,15 @@
    "description": "Beautiful, Modern & Opinionated Linux",
    "language": "Shell",
    "topics": [],
-   "stars": 49294,
-   "forks_count": 6921,
+   "stars": 49337,
+   "forks_count": 6940,
    "fork": false,
    "archived": false,
    "private": false,
    "default_branch": "quattro",
    "license": "MIT",
    "created_at": "2025-06-01T07:26:22Z",
-   "pushed_at": "2027-01-01T01:49:43Z",
+   "pushed_at": "2027-01-02T05:34:40Z",
    "kind": "starred",
    "upstream": null,
    "source": null,
@@ -17612,8 +17865,8 @@
    "description": "Coding agent that runs in your terminal",
    "language": "Rust",
    "topics": [],
-   "stars": 140936,
-   "forks_count": 22349,
+   "stars": 141066,
+   "forks_count": 22358,
    "fork": false,
    "archived": false,
    "private": false,
@@ -17653,15 +17906,15 @@
     "wps",
     "xlsx"
    ],
-   "stars": 90886,
-   "forks_count": 7298,
+   "stars": 91145,
+   "forks_count": 7313,
    "fork": false,
    "archived": false,
    "private": false,
    "default_branch": "master",
    "license": "NOASSERTION",
    "created_at": "2024-02-29T08:52:34Z",
-   "pushed_at": "2027-01-01T12:23:58Z",
+   "pushed_at": "2027-01-02T09:19:27Z",
    "kind": "starred",
    "upstream": null,
    "source": null,
@@ -17675,7 +17928,7 @@
    "description": "OpenMinis — The AI Agent app across platforms. Fully free and open source.",
    "language": "Swift",
    "topics": [],
-   "stars": 6919,
+   "stars": 6926,
    "forks_count": 948,
    "fork": false,
    "archived": false,
@@ -17717,8 +17970,8 @@
     "video-generation",
     "video-production"
    ],
-   "stars": 92402,
-   "forks_count": 12659,
+   "stars": 92626,
+   "forks_count": 12705,
    "fork": false,
    "archived": false,
    "private": false,
@@ -17760,15 +18013,15 @@
     "planning",
     "session-recovery"
    ],
-   "stars": 28912,
-   "forks_count": 2391,
+   "stars": 28924,
+   "forks_count": 2392,
    "fork": false,
    "archived": false,
    "private": false,
    "default_branch": "master",
    "license": "MIT",
    "created_at": "2026-01-03T07:37:28Z",
-   "pushed_at": "2026-12-31T16:34:37Z",
+   "pushed_at": "2027-01-02T05:07:17Z",
    "kind": "starred",
    "upstream": null,
    "source": null,
@@ -17800,8 +18053,8 @@
     "xiaohongshu",
     "youtube-transcript"
    ],
-   "stars": 132002,
-   "forks_count": 11854,
+   "stars": 132434,
+   "forks_count": 11896,
    "fork": false,
    "archived": false,
    "private": false,
@@ -17827,8 +18080,8 @@
     "computer-science",
     "courses"
    ],
-   "stars": 74086,
-   "forks_count": 8465,
+   "stars": 74101,
+   "forks_count": 8464,
    "fork": false,
    "archived": false,
    "private": false,
@@ -17868,15 +18121,15 @@
     "testing",
     "vulnerability-scanners"
    ],
-   "stars": 29118,
-   "forks_count": 3252,
+   "stars": 29182,
+   "forks_count": 3268,
    "fork": false,
    "archived": false,
    "private": false,
    "default_branch": "main",
    "license": "MIT",
    "created_at": "2023-04-28T15:48:49Z",
-   "pushed_at": "2027-01-01T09:57:59Z",
+   "pushed_at": "2027-01-02T09:43:32Z",
    "kind": "starred",
    "upstream": null,
    "source": null,
@@ -17921,8 +18174,8 @@
     "magicos",
     "originos"
    ],
-   "stars": 10120,
-   "forks_count": 826,
+   "stars": 10242,
+   "forks_count": 830,
    "fork": false,
    "archived": false,
    "private": false,
@@ -17960,15 +18213,15 @@
     "skills",
     "tauri"
    ],
-   "stars": 6985,
-   "forks_count": 601,
+   "stars": 7023,
+   "forks_count": 605,
    "fork": false,
    "archived": false,
    "private": false,
    "default_branch": "main",
    "license": "MIT",
    "created_at": "2026-06-03T13:00:34Z",
-   "pushed_at": "2027-01-01T13:34:49Z",
+   "pushed_at": "2027-01-02T09:36:19Z",
    "kind": "starred",
    "upstream": null,
    "source": null,
@@ -17982,15 +18235,15 @@
    "description": "Fast and powerful video editing for Mac",
    "language": "Swift",
    "topics": [],
-   "stars": 3699,
-   "forks_count": 467,
+   "stars": 3721,
+   "forks_count": 471,
    "fork": false,
    "archived": false,
    "private": false,
    "default_branch": "main",
    "license": "MIT",
    "created_at": "2026-11-16T03:14:43Z",
-   "pushed_at": "2026-12-28T03:20:09Z",
+   "pushed_at": "2027-01-01T23:52:57Z",
    "kind": "starred",
    "upstream": null,
    "source": null,
@@ -18024,8 +18277,8 @@
     "video-processing",
     "yolo"
    ],
-   "stars": 52391,
-   "forks_count": 5084,
+   "stars": 52407,
+   "forks_count": 5092,
    "fork": false,
    "archived": false,
    "private": false,
@@ -18093,8 +18346,8 @@
     "artex",
     "i18n"
    ],
-   "stars": 4711,
-   "forks_count": 2717,
+   "stars": 4731,
+   "forks_count": 2738,
    "fork": false,
    "archived": false,
    "private": false,
@@ -18131,15 +18384,15 @@
     "security-automation",
     "security-testing"
    ],
-   "stars": 1468,
-   "forks_count": 265,
+   "stars": 1473,
+   "forks_count": 266,
    "fork": false,
    "archived": false,
    "private": false,
    "default_branch": "main",
    "license": "MIT",
    "created_at": "2026-07-08T08:22:01Z",
-   "pushed_at": "2027-01-01T10:32:17Z",
+   "pushed_at": "2027-01-01T14:16:24Z",
    "kind": "starred",
    "upstream": null,
    "source": null,
@@ -18174,7 +18427,7 @@
     "training-free-acceleration",
     "video-diffusion"
    ],
-   "stars": 447,
+   "stars": 449,
    "forks_count": 41,
    "fork": false,
    "archived": false,
@@ -18196,15 +18449,15 @@
    "description": "Inference code for MAGI-2, an open-weight audio-video generation model (T2V, I2V, R2V)",
    "language": "Python",
    "topics": [],
-   "stars": 839,
-   "forks_count": 76,
+   "stars": 855,
+   "forks_count": 78,
    "fork": false,
    "archived": false,
    "private": false,
    "default_branch": "main",
    "license": "NOASSERTION",
    "created_at": "2026-12-28T14:07:39Z",
-   "pushed_at": "2026-12-29T03:48:39Z",
+   "pushed_at": "2027-01-01T14:37:15Z",
    "kind": "starred",
    "upstream": null,
    "source": null,
@@ -18259,15 +18512,15 @@
     "sherlock",
     "tools"
    ],
-   "stars": 124918,
-   "forks_count": 14095,
+   "stars": 125046,
+   "forks_count": 14117,
    "fork": false,
    "archived": false,
    "private": false,
    "default_branch": "master",
    "license": "MIT",
    "created_at": "2018-12-24T14:30:48Z",
-   "pushed_at": "2027-01-01T11:12:41Z",
+   "pushed_at": "2027-01-02T11:11:32Z",
    "kind": "starred",
    "upstream": null,
    "source": null,
@@ -18287,8 +18540,8 @@
     "resources",
     "unicorns"
    ],
-   "stars": 562297,
-   "forks_count": 39474,
+   "stars": 562899,
+   "forks_count": 39505,
    "fork": false,
    "archived": false,
    "private": false,
@@ -18324,7 +18577,7 @@
     "security",
     "web-security"
    ],
-   "stars": 1632,
+   "stars": 1633,
    "forks_count": 244,
    "fork": false,
    "archived": false,
@@ -18356,7 +18609,7 @@
     "dsh-plugin",
     "tooling"
    ],
-   "stars": 2677,
+   "stars": 2683,
    "forks_count": 144,
    "fork": false,
    "archived": false,
@@ -18364,7 +18617,7 @@
    "default_branch": "main",
    "license": "BSD-3-Clause",
    "created_at": "2026-09-13T16:07:04Z",
-   "pushed_at": "2026-12-30T20:33:52Z",
+   "pushed_at": "2027-01-02T04:40:50Z",
    "kind": "starred",
    "upstream": null,
    "source": null,
@@ -18385,8 +18638,8 @@
     "redteam-tools",
     "skills"
    ],
-   "stars": 13772,
-   "forks_count": 2009,
+   "stars": 13787,
+   "forks_count": 2014,
    "fork": false,
    "archived": false,
    "private": false,
@@ -18445,7 +18698,7 @@
     "pywebview",
     "windows"
    ],
-   "stars": 539,
+   "stars": 540,
    "forks_count": 107,
    "fork": false,
    "archived": false,
@@ -18473,15 +18726,15 @@
     "filmmaking",
     "imagegeneration"
    ],
-   "stars": 44765,
-   "forks_count": 6720,
+   "stars": 44829,
+   "forks_count": 6729,
    "fork": false,
    "archived": false,
    "private": false,
    "default_branch": "main",
    "license": "Apache-2.0",
    "created_at": "2022-03-31T23:19:12Z",
-   "pushed_at": "2026-12-30T20:10:34Z",
+   "pushed_at": "2027-01-02T06:52:09Z",
    "kind": "starred",
    "upstream": null,
    "source": null,
@@ -18495,15 +18748,15 @@
    "description": "Craft Anything: understand how any software works, and craft your own.",
    "language": "Rust",
    "topics": [],
-   "stars": 57976,
-   "forks_count": 11260,
+   "stars": 58832,
+   "forks_count": 11370,
    "fork": false,
    "archived": false,
    "private": false,
    "default_branch": "main",
    "license": "Apache-2.0",
    "created_at": "2026-10-31T14:50:00Z",
-   "pushed_at": "2027-01-01T08:25:17Z",
+   "pushed_at": "2027-01-02T09:54:47Z",
    "kind": "starred",
    "upstream": null,
    "source": null,
@@ -18521,7 +18774,7 @@
     "portable-ai",
     "uncensored-ai"
    ],
-   "stars": 2167,
+   "stars": 2165,
    "forks_count": 556,
    "fork": false,
    "archived": true,
@@ -18553,8 +18806,8 @@
     "text-to-video",
     "video-generation"
    ],
-   "stars": 1314,
-   "forks_count": 118,
+   "stars": 1364,
+   "forks_count": 126,
    "fork": false,
    "archived": false,
    "private": false,
@@ -18581,8 +18834,8 @@
     "terminal",
     "termux"
    ],
-   "stars": 68383,
-   "forks_count": 8961,
+   "stars": 68467,
+   "forks_count": 8978,
    "fork": false,
    "archived": false,
    "private": false,
@@ -18603,7 +18856,7 @@
    "description": "",
    "language": "Python",
    "topics": [],
-   "stars": 7040,
+   "stars": 7039,
    "forks_count": 911,
    "fork": false,
    "archived": false,
@@ -18635,15 +18888,15 @@
     "python",
     "webhook"
    ],
-   "stars": 25150,
-   "forks_count": 3221,
+   "stars": 25399,
+   "forks_count": 3251,
    "fork": false,
    "archived": false,
    "private": false,
    "default_branch": "main",
    "license": "MIT",
    "created_at": "2026-02-20T08:22:45Z",
-   "pushed_at": "2027-01-01T13:02:10Z",
+   "pushed_at": "2027-01-02T10:12:31Z",
    "kind": "starred",
    "upstream": null,
    "source": null,
@@ -18657,8 +18910,8 @@
    "description": "LIST OF ALL MY JAILBREAKS",
    "language": null,
    "topics": [],
-   "stars": 33738,
-   "forks_count": 6940,
+   "stars": 33956,
+   "forks_count": 6964,
    "fork": false,
    "archived": false,
    "private": false,
@@ -18699,8 +18952,8 @@
     "security-researchers",
     "sysops"
    ],
-   "stars": 270774,
-   "forks_count": 15260,
+   "stars": 271078,
+   "forks_count": 15267,
    "fork": false,
    "archived": false,
    "private": false,
@@ -18742,8 +18995,8 @@
     "security",
     "security-automation"
    ],
-   "stars": 83745,
-   "forks_count": 9983,
+   "stars": 83920,
+   "forks_count": 10002,
    "fork": false,
    "archived": false,
    "private": false,
@@ -18779,8 +19032,8 @@
     "video-generation",
     "video-production"
    ],
-   "stars": 30225,
-   "forks_count": 2781,
+   "stars": 30350,
+   "forks_count": 2805,
    "fork": false,
    "archived": false,
    "private": false,
@@ -18814,8 +19067,8 @@
     "openclaw",
     "openclaw-skills"
    ],
-   "stars": 54551,
-   "forks_count": 5126,
+   "stars": 54562,
+   "forks_count": 5125,
    "fork": false,
    "archived": false,
    "private": false,
@@ -18836,8 +19089,8 @@
    "description": "SpaceXAI's coding agent harness and TUI. Fullscreen, mouse interactive, extensible.",
    "language": "Rust",
    "topics": [],
-   "stars": 28503,
-   "forks_count": 5335,
+   "stars": 28529,
+   "forks_count": 5340,
    "fork": false,
    "archived": false,
    "private": false,
@@ -18863,7 +19116,7 @@
     "generative-models",
     "image-manipulation"
    ],
-   "stars": 35792,
+   "stars": 35795,
    "forks_count": 3394,
    "fork": false,
    "archived": false,
@@ -18945,15 +19198,15 @@
     "macos",
     "windows"
    ],
-   "stars": 54160,
-   "forks_count": 5200,
+   "stars": 54316,
+   "forks_count": 5214,
    "fork": false,
    "archived": false,
    "private": false,
    "default_branch": "main",
    "license": "MIT",
    "created_at": "2026-09-23T16:22:35Z",
-   "pushed_at": "2027-01-01T13:19:36Z",
+   "pushed_at": "2027-01-02T11:37:25Z",
    "kind": "starred",
    "upstream": null,
    "source": null,
@@ -18967,7 +19220,7 @@
    "description": "黄油网址整理",
    "language": null,
    "topics": [],
-   "stars": 3206,
+   "stars": 3216,
    "forks_count": 182,
    "fork": false,
    "archived": false,
@@ -19007,8 +19260,8 @@
     "xss-attacks",
     "xss-detection"
    ],
-   "stars": 83031,
-   "forks_count": 9376,
+   "stars": 83036,
+   "forks_count": 9375,
    "fork": false,
    "archived": false,
    "private": false,
@@ -19032,8 +19285,8 @@
     "agent",
     "phone-use-agent"
    ],
-   "stars": 26881,
-   "forks_count": 4083,
+   "stars": 26887,
+   "forks_count": 4082,
    "fork": false,
    "archived": false,
    "private": false,
@@ -19066,7 +19319,7 @@
     "reverse-engineering"
    ],
    "stars": 1116,
-   "forks_count": 169,
+   "forks_count": 170,
    "fork": false,
    "archived": false,
    "private": false,
@@ -19105,15 +19358,15 @@
     "personal-agent",
     "skills"
    ],
-   "stars": 48661,
-   "forks_count": 10555,
+   "stars": 48692,
+   "forks_count": 10565,
    "fork": false,
    "archived": false,
    "private": false,
    "default_branch": "master",
    "license": "MIT",
    "created_at": "2022-08-07T08:33:41Z",
-   "pushed_at": "2027-01-01T04:01:25Z",
+   "pushed_at": "2027-01-02T10:47:45Z",
    "kind": "starred",
    "upstream": null,
    "source": null,
@@ -19135,8 +19388,8 @@
     "sag-wiki",
     "wiki"
    ],
-   "stars": 2363,
-   "forks_count": 251,
+   "stars": 2369,
+   "forks_count": 253,
    "fork": false,
    "archived": false,
    "private": false,
