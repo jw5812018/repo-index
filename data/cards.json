@@ -1,1 +1,636 @@
-{}
+{
+ "jw5812018/ARTEX-bcyw": {
+  "category": "安全 / 渗透测试",
+  "confidence": "high",
+  "summary_zh": "基于大模型的多 Agent 自主渗透测试系统，Go 加内嵌 Next.js 与 SQLite。",
+  "tags": [
+   "pentest",
+   "multi-agent"
+  ],
+  "title_zh": "ARTEX 多 Agent 自主渗透系统"
+ },
+ "jw5812018/ComfyReel": {
+  "category": "AI 视频 / 影像",
+  "confidence": "high",
+  "summary_zh": "基于 ComfyUI 的专业级开源无限画布创作方案。",
+  "tags": [
+   "comfyui",
+   "画布"
+  ],
+  "title_zh": "ComfyUI 无限画布创作"
+ },
+ "jw5812018/ComfyUI-MiniMax-H3-pi-H3-Workflow": {
+  "category": "AI 视频 / 影像",
+  "confidence": "high",
+  "summary_zh": "ComfyUI 上的 MiniMax H3 首尾帧视频加速工作流，带同步音频，含 2/4 步适配器等优化，RTX 3060 12GB 实测。",
+  "tags": [
+   "comfyui",
+   "minimax-h3",
+   "首尾帧"
+  ],
+  "title_zh": "MiniMax H3 加速工作流（ComfyUI）"
+ },
+ "jw5812018/Concat": {
+  "category": "AI 视频 / 影像",
+  "confidence": "high",
+  "summary_zh": "开源的 CapCut（剪映国际版）替代视频剪辑工具。",
+  "tags": [
+   "剪辑",
+   "capcut替代"
+  ],
+  "title_zh": "开源剪映替代品"
+ },
+ "jw5812018/Decepticon": {
+  "category": "安全 / 渗透测试",
+  "confidence": "high",
+  "summary_zh": "面向红队的自主攻击 Agent。",
+  "tags": [
+   "red-team",
+   "agent"
+  ],
+  "title_zh": "红队自主黑客 Agent"
+ },
+ "jw5812018/DirectorSKILL": {
+  "category": "AI 视频 / 影像",
+  "confidence": "high",
+  "summary_zh": "Claude Code 的 AI 拍片技能：分镜表、关键帧与视频提示词，带 10 种导演风格（斯皮尔伯格、库布里克、王家卫、诺兰等）。",
+  "tags": [
+   "导演",
+   "分镜",
+   "提示词"
+  ],
+  "title_zh": "AI 拍片导演技能"
+ },
+ "jw5812018/DirtyFrag": {
+  "category": "安全 / 渗透测试",
+  "confidence": "high",
+  "summary_zh": "利用 CVE-2026-43284 页缓存漏洞的临时 root 提权。",
+  "tags": [
+   "cve",
+   "提权"
+  ],
+  "title_zh": "CVE-2026-43284 内核提权利用"
+ },
+ "jw5812018/Editroom": {
+  "category": "AI 视频 / 影像",
+  "confidence": "high",
+  "summary_zh": "Mac 上快速、功能强的视频剪辑工具。",
+  "tags": [
+   "剪辑",
+   "mac"
+  ],
+  "title_zh": "Mac 视频剪辑工具"
+ },
+ "jw5812018/FxEmbed": {
+  "category": "效率工具",
+  "confidence": "high",
+  "summary_zh": "修复 X（推特）与 Bluesky 链接在 Discord、Telegram 等平台的嵌入预览，支持多图、视频、投票、翻译。",
+  "tags": [
+   "x",
+   "嵌入预览"
+  ],
+  "title_zh": "修复 X/Bluesky 嵌入预览"
+ },
+ "jw5812018/GNM": {
+  "category": "AI 模型 / 推理",
+  "confidence": "high",
+  "summary_zh": "参数化人体模型与感知技术栈的开放生态，首个模型为 GNM Head（人头）。",
+  "tags": [
+   "人体模型",
+   "3d"
+  ],
+  "title_zh": "参数化人体模型生态"
+ },
+ "jw5812018/GemBridge": {
+  "category": "AI Agent / 技能",
+  "confidence": "high",
+  "summary_zh": "经 HTTPS 把云端 AI 客户端（Gemini Web、Claude Web）接回本地仓库：原生远程 MCP、本地 MCP 中枢、回环控制台与自动检查点，只需两个 Python 依赖。",
+  "tags": [
+   "mcp",
+   "gemini"
+  ],
+  "title_zh": "Gemini 本地仓库桥接"
+ },
+ "jw5812018/LiteCa": {
+  "category": "AI 模型 / 推理",
+  "confidence": "high",
+  "summary_zh": "面向扩散加速的省显存特征缓存方法（ICLR 2027）。",
+  "tags": [
+   "diffusion",
+   "加速"
+  ],
+  "title_zh": "扩散模型特征缓存加速"
+ },
+ "jw5812018/MAGI-2": {
+  "category": "AI 视频 / 影像",
+  "confidence": "high",
+  "summary_zh": "MAGI-2 开放权重音视频生成模型的推理代码，支持文生视频、图生视频、参考生视频。",
+  "tags": [
+   "视频生成模型"
+  ],
+  "title_zh": "MAGI-2 音视频生成模型"
+ },
+ "jw5812018/Microsoft-Activation-Scripts": {
+  "category": "效率工具",
+  "confidence": "high",
+  "summary_zh": "开源 Windows 与 Office 激活工具，含 HWID、Ohook、TSforge 等激活方式与故障排查。",
+  "tags": [
+   "windows",
+   "激活"
+  ],
+  "title_zh": "Windows/Office 激活脚本"
+ },
+ "jw5812018/MovieRoll": {
+  "category": "AI 视频 / 影像",
+  "confidence": "high",
+  "summary_zh": "带单事件与多事件控制的长时视频生成系统框架，支持文生视频与图生视频（腾讯混元）。",
+  "tags": [
+   "长视频",
+   "视频生成"
+  ],
+  "title_zh": "长视频生成框架"
+ },
+ "jw5812018/Muse-animated-short-film": {
+  "category": "AI 视频 / 影像",
+  "confidence": "high",
+  "summary_zh": "在 Muse AI 上做动画短片的技能：从创意、剧本、关键帧、提示词到视频、配音与剪辑成片，附样片。简介为越南语。",
+  "tags": [
+   "muse",
+   "动画短片",
+   "skill"
+  ],
+  "title_zh": "Muse 动画短片技能"
+ },
+ "jw5812018/OBLITERATUS": {
+  "category": "其他 / 待分类",
+  "confidence": "low",
+  "summary_zh": "原简介只有一句口号，具体功能待核查。",
+  "tags": [
+   "待核查"
+  ],
+  "title_zh": "OBLITERATUS（简介不明）"
+ },
+ "jw5812018/ReviveBox-Digital-Archive-Resurrector": {
+  "category": "效率工具",
+  "confidence": "high",
+  "summary_zh": "把遗忘的书签、订阅源与笔记重新激活：自动解析、去重、可搜索，整理成干净的档案库。",
+  "tags": [
+   "书签",
+   "档案",
+   "搜索"
+  ],
+  "title_zh": "数字档案复活工具"
+ },
+ "jw5812018/SAG-Wiki": {
+  "category": "文档 / 数据",
+  "confidence": "high",
+  "summary_zh": "面向个人与 Agent 的轻量知识库。",
+  "tags": [
+   "知识库",
+   "wiki"
+  ],
+  "title_zh": "轻量知识库"
+ },
+ "jw5812018/Trilium": {
+  "category": "文档 / 数据",
+  "confidence": "high",
+  "summary_zh": "用 Trilium Notes 搭建个人知识库。",
+  "tags": [
+   "知识库",
+   "笔记"
+  ],
+  "title_zh": "Trilium 个人知识库"
+ },
+ "jw5812018/VideoAgent": {
+  "category": "AI 视频 / 影像",
+  "confidence": "high",
+  "summary_zh": "全能型视频理解、剪辑与再创作 Agent 框架（EMNLP 2026）。",
+  "tags": [
+   "视频理解",
+   "剪辑",
+   "agent"
+  ],
+  "title_zh": "视频理解与剪辑 Agent"
+ },
+ "jw5812018/WanGP": {
+  "category": "AI 视频 / 影像",
+  "confidence": "high",
+  "summary_zh": "面向低端显卡的快速 AI 视频生成器，支持 MiniMax H3、LTX、Wan、Qwen Image、Krea、混元视频、Flux 等模型。",
+  "tags": [
+   "低显存",
+   "视频生成"
+  ],
+  "title_zh": "低显存 AI 视频生成器"
+ },
+ "jw5812018/agent-desktop": {
+  "category": "AI Agent / 技能",
+  "confidence": "high",
+  "summary_zh": "让 AI Agent 操作电脑的命令行工具。",
+  "tags": [
+   "computer-use",
+   "cli",
+   "agent"
+  ],
+  "title_zh": "AI Agent 电脑操作 CLI"
+ },
+ "jw5812018/aggregator": {
+  "category": "网络 / 代理",
+  "confidence": "high",
+  "summary_zh": "一站式代理节点抓取与聚合平台。",
+  "tags": [
+   "proxy",
+   "聚合"
+  ],
+  "title_zh": "代理抓取聚合平台"
+ },
+ "jw5812018/airgorah": {
+  "category": "安全 / 渗透测试",
+  "confidence": "high",
+  "summary_zh": "WiFi 安全审计软件。",
+  "tags": [
+   "wifi",
+   "安全审计"
+  ],
+  "title_zh": "WiFi 安全审计工具"
+ },
+ "jw5812018/antigravity-flow": {
+  "category": "AI 视频 / 影像",
+  "confidence": "high",
+  "summary_zh": "用 Antigravity 内置浏览器驱动 Google Flow 的插件。",
+  "tags": [
+   "google-flow",
+   "插件"
+  ],
+  "title_zh": "Antigravity 的 Google Flow 插件"
+ },
+ "jw5812018/awesome-colab-notebooks": {
+  "category": "学习 / 教程 / 资源清单",
+  "confidence": "high",
+  "summary_zh": "Google Colab 笔记本合集，方便快速做实验。",
+  "tags": [
+   "colab",
+   "清单"
+  ],
+  "title_zh": "Colab 笔记本合集"
+ },
+ "jw5812018/blender-skills": {
+  "category": "AI Agent / 技能",
+  "confidence": "high",
+  "summary_zh": "94 个 Blender 专业技能，供 Cursor、Claude Code、Kiro、Codex 调用，经 MCP 串起从建模到引擎导出的制作流水线。",
+  "tags": [
+   "blender",
+   "mcp",
+   "3d"
+  ],
+  "title_zh": "Blender 技能包（94 个）"
+ },
+ "jw5812018/brainmaxxing": {
+  "category": "AI Agent / 技能",
+  "confidence": "low",
+  "summary_zh": "极简的持久记忆与技能自我改进工具。",
+  "tags": [
+   "memory",
+   "skill"
+  ],
+  "title_zh": "Agent 持久记忆与技能改进"
+ },
+ "jw5812018/cinetic": {
+  "category": "AI 视频 / 影像",
+  "confidence": "high",
+  "summary_zh": "用代码生成电影感产品发布片与动态设计，由编码 Agent 指挥。",
+  "tags": [
+   "motion-design",
+   "发布片"
+  ],
+  "title_zh": "代码生成电影感发布片"
+ },
+ "jw5812018/cult-ui": {
+  "category": "开发工具",
+  "confidence": "high",
+  "summary_zh": "面向设计型开发者的动画组件，150 多个免费 shadcn/ui 组件，Tailwind CSS 加 Motion，MIT 许可。",
+  "tags": [
+   "ui组件",
+   "shadcn"
+  ],
+  "title_zh": "Cult UI 动画组件库"
+ },
+ "jw5812018/dashbeam": {
+  "category": "效率工具",
+  "confidence": "high",
+  "summary_zh": "在附近及更远设备之间分享文件。",
+  "tags": [
+   "文件传输"
+  ],
+  "title_zh": "跨设备文件分享"
+ },
+ "jw5812018/effectcraft": {
+  "category": "AI 视频 / 影像",
+  "confidence": "high",
+  "summary_zh": "用纯 Rust 从零写的开源动态图形与合成工具。",
+  "tags": [
+   "motion-graphics",
+   "rust"
+  ],
+  "title_zh": "Rust 动态图形与合成工具"
+ },
+ "jw5812018/geo-sleuth": {
+  "category": "OSINT / 情报收集",
+  "confidence": "high",
+  "summary_zh": "找出照片拍摄地点的 Agent 技能：用 OpenStreetMap 几何、山脊线、海拔与卫星影像推理，并展示推理过程。",
+  "tags": [
+   "geolocation",
+   "osint",
+   "skill"
+  ],
+  "title_zh": "照片定位技能"
+ },
+ "jw5812018/ghibli-healing-studio": {
+  "category": "AI 视频 / 影像",
+  "confidence": "high",
+  "summary_zh": "1080p 16:9 吉卜力风格四季治愈慢生活 AI 动画技能，Google Flow 与 Gemini Omni 双后端，锁定 2D 赛璐璐画风，带原生 ASMR 音频核查与四季程序化 Lo-fi 配乐。",
+  "tags": [
+   "吉卜力",
+   "治愈动画",
+   "skill"
+  ],
+  "title_zh": "吉卜力风治愈动画技能"
+ },
+ "jw5812018/google-colab-cli": {
+  "category": "开发工具",
+  "confidence": "high",
+  "summary_zh": "与 Google Colab 运行环境交互的 CLI。",
+  "tags": [
+   "colab",
+   "cli"
+  ],
+  "title_zh": "Google Colab 命令行"
+ },
+ "jw5812018/google-flow-mcp": {
+  "category": "AI 视频 / 影像",
+  "confidence": "high",
+  "summary_zh": "从 Codex、Antigravity 及任意 MCP Agent 生成与下载 Google Flow 视频和图片，支持 Omni、Veo、Nano Banana，带 Chromium 登录、多账号与超分。",
+  "tags": [
+   "google-flow",
+   "mcp",
+   "veo"
+  ],
+  "title_zh": "Google Flow MCP 服务"
+ },
+ "jw5812018/h3-ncnn-vulkan": {
+  "category": "AI 视频 / 影像",
+  "confidence": "high",
+  "summary_zh": "MiniMax-H3 的 ncnn 实现，从文本、关键帧或多模态参考生成视频与立体声音频。",
+  "tags": [
+   "minimax-h3",
+   "本地推理"
+  ],
+  "title_zh": "MiniMax-H3 本地推理（ncnn）"
+ },
+ "jw5812018/heretic": {
+  "category": "AI 模型 / 推理",
+  "confidence": "high",
+  "summary_zh": "免训练修改语言模型：去除审查、压制低质输出、减少谄媚。",
+  "tags": [
+   "去审查",
+   "模型修改"
+  ],
+  "title_zh": "模型去审查工具"
+ },
+ "jw5812018/hermes-voice": {
+  "category": "语音 / 音频",
+  "confidence": "high",
+  "summary_zh": "通过 Home Assistant Assist 与 Hermes Agent 语音对话。",
+  "tags": [
+   "hermes",
+   "语音",
+   "home-assistant"
+  ],
+  "title_zh": "Hermes 语音接入 Home Assistant"
+ },
+ "jw5812018/image-to-3dlab": {
+  "category": "AI 视频 / 影像",
+  "confidence": "high",
+  "summary_zh": "开源图片转 3D 全流程：从提示词或图片生成带纹理、带骨骼、可动画的游戏角色，本地 Apple Silicon 或 NVIDIA 运行。",
+  "tags": [
+   "image-to-3d",
+   "角色"
+  ],
+  "title_zh": "图片转 3D 角色流水线"
+ },
+ "jw5812018/jw5812018": {
+  "category": "配置",
+  "confidence": "high",
+  "summary_zh": "jojo 的 GitHub 个人主页配置文件。",
+  "tags": [
+   "profile"
+  ],
+  "title_zh": "GitHub 个人主页配置"
+ },
+ "jw5812018/manufacturing-wechat-miniapp-starter": {
+  "category": "开发工具",
+  "confidence": "high",
+  "summary_zh": "注重隐私的微信小程序起步模板，用于制造业员工自助与可审计的 MES 集成。",
+  "tags": [
+   "微信小程序",
+   "制造业",
+   "mes"
+  ],
+  "title_zh": "制造业微信小程序模板"
+ },
+ "jw5812018/mempalace": {
+  "category": "AI Agent / 技能",
+  "confidence": "high",
+  "summary_zh": "号称基准测试表现最好的开源 AI 记忆系统，免费。",
+  "tags": [
+   "memory",
+   "agent"
+  ],
+  "title_zh": "开源 AI 记忆系统"
+ },
+ "jw5812018/misterdownloadmanager": {
+  "category": "下载 / 媒体工具",
+  "confidence": "high",
+  "summary_zh": "用纯 Rust 从零写的开源下载管理器，支持 Windows、Mac、Linux。",
+  "tags": [
+   "下载器",
+   "rust"
+  ],
+  "title_zh": "Rust 跨平台下载管理器"
+ },
+ "jw5812018/nanolize": {
+  "category": "其他 / 待分类",
+  "confidence": "low",
+  "summary_zh": "原简介只有一句口号和 Discord 链接，具体功能待核查。",
+  "tags": [
+   "待核查"
+  ],
+  "title_zh": "Nanolize（简介不明）"
+ },
+ "jw5812018/nukerat": {
+  "category": "安全 / 渗透测试",
+  "confidence": "high",
+  "summary_zh": "面向高级红队行动的后渗透框架。",
+  "tags": [
+   "red-team",
+   "后渗透"
+  ],
+  "title_zh": "NukeRAT 后渗透框架"
+ },
+ "jw5812018/oh-my-pi": {
+  "category": "AI Agent / 技能",
+  "confidence": "high",
+  "summary_zh": "在终端里运行的编码 Agent，带 IDE 集成。",
+  "tags": [
+   "coding-agent",
+   "终端"
+  ],
+  "title_zh": "终端编码 Agent"
+ },
+ "jw5812018/pixelfx": {
+  "category": "AI 视频 / 影像",
+  "confidence": "high",
+  "summary_zh": "244 个像素风特效，每个都是一小段代码，附 Claude Code 技能可自制新特效。",
+  "tags": [
+   "像素",
+   "特效"
+  ],
+  "title_zh": "像素特效库（244 个）"
+ },
+ "jw5812018/plugins": {
+  "category": "AI Agent / 技能",
+  "confidence": "high",
+  "summary_zh": "Cursor 插件的规范说明与官方插件集合。",
+  "tags": [
+   "cursor",
+   "插件"
+  ],
+  "title_zh": "Cursor 插件规范与官方插件"
+ },
+ "jw5812018/promptfoo": {
+  "category": "AI Agent / 技能",
+  "confidence": "high",
+  "summary_zh": "测试提示词、Agent 与 RAG 的工具，可对 GPT、Claude、Gemini、DeepSeek 等做红队与漏洞扫描，配置简单。",
+  "tags": [
+   "评测",
+   "红队",
+   "prompt"
+  ],
+  "title_zh": "大模型评测与红队工具"
+ },
+ "jw5812018/raea": {
+  "category": "AI 视频 / 影像",
+  "confidence": "high",
+  "summary_zh": "用 React 与 TypeScript 描述、由自有 GPU 渲染视频、动态图形、3D 与游戏的引擎，Rust 加 Bevy，支持三平台。",
+  "tags": [
+   "渲染",
+   "react",
+   "视频"
+  ],
+  "title_zh": "React 代码渲染视频引擎"
+ },
+ "jw5812018/rewind-for-x": {
+  "category": "效率工具",
+  "confidence": "high",
+  "summary_zh": "Chrome 扩展：回看在 X 首页时间线里刷过去的帖子。",
+  "tags": [
+   "x",
+   "chrome扩展"
+  ],
+  "title_zh": "X 时间线回看扩展"
+ },
+ "jw5812018/sapper-v2": {
+  "category": "安全 / 渗透测试",
+  "confidence": "high",
+  "summary_zh": "AI 指挥官加子 Agent 集群的自主渗透系统，曾在腾讯智能渗透大赛夺冠。",
+  "tags": [
+   "pentest",
+   "multi-agent"
+  ],
+  "title_zh": "自主渗透 Agent 集群"
+ },
+ "jw5812018/script-to-film": {
+  "category": "AI 视频 / 影像",
+  "confidence": "high",
+  "summary_zh": "把中文剧本做成横屏知识类短片的 Agent 技能：分镜、提示词生成、分层渲染、MP4 导出。",
+  "tags": [
+   "剧本",
+   "短片",
+   "skill"
+  ],
+  "title_zh": "中文剧本转知识短片技能"
+ },
+ "jw5812018/shotkit": {
+  "category": "AI 视频 / 影像",
+  "confidence": "high",
+  "summary_zh": "在分镜板上规划每镜、逐帧核查、按任意尺寸渲染的品牌视频工具，Claude Code 插件加 Mac 画布应用。",
+  "tags": [
+   "分镜",
+   "品牌视频",
+   "mac"
+  ],
+  "title_zh": "品牌视频批量制作（Mac）"
+ },
+ "jw5812018/simulator": {
+  "category": "AI Agent / 技能",
+  "confidence": "high",
+  "summary_zh": "把任意行业重建成可交互模拟器的 Claude Code 技能，参照视频定风格，子 Agent 并行搭建。",
+  "tags": [
+   "模拟器",
+   "skill"
+  ],
+  "title_zh": "行业模拟器生成技能"
+ },
+ "jw5812018/skills-manager": {
+  "category": "AI Agent / 技能",
+  "confidence": "high",
+  "summary_zh": "在 50 多个编码工具之间同步、整理 AI Agent 技能的轻量桌面应用。",
+  "tags": [
+   "skill管理",
+   "桌面应用"
+  ],
+  "title_zh": "跨工具技能管理器"
+ },
+ "jw5812018/stickman-video-director": {
+  "category": "AI 视频 / 影像",
+  "confidence": "high",
+  "summary_zh": "把剧本做成火柴人动画视频的 Agent 技能，面向无真人出镜的 YouTube、Shorts、TikTok，14 种以上风格，带配音、字幕与音效，免费开源。",
+  "tags": [
+   "火柴人",
+   "动画",
+   "skill"
+  ],
+  "title_zh": "火柴人动画视频技能"
+ },
+ "jw5812018/termux-app": {
+  "category": "开发工具",
+  "confidence": "high",
+  "summary_zh": "安卓上的终端模拟器应用，可按需扩展软件包。",
+  "tags": [
+   "termux",
+   "android",
+   "终端"
+  ],
+  "title_zh": "Termux 安卓终端"
+ },
+ "jw5812018/three-scope-map-skill": {
+  "category": "AI Agent / 技能",
+  "confidence": "low",
+  "summary_zh": "3D 地图相关的 Agent 技能，原简介仅写 3D Map。",
+  "tags": [
+   "3d地图",
+   "skill"
+  ],
+  "title_zh": "3D 地图技能"
+ },
+ "jw5812018/usque-app": {
+  "category": "网络 / 代理",
+  "confidence": "high",
+  "summary_zh": "非官方 Cloudflare WARP MASQUE 客户端，支持 Windows、Mac、Linux、安卓，可作系统 VPN、SOCKS5 与 HTTP 代理。",
+  "tags": [
+   "warp",
+   "vpn",
+   "代理"
+  ],
+  "title_zh": "Cloudflare WARP 客户端"
+ }
+}
